@@ -146,6 +146,15 @@ def main():
         log("robo_ativo = false no posts.json. Nada publicado.")
         return 0
 
+    # Confere o token em toda execução: se vencer, o GitHub marca falha e avisa por e-mail
+    # antes do próximo post, em vez de só descobrirmos na hora de publicar.
+    try:
+        conta = api("GET", IG_USER, {"fields": "username"})
+        log(f"Token OK. Conta: @{conta.get('username')}")
+    except Exception as e:  # noqa: BLE001
+        log(f"TOKEN COM PROBLEMA, nada publicado: {e}")
+        return 1
+
     falhas = 0
     for p in pendentes:
         quando = datetime.fromisoformat(p["data_hora"])
