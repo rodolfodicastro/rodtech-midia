@@ -33,7 +33,7 @@ BASE_IMG = os.environ.get(
     "IMAGENS_BASE_URL", f"https://raw.githubusercontent.com/{REPO}/main/"
 )
 # Post com mais atraso que isso não é publicado sozinho (evita post de Natal em janeiro).
-ATRASO_MAXIMO = timedelta(hours=int(os.environ.get("ATRASO_MAXIMO_HORAS", "12")))
+ATRASO_MAXIMO = timedelta(hours=int(os.environ.get("ATRASO_MAXIMO_HORAS", "24")))
 
 
 def log(msg):
