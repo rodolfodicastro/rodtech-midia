@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
-"""Robô de publicação do Instagram @rodtech.ti.
+"""Robô de publicação do Instagram (@rodtech.ti e @appgymflow).
 
-Lê posts.json, publica pela Graph API oficial da Meta os posts cuja hora já
+Lê um posts.json, publica pela Graph API oficial da Meta os posts cuja hora já
 chegou e marca cada um como publicado. Sem dependências externas.
+
+Tipos de post (campo "tipo"):
+  feed  (padrão) "imagens": 1 imagem = post único, 2 a 10 = carrossel
+  reels "video": caminho do .mp4 no repositório; "capa" (opcional) imagem de capa;
+        "musica": {"buscas": ["treino", ...]} tenta anexar uma música em alta do
+        catálogo do Instagram (API de áudio). Sem música encontrada, sai sem música.
+  story "imagens": [1 imagem 1080x1920] ou "video": .mp4
 
 Variáveis de ambiente:
   IG_USER_ID        id da conta do Instagram Business (ex.: 17841456073441533)
@@ -11,6 +18,7 @@ Variáveis de ambiente:
   MODO_TESTE        "1" valida token e imagens sem publicar nada
   IMAGENS_BASE_URL  URL base das imagens (padrão: raw do próprio repositório)
   POSTS_JSON        caminho do posts.json (padrão: posts.json na raiz)
+  CONTA_OPCIONAL    "1" = sem token configurado não é erro (conta ainda em implantação)
 """
 import json
 import os
@@ -28,6 +36,7 @@ VERSAO = os.environ.get("GRAPH_API_VERSION", "v25.0")
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
 IG_USER = os.environ.get("IG_USER_ID", "").strip()
 MODO_TESTE = os.environ.get("MODO_TESTE", "0") == "1"
+CONTA_OPCIONAL = os.environ.get("CONTA_OPCIONAL", "0") == "1"
 REPO = os.environ.get("GITHUB_REPOSITORY", "rodolfodicastro/rodtech-midia")
 BASE_IMG = os.environ.get(
     "IMAGENS_BASE_URL", f"https://raw.githubusercontent.com/{REPO}/main/"
@@ -62,7 +71,7 @@ def api(metodo, caminho, params=None):
         raise RuntimeError(f"Graph API {e.code} em {caminho}: {msg}") from None
 
 
-def esperar_container(cid, limite=180):
+def esperar_container(cid, limite=600):
     """Espera o Instagram terminar de processar a mídia."""
     fim = time.time() + limite
     while time.time() < fim:
@@ -88,31 +97,116 @@ def checar_imagem(url):
             raise RuntimeError(f"Imagem inválida ({r.status}, {tipo}): {url}")
 
 
+def caminho_local(nome):
+    return os.path.join(RAIZ, nome)
+
+
+def enviar_video(params):
+    """Cria o container de vídeo e envia o arquivo direto para a Meta (upload resumível)."""
+    arquivo = caminho_local(params.pop("_arquivo"))
+    params = dict(params, upload_type="resumable")
+    c = api("POST", f"{IG_USER}/media", params)
+    with open(arquivo, "rb") as f:
+        corpo = f.read()
+    req = urllib.request.Request(
+        c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VERSAO}/{c['id']}",
+        data=corpo,
+        method="POST",
+        headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(corpo))},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            r.read()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Falha no envio do vídeo: {e.code} {e.read().decode(errors='replace')}") from None
+    esperar_container(c["id"])
+    return c["id"]
+
+
+def buscar_musica(buscas, duracao_s):
+    """Procura uma música do catálogo liberado pela Meta. Sem busca = em alta."""
+    minimo = int(duracao_s * 1000)
+    for q in list(buscas or []) + [None]:
+        params = {"audio_type": "music", "user_id": IG_USER}
+        if q:
+            params["search_query"] = q
+        try:
+            res = api("GET", "ig_audio", params)
+        except Exception as e:  # noqa: BLE001
+            log(f"  música: busca '{q or 'em alta'}' falhou: {e}")
+            continue
+        itens = res.get("data", res if isinstance(res, list) else [])
+        for it in itens:
+            aid = it.get("audio_id") or it.get("id")
+            dur = int(it.get("duration_in_ms") or 0)
+            if aid and (dur == 0 or dur >= minimo):
+                log(f"  música: {it.get('title')} - {it.get('display_artist', '')} (busca: {q or 'em alta'})")
+                return str(aid)
+    return None
+
+
 def publicar(post):
-    imagens = [url_imagem(n) for n in post["imagens"]]
+    tipo = post.get("tipo", "feed")
     legenda = post.get("legenda", "")
-    if len(imagens) == 1:
-        c = api("POST", f"{IG_USER}/media", {"image_url": imagens[0], "caption": legenda})
-        esperar_container(c["id"])
-        criacao = c["id"]
+    if tipo == "reels":
+        params = {"media_type": "REELS", "caption": legenda, "share_to_feed": "true",
+                  "_arquivo": post["video"]}
+        if post.get("capa"):
+            params["cover_url"] = url_imagem(post["capa"])
+        musica = post.get("musica")
+        aid = buscar_musica(musica.get("buscas"), post.get("duracao_s", 15)) if musica else None
+        if aid:
+            conf = {"audio_id": aid, "audio_volume": musica.get("volume", 80), "video_volume": 1}
+            try:
+                criacao = enviar_video(dict(params, audio_configuration=json.dumps(conf)))
+                post["musica_usada"] = aid
+            except Exception as e:  # noqa: BLE001
+                log(f"  música recusada ({e}); publicando sem música")
+                criacao = enviar_video(params)
+        else:
+            criacao = enviar_video(params)
+    elif tipo == "story":
+        if post.get("video"):
+            criacao = enviar_video({"media_type": "STORIES", "_arquivo": post["video"]})
+        else:
+            c = api("POST", f"{IG_USER}/media",
+                    {"media_type": "STORIES", "image_url": url_imagem(post["imagens"][0])})
+            esperar_container(c["id"])
+            criacao = c["id"]
     else:
-        if not 2 <= len(imagens) <= 10:
-            raise RuntimeError("Carrossel precisa de 2 a 10 imagens")
-        filhos = []
-        for u in imagens:
-            c = api("POST", f"{IG_USER}/media", {"image_url": u, "is_carousel_item": "true"})
-            filhos.append(c["id"])
-        for f in filhos:
-            esperar_container(f)
-        c = api(
-            "POST",
-            f"{IG_USER}/media",
-            {"media_type": "CAROUSEL", "children": ",".join(filhos), "caption": legenda},
-        )
-        esperar_container(c["id"])
-        criacao = c["id"]
+        imagens = [url_imagem(n) for n in post["imagens"]]
+        if len(imagens) == 1:
+            c = api("POST", f"{IG_USER}/media", {"image_url": imagens[0], "caption": legenda})
+            esperar_container(c["id"])
+            criacao = c["id"]
+        else:
+            if not 2 <= len(imagens) <= 10:
+                raise RuntimeError("Carrossel precisa de 2 a 10 imagens")
+            filhos = []
+            for u in imagens:
+                c = api("POST", f"{IG_USER}/media", {"image_url": u, "is_carousel_item": "true"})
+                filhos.append(c["id"])
+            for f in filhos:
+                esperar_container(f)
+            c = api(
+                "POST",
+                f"{IG_USER}/media",
+                {"media_type": "CAROUSEL", "children": ",".join(filhos), "caption": legenda},
+            )
+            esperar_container(c["id"])
+            criacao = c["id"]
     pub = api("POST", f"{IG_USER}/media_publish", {"creation_id": criacao})
     return pub["id"]
+
+
+def conferir(p):
+    """Modo teste: confere se as mídias do post existem."""
+    for n in p.get("imagens", []):
+        checar_imagem(url_imagem(n))
+    if p.get("capa"):
+        checar_imagem(url_imagem(p["capa"]))
+    if p.get("video") and not os.path.isfile(caminho_local(p["video"])):
+        raise RuntimeError(f"Vídeo não encontrado no repositório: {p['video']}")
 
 
 def salvar(dados):
@@ -127,7 +221,7 @@ def main():
 
     if not TOKEN or not IG_USER:
         log("Falta IG_ACCESS_TOKEN ou IG_USER_ID nos Secrets do GitHub. Nada feito.")
-        return 1 if MODO_TESTE else 0
+        return 1 if MODO_TESTE and not CONTA_OPCIONAL else 0
 
     agora = datetime.now(timezone.utc)
     pendentes = [p for p in dados["posts"] if p.get("status") == "pendente"]
@@ -136,9 +230,11 @@ def main():
         conta = api("GET", IG_USER, {"fields": "username"})
         log(f"Token OK. Conta: @{conta.get('username')}")
         for p in pendentes:
-            for n in p["imagens"]:
-                checar_imagem(url_imagem(n))
-            log(f"OK  {p['data_hora']}  {p['id']}  ({len(p['imagens'])} imagem(ns))")
+            conferir(p)
+            log(f"OK  {p['data_hora']}  {p.get('tipo', 'feed'):5}  {p['id']}")
+        if any(p.get("musica") for p in pendentes):
+            aid = buscar_musica(["treino"], 10)
+            log(f"API de áudio: {'OK' if aid else 'sem resultado (Reels sairão sem música)'}")
         log(f"Modo teste: {len(pendentes)} post(s) pendentes conferidos. Nada foi publicado.")
         return 0
 

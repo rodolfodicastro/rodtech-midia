@@ -25,20 +25,39 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Rodar o robô
+      - name: Robô Rodtech (@rodtech.ti)
+        id: rodtech
+        continue-on-error: true
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           MODO_TESTE: ${{ github.event_name == 'workflow_dispatch' && inputs.modo_teste && '1' || '0' }}
         run: python3 robo/publicar.py
 
+      - name: Robô GymFlow (@appgymflow)
+        id: gymflow
+        continue-on-error: true
+        env:
+          IG_USER_ID: "17841453290848004"
+          IG_ACCESS_TOKEN: ${{ secrets.GF_IG_ACCESS_TOKEN }}
+          POSTS_JSON: gymflow/posts.json
+          CONTA_OPCIONAL: "1"
+          MODO_TESTE: ${{ github.event_name == 'workflow_dispatch' && inputs.modo_teste && '1' || '0' }}
+        run: python3 robo/publicar.py
+
       - name: Salvar status no posts.json
         if: always()
         run: |
-          if ! git diff --quiet posts.json; then
+          if ! git diff --quiet posts.json gymflow/posts.json; then
             git config user.name "Robo Rodtech"
             git config user.email "rodtechinformatica@gmail.com"
-            git add posts.json
+            git add posts.json gymflow/posts.json
             git commit -m "Atualiza status dos posts [skip ci]"
             git push
           fi
+
+      - name: Avisar falha
+        if: steps.rodtech.outcome == 'failure' || steps.gymflow.outcome == 'failure'
+        run: |
+          echo "Rodtech: ${{ steps.rodtech.outcome }} | GymFlow: ${{ steps.gymflow.outcome }}"
+          exit 1
