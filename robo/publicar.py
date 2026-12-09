@@ -123,7 +123,7 @@ def enviar_video(params):
     return c["id"]
 
 
-def buscar_musica(buscas, duracao_s):
+def buscar_musica(buscas, duracao_s, semente=""):
     """Procura uma música do catálogo liberado pela Meta. Sem busca = em alta."""
     minimo = int(duracao_s * 1000)
     for q in list(buscas or []) + [None]:
@@ -135,13 +135,16 @@ def buscar_musica(buscas, duracao_s):
         except Exception as e:  # noqa: BLE001
             log(f"  música: busca '{q or 'em alta'}' falhou: {e}")
             continue
-        itens = res.get("data", res if isinstance(res, list) else [])
-        for it in itens:
-            aid = it.get("audio_id") or it.get("id")
-            dur = int(it.get("duration_in_ms") or 0)
-            if aid and (dur == 0 or dur >= minimo):
-                log(f"  música: {it.get('title')} - {it.get('display_artist', '')} (busca: {q or 'em alta'})")
-                return str(aid)
+        itens = res.get("audio") or res.get("data") or (res if isinstance(res, list) else [])
+        boas = [it for it in itens
+                if (it.get("audio_id") or it.get("id"))
+                and int(it.get("duration_in_ms") or 0) in range(0, 10**9)
+                and (int(it.get("duration_in_ms") or 0) == 0 or int(it.get("duration_in_ms")) >= minimo)][:5]
+        if boas:
+            # Varia a escolha entre as 5 primeiras para os Reels não repetirem a mesma faixa.
+            it = boas[sum(map(ord, semente)) % len(boas)]
+            log(f"  música: {it.get('title')} {it.get('display_artist', '')} (busca: {q or 'em alta'})")
+            return str(it.get("audio_id") or it.get("id"))
     return None
 
 
@@ -154,7 +157,7 @@ def publicar(post):
         if post.get("capa"):
             params["cover_url"] = url_imagem(post["capa"])
         musica = post.get("musica")
-        aid = buscar_musica(musica.get("buscas"), post.get("duracao_s", 15)) if musica else None
+        aid = buscar_musica(musica.get("buscas"), post.get("duracao_s", 15), post["id"]) if musica else None
         if aid:
             conf = {"audio_id": aid, "audio_volume": musica.get("volume", 80), "video_volume": 1}
             try:
@@ -233,15 +236,6 @@ def main():
             conferir(p)
             log(f"OK  {p['data_hora']}  {p.get('tipo', 'feed'):5}  {p['id']}")
         if any(p.get("musica") for p in pendentes):
-            for q in ("treino", None):
-                try:
-                    params = {"audio_type": "music", "user_id": IG_USER}
-                    if q:
-                        params["search_query"] = q
-                    bruto = api("GET", "ig_audio", params)
-                    log(f"  ig_audio ({q or 'em alta'}): {json.dumps(bruto, ensure_ascii=False)[:600]}")
-                except Exception as e:  # noqa: BLE001
-                    log(f"  ig_audio ({q or 'em alta'}) erro: {e}")
             aid = buscar_musica(["treino"], 10)
             log(f"API de áudio: {'OK' if aid else 'sem resultado (Reels sairão sem música)'}")
         log(f"Modo teste: {len(pendentes)} post(s) pendentes conferidos. Nada foi publicado.")
