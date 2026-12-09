@@ -233,6 +233,15 @@ def main():
             conferir(p)
             log(f"OK  {p['data_hora']}  {p.get('tipo', 'feed'):5}  {p['id']}")
         if any(p.get("musica") for p in pendentes):
+            for q in ("treino", None):
+                try:
+                    params = {"audio_type": "music", "user_id": IG_USER}
+                    if q:
+                        params["search_query"] = q
+                    bruto = api("GET", "ig_audio", params)
+                    log(f"  ig_audio ({q or 'em alta'}): {json.dumps(bruto, ensure_ascii=False)[:600]}")
+                except Exception as e:  # noqa: BLE001
+                    log(f"  ig_audio ({q or 'em alta'}) erro: {e}")
             aid = buscar_musica(["treino"], 10)
             log(f"API de áudio: {'OK' if aid else 'sem resultado (Reels sairão sem música)'}")
         log(f"Modo teste: {len(pendentes)} post(s) pendentes conferidos. Nada foi publicado.")
