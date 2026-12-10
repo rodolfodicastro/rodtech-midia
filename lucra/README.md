@@ -5,7 +5,7 @@ Mesmo robô da Rodtech (`robo/publicar.py`), lendo `lucra/posts.json`. Usa o tok
 
 - **Feed**: 1 imagem ou carrossel, 1080x1350.
 - **Reels**: vídeo 1080x1920; o robô tenta anexar uma música liberada pela Meta (`musica.buscas`).
-- **Story**: imagem 1080x1920.
+- **Story**: imagem 1080x1920, 3 por dia (manhã, "post novo" 30 min depois do post do dia, e noite).
 
 As artes seguem o manual da marca (repositório monanails, `docs/marca`): fundo lavanda clara,
 Fraunces nos títulos, DM Sans no texto, menta só para o que sobra.

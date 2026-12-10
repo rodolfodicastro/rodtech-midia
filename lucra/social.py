@@ -9,6 +9,7 @@ import asyncio, base64, html, os, re, shutil, subprocess, sys, tempfile
 from playwright.async_api import async_playwright
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+SAIDA = os.path.join(AQUI, 'midia')
 def _ler(p): return open(os.path.join(AQUI, p), encoding='utf-8').read()
 def _b64(p): return base64.b64encode(open(os.path.join(AQUI, p), 'rb').read()).decode()
 
@@ -172,6 +173,14 @@ def slide_story(s):
     if t == 'oferta':
         mid = f'<div class="z">{h(s["h"], s.get("sz", "m"))}<div class="p" style="margin-top:34px">{e(s.get("p", ""))}</div></div>'
         return top + mid + offer()
+    if t == 'novo':
+        img = os.path.join(SAIDA, s['ref'] + ('_capa.jpg' if s['reels'] else ('_1.jpg' if os.path.exists(os.path.join(SAIDA, s['ref'] + '_1.jpg')) else '.jpg')))
+        b64 = base64.b64encode(open(img, 'rb').read()).decode()
+        w = 470 if s['reels'] else 700
+        mid = (f'<div class="z" style="text-align:center">{kick("Hoje no perfil")}'
+               f'<div style="margin:36px 0 44px">{h(s["h"], "m")}</div>'
+               f'<img src="data:image/jpeg;base64,{b64}" style="width:{w}px;border-radius:34px;box-shadow:0 30px 70px rgba(31,42,68,.18);display:block;margin:0 auto"></div>')
+        return top + mid + f'<div class="z p" style="text-align:center;font-size:32px">{e(s["p"])}</div>'
     if t == 'festa':
         mid = (f'<div class="z" style="text-align:center"><div style="width:240px;height:240px;margin:0 auto 64px">{LUA_CHEIA}</div>'
                f'{h(s["h"], s.get("sz", "m"))}<div class="p" style="margin-top:40px">{e(s.get("p", ""))}</div></div>')
@@ -257,7 +266,8 @@ async def render_reels(pg, r, saida, fps=30):
 async def main():
     sys.path.insert(0, AQUI)
     from conteudo import FEED_POSTS, STORIES, REELS
-    saida = sys.argv[1]; so = set(sys.argv[2:])
+    global SAIDA
+    saida = sys.argv[1]; so = set(sys.argv[2:]); SAIDA = saida
     os.makedirs(saida, exist_ok=True)
     async with async_playwright() as pw:
         b = await pw.chromium.launch()
@@ -271,16 +281,16 @@ async def main():
                 await pg.set_content(doc(FEED, body)); await pg.wait_for_timeout(120)
                 nome = p['id'] + (f'_{i}' if n > 1 else '') + '.jpg'
                 await pg.screenshot(path=os.path.join(saida, nome), type='jpeg', quality=92)
+        for r in REELS:
+            if so and r['id'] not in so: continue
+            tot = await render_reels(pg, r, saida)
+            print(f"reels {r['id']}: {tot:.1f}s")
         for s in STORIES:
             if so and s['id'] not in so: continue
             body = f'<div class="fr story">{bg(True)}{slide_story(s)}</div>'
             await pg.set_viewport_size({'width': 1080, 'height': 1920})
             await pg.set_content(doc(STORY, body)); await pg.wait_for_timeout(120)
             await pg.screenshot(path=os.path.join(saida, s['id'] + '.jpg'), type='jpeg', quality=92)
-        for r in REELS:
-            if so and r['id'] not in so: continue
-            tot = await render_reels(pg, r, saida)
-            print(f"reels {r['id']}: {tot:.1f}s")
         await b.close()
 
 if __name__ == '__main__':

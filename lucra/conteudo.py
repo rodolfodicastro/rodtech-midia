@@ -204,3 +204,154 @@ REELS = [
    {"dur": 3.6, "linhas": [("offer", NOTA)]}],
   "legenda": "Se você atende com hora marcada, o Lucra foi feito para você. 💜"},
 ]
+
+# ---------------------------------------------------------------------------
+# Segunda leva (mais volume): 1 post ou Reels todo dia, 3 stories por dia.
+# ---------------------------------------------------------------------------
+FEED_POSTS += [
+ {"id": "2026-12-19_preco-servico", "data": "2026-12-19T11:30", "slides": [
+   {"t": "capa", "kick": "Precificação", "h": "Seu preço está *pagando* a conta?",
+    "p": "4 coisas que precisam caber no valor de cada serviço."},
+   {"t": "passo", "n": "01", "h": "O *material* usado", "p": "Tudo o que sai do estoque naquele atendimento, até o descartável."},
+   {"t": "passo", "n": "02", "h": "Uma parte dos custos *fixos*", "p": "Aluguel, luz e internet existem mesmo no dia sem cliente. Cada serviço ajuda a pagar."},
+   {"t": "passo", "n": "03", "h": "A taxa da *maquininha*", "p": "Se a cliente paga no crédito, uma parte do valor fica com a operadora."},
+   {"t": "passo", "n": "04", "h": "O *seu* tempo", "p": "Sobrar dinheiro é o objetivo. Se não sobra, o preço não está pagando o seu trabalho."},
+   {"t": "cta", "h": "Veja se está *sobrando*", "p": "Com o lucro real do mês no Lucra, fica claro se a sua tabela de preços está funcionando."}],
+  "legenda": "Preço bom não é o mais barato da rua. É o que paga tudo e ainda deixa dinheiro para você. 💜\n\nSalva para revisar a sua tabela antes de janeiro."},
+
+ {"id": "2026-12-27_meios-pagamento", "data": "2026-12-27T11:30", "slides": [
+   {"t": "frase", "kick": "Relatórios", "h": "Pix, cartão ou dinheiro: *quanto* entrou de cada?",
+    "p": "O Lucra separa o mês por forma de pagamento. Fica fácil conferir a maquininha e o extrato do banco."}],
+  "legenda": "Conferir a maquininha no fim do mês não precisa virar uma tarde inteira. 🧾\n\nNo relatório do Lucra, você vê quanto entrou no Pix, no crédito, no débito e no dinheiro."},
+
+ {"id": "2026-12-31_balanco-ano", "data": "2026-12-31T11:30", "slides": [
+   {"t": "capa", "kick": "Balanço de 2026", "h": "Como foi o seu *ano*, mês a mês?", "p": "3 perguntas para fazer antes de 2027."},
+   {"t": "passo", "n": "01", "h": "Qual foi o *melhor* mês?", "p": "E o que aconteceu nele: mais clientes, um serviço novo, uma data especial?"},
+   {"t": "passo", "n": "02", "h": "Qual foi o mês mais *fraco*?", "p": "Se ele se repete todo ano, dá para se preparar antes: guardar, divulgar, criar um pacote."},
+   {"t": "passo", "n": "03", "h": "Quanto *sobrou* no ano?", "p": "Não o faturamento: o lucro. É esse número que diz se o studio está crescendo."},
+   {"t": "cta", "h": "O Lucra mostra o *balanço anual*", "p": "Faturamento, custos e lucro de cada mês, numa tela só."}],
+  "legenda": "Último dia do ano é dia de olhar para trás com carinho e com números. ✨\n\nSalva essas 3 perguntas e responde com calma."},
+
+ {"id": "2027-01-10_salario", "data": "2027-01-10T11:30", "slides": [
+   {"t": "capa", "kick": "Dinheiro do studio", "h": "Você se paga um *salário*?", "p": "Misturar o seu dinheiro com o do studio é o jeito mais rápido de perder o controle."},
+   {"t": "passo", "n": "01", "h": "Contas *separadas*", "p": "Uma conta para o studio, outra para você. O que é do negócio fica no negócio."},
+   {"t": "passo", "n": "02", "h": "Um valor *fixo* por mês", "p": "Defina quanto você tira do studio e transfira sempre no mesmo dia."},
+   {"t": "passo", "n": "03", "h": "O resto *fica*", "p": "O que sobra vira reserva para o mês fraco, o material novo ou o curso que você quer fazer."},
+   {"t": "cta", "h": "Saiba quanto *pode* tirar", "p": "Com o lucro real do mês no Lucra, você define o seu salário sem chute."}],
+  "legenda": "Dona de studio também merece salário. 💜\n\nSalva esse post e começa 2027 com o seu dinheiro e o do studio separados."},
+]
+
+REELS += [
+ {"id": "2026-12-14_reels-cobra-sobra", "data": "2026-12-14T19:00", "cenas": [
+   {"dur": 2.6, "linhas": [("hm", "Quanto você *cobra*?")]},
+   {"dur": 2.6, "linhas": [("hm", "Agora: quanto *sobra*?")]},
+   {"dur": 3.4, "linhas": [("hs", "Se a resposta é \"não sei\", você não está sozinha.")]},
+   {"dur": 3.2, "linhas": [("hs", "O Lucra mostra o [lucro real] do mês, atendimento por atendimento.")]},
+   {"dur": 3.6, "linhas": [("offer", NOTA)]}],
+  "legenda": "Cobrar bem é o primeiro passo. Saber quanto sobra é o segundo. 💜"},
+
+ {"id": "2026-12-18_reels-3-erros", "data": "2026-12-18T19:00", "cenas": [
+   {"dur": 3.0, "linhas": [("kick", "Dinheiro do studio"), ("hm", "3 erros que *comem* o seu lucro")]},
+   {"dur": 3.0, "linhas": [("num", "1"), ("hs", "Não anotar o *material*")]},
+   {"dur": 3.0, "linhas": [("num", "2"), ("hs", "Esquecer a taxa da *maquininha*")]},
+   {"dur": 3.0, "linhas": [("num", "3"), ("hs", "Misturar a sua conta com a do *studio*")]},
+   {"dur": 3.6, "linhas": [("offer", NOTA)]}],
+  "legenda": "Qual desses você já cometeu? Conta aqui. 👇"},
+
+ {"id": "2026-12-20_reels-domingo", "data": "2026-12-20T19:00", "cenas": [
+   {"dur": 2.8, "linhas": [("kick", "Domingo"), ("hm", "5 minutos para fechar a *semana*")]},
+   {"dur": 3.8, "linhas": [("li", "Confira os atendimentos lançados"), ("li", "Anote as compras de material"), ("li", "Veja as contas da semana que vem")]},
+   {"dur": 3.0, "linhas": [("hs", "E olhe quanto falta para a *meta* do mês")]},
+   {"dur": 3.6, "linhas": [("offer", NOTA)]}],
+  "legenda": "Cinco minutos no domingo evitam o susto no fim do mês. ☕"},
+
+ {"id": "2026-12-23_reels-pix-cartao", "data": "2026-12-23T19:00", "cenas": [
+   {"dur": 2.8, "linhas": [("hm", "Pix, cartão ou *dinheiro*?")]},
+   {"dur": 3.0, "linhas": [("hs", "No fim do mês, você sabe *quanto* entrou de cada?")]},
+   {"dur": 3.6, "linhas": [("li", "Pix"), ("li", "Crédito e débito"), ("li", "Dinheiro")]},
+   {"dur": 3.0, "linhas": [("hs", "O Lucra separa tudo num *relatório*")]},
+   {"dur": 3.6, "linhas": [("offer", NOTA)]}],
+  "legenda": "Conferir a maquininha e o banco fica bem mais rápido assim. 🧾"},
+
+ {"id": "2026-12-24_reels-vespera", "data": "2026-12-24T10:00", "cenas": [
+   {"dur": 2.8, "linhas": [("hm", "Véspera de Natal no *studio*")]},
+   {"dur": 3.0, "linhas": [("hs", "Agenda cheia, cliente atrás de cliente...")]},
+   {"dur": 3.2, "linhas": [("hs", "Lance cada atendimento *na hora*"), ("p", "Um toque e o caixa do dia se atualiza.")]},
+   {"dur": 3.2, "linhas": [("hm", "E depois, *descanse*. 💜")]},
+   {"dur": 3.6, "linhas": [("offer", NOTA)]}],
+  "legenda": "Bom trabalho hoje. E depois, bom descanso. 🎄"},
+
+ {"id": "2026-12-28_reels-anamnese", "data": "2026-12-28T19:00", "cenas": [
+   {"dur": 2.8, "linhas": [("hm", "Ficha de *papel*?")]},
+   {"dur": 3.0, "linhas": [("num", "1"), ("hs", "Envie o *link* da ficha pelo WhatsApp")]},
+   {"dur": 3.0, "linhas": [("num", "2"), ("hs", "A cliente responde pelo *celular*")]},
+   {"dur": 3.0, "linhas": [("num", "3"), ("hs", "Tudo fica guardado na *ficha* dela")]},
+   {"dur": 3.6, "linhas": [("offer", NOTA)]}],
+  "legenda": "Alergias, cuidados e observações: tudo à mão antes do atendimento. 📋"},
+
+ {"id": "2027-01-03_reels-contas", "data": "2027-01-03T19:00", "cenas": [
+   {"dur": 2.8, "linhas": [("hm", "Esqueceu a conta de *luz* de novo?")]},
+   {"dur": 3.2, "linhas": [("hs", "No Lucra, cada conta fixa tem o dia de *vencimento*")]},
+   {"dur": 3.2, "linhas": [("hs", "O app avisa o que vence *hoje* e *amanhã*")]},
+   {"dur": 3.0, "linhas": [("hs", "Você marca como paga com *um toque*")]},
+   {"dur": 3.6, "linhas": [("offer", NOTA)]}],
+  "legenda": "Conta lembrada a tempo é juros que você não paga. 🗓️"},
+
+ {"id": "2027-01-09_reels-anual", "data": "2027-01-09T19:00", "cenas": [
+   {"dur": 2.8, "linhas": [("hm", "Quer pagar *menos*?")]},
+   {"dur": 3.2, "linhas": [("kick", "Plano anual"), ("h", "R$ 299 por *ano*")]},
+   {"dur": 3.0, "linhas": [("hm", "São [2 meses grátis].")]},
+   {"dur": 3.0, "linhas": [("hs", "Ou mensal, R$ 29,90, *sem fidelidade*")]},
+   {"dur": 3.6, "linhas": [("offer", NOTA)]}],
+  "legenda": "Dois jeitos de assinar o Lucra. Os dois com tudo incluso. 💜"},
+]
+
+# Stories da noite (21:00): dicas, perguntas e bastidores
+STORIES += [
+ {"id": "2026-12-14_story-noite", "data": "2026-12-14T21:00", "t": "pergunta", "h": "Você separa o seu dinheiro do *studio*?", "p": "Sim, não ou mais ou menos? 😅"},
+ {"id": "2026-12-15_story-noite", "data": "2026-12-15T21:00", "t": "dica", "kick": "Antes de dormir", "h": "Confira a agenda de *amanhã*", "p": "E mande o lembrete para quem ainda não confirmou."},
+ {"id": "2026-12-16_story-noite", "data": "2026-12-16T21:00", "t": "lista", "h": "O que entra no *lucro real*", "itens": ["Tudo o que entrou", "Menos os custos fixos", "Menos material e imprevistos", "Menos as taxas da maquininha"]},
+ {"id": "2026-12-17_story-noite", "data": "2026-12-17T21:00", "t": "pergunta", "h": "Quantas clientes *faltaram* este mês?", "p": "Responde com um número. Sem julgamento. 🙈"},
+ {"id": "2026-12-18_story-noite", "data": "2026-12-18T21:00", "t": "dica", "h": "Material subiu? *Anote*.", "p": "É assim que você percebe a hora de ajustar o preço."},
+ {"id": "2026-12-19_story-noite", "data": "2026-12-19T21:00", "t": "oferta", "h": "Uma tela para o seu *mês*", "p": "Quanto entrou, quanto saiu e quanto sobrou."},
+ {"id": "2026-12-20_story-noite", "data": "2026-12-20T21:00", "t": "pergunta", "h": "Qual o dia mais *cheio* da sua semana?", "p": "Sábado ganha sempre? 👀"},
+ {"id": "2026-12-21_story-noite", "data": "2026-12-21T21:00", "t": "dica", "kick": "Link na bio", "h": "Esconda o que não quer *mostrar*", "p": "No Lucra, cada serviço pode ficar visível ou oculto no link público."},
+ {"id": "2026-12-22_story-noite", "data": "2026-12-22T21:00", "t": "lista", "h": "Funciona *onde* você estiver", "itens": ["No celular", "No tablet", "No computador", "Entrando com a conta Google"]},
+ {"id": "2026-12-23_story-noite", "data": "2026-12-23T21:00", "t": "pergunta", "h": "Seu studio abre entre o Natal e o *Ano Novo*?", "p": "Conta como fica a agenda."},
+ {"id": "2026-12-24_story-noite", "data": "2026-12-24T21:00", "t": "festa", "h": "Feliz *Natal*", "p": "Que a noite seja de descanso e de gente querida. 💜"},
+ {"id": "2026-12-25_story-noite", "data": "2026-12-25T21:00", "t": "dica", "kick": "Dia de descanso", "h": "Descansar também é *gestão*", "p": "Profissional cansada atende pior e cobra menos. Cuide de você."},
+ {"id": "2026-12-26_story-noite", "data": "2026-12-26T21:00", "t": "pergunta", "h": "Qual serviço você quer *vender mais* em 2027?", "p": "Escreve aqui. ✨"},
+ {"id": "2026-12-27_story-noite", "data": "2026-12-27T21:00", "t": "dica", "h": "Confira a *maquininha* com o banco", "p": "Diferença pequena todo mês vira dinheiro perdido no ano."},
+ {"id": "2026-12-28_story-noite", "data": "2026-12-28T21:00", "t": "lista", "h": "Ciclo de *retorno* comum", "itens": ["Manutenção de cílios: uns 20 dias", "Sobrancelha: uns 30 dias", "Unhas: uns 20 dias", "Você define o seu no Lucra"]},
+ {"id": "2026-12-29_story-noite", "data": "2026-12-29T21:00", "t": "dica", "kick": "Virada", "h": "Fechou dezembro? *Guarde* o número", "p": "Ele vira a base da sua meta de janeiro."},
+ {"id": "2026-12-30_story-noite", "data": "2026-12-30T21:00", "t": "pergunta", "h": "Uma palavra para o seu *2026*:", "p": "Responde aqui. 💬"},
+ {"id": "2026-12-31_story-noite", "data": "2026-12-31T21:00", "t": "festa", "h": "Boa *virada*", "p": "Que 2027 deixe mais para você. ✨"},
+ {"id": "2027-01-01_story-noite", "data": "2027-01-01T21:00", "t": "pergunta", "h": "Qual a sua *meta* para 2027?", "p": "Meta escrita tem mais chance de acontecer."},
+ {"id": "2027-01-02_story-noite", "data": "2027-01-02T21:00", "t": "dica", "kick": "Janeiro", "h": "Chame as clientes de *dezembro*", "p": "Quem fez no fim do ano já está no prazo de voltar."},
+ {"id": "2027-01-03_story-noite", "data": "2027-01-03T21:00", "t": "oferta", "h": "Nunca mais esqueça uma *conta*", "p": "O Lucra avisa o que vence hoje e amanhã."},
+ {"id": "2027-01-04_story-noite", "data": "2027-01-04T21:00", "t": "lista", "h": "Na ficha de *anamnese*", "itens": ["Histórico de saúde", "Alergias a produtos", "Contraindicações", "Observações da cliente"]},
+ {"id": "2027-01-05_story-noite", "data": "2027-01-05T21:00", "t": "pergunta", "h": "Sua cliente marca pelo *link* ou pelo WhatsApp?", "p": "Conta como é hoje."},
+ {"id": "2027-01-06_story-noite", "data": "2027-01-06T21:00", "t": "dica", "h": "Conta paga? *Marque* na hora", "p": "Assim o lucro do mês mostra a verdade."},
+ {"id": "2027-01-07_story-noite", "data": "2027-01-07T21:00", "t": "lista", "h": "Para *quem* é o Lucra", "itens": ["Lash e sobrancelha", "Unhas e podologia", "Cabelo e maquiagem", "Estética e bem-estar"]},
+ {"id": "2027-01-08_story-noite", "data": "2027-01-08T21:00", "t": "dica", "h": "Revise a *meta* no meio do mês", "p": "Dá tempo de ajustar a agenda antes do fim."},
+ {"id": "2027-01-09_story-noite", "data": "2027-01-09T21:00", "t": "pergunta", "h": "Mensal ou *anual*?", "p": "Qual combina mais com você?"},
+ {"id": "2027-01-10_story-noite", "data": "2027-01-10T21:00", "t": "oferta", "h": "Comece a semana sabendo seu *lucro*", "p": "Agenda, clientes e o lucro real num app só."},
+]
+
+
+# Story "post novo": todo dia, 30 minutos depois do primeiro post do dia, um story chamando para ele.
+def _novos():
+    from datetime import datetime, timedelta
+    por_dia = {}
+    for p in sorted(FEED_POSTS + REELS, key=lambda x: x['data']):
+        por_dia.setdefault(p['data'][:10], p)
+    out = []
+    for dia, p in sorted(por_dia.items()):
+        quando = (datetime.fromisoformat(p['data']) + timedelta(minutes=30)).strftime('%Y-%m-%dT%H:%M')
+        reels = 'cenas' in p
+        out.append({"id": f"{dia}_story-novo", "data": quando, "t": "novo", "ref": p['id'], "reels": reels,
+                    "h": "*Reels* novo no perfil" if reels else "Post *novo* no perfil",
+                    "p": "Toque no nosso perfil para ver." if reels else "Toque no nosso perfil e salve para depois."})
+    return out
+
+STORIES += _novos()
