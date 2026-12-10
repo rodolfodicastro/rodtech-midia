@@ -45,19 +45,30 @@ jobs:
           MODO_TESTE: ${{ github.event_name == 'workflow_dispatch' && inputs.modo_teste && '1' || '0' }}
         run: python3 robo/publicar.py
 
+      - name: Robô Lucra Studio (@lucrastudio)
+        id: lucra
+        continue-on-error: true
+        env:
+          IG_USER_ID: "17841450899685570"
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          POSTS_JSON: lucra/posts.json
+          CONTA_OPCIONAL: "1"
+          MODO_TESTE: ${{ github.event_name == 'workflow_dispatch' && inputs.modo_teste && '1' || '0' }}
+        run: python3 robo/publicar.py
+
       - name: Salvar status no posts.json
         if: always()
         run: |
-          if ! git diff --quiet posts.json gymflow/posts.json; then
+          if ! git diff --quiet posts.json gymflow/posts.json lucra/posts.json; then
             git config user.name "Robo Rodtech"
             git config user.email "rodtechinformatica@gmail.com"
-            git add posts.json gymflow/posts.json
+            git add posts.json gymflow/posts.json lucra/posts.json
             git commit -m "Atualiza status dos posts [skip ci]"
             git push
           fi
 
       - name: Avisar falha
-        if: steps.rodtech.outcome == 'failure' || steps.gymflow.outcome == 'failure'
+        if: steps.rodtech.outcome == 'failure' || steps.gymflow.outcome == 'failure' || steps.lucra.outcome == 'failure'
         run: |
-          echo "Rodtech: ${{ steps.rodtech.outcome }} | GymFlow: ${{ steps.gymflow.outcome }}"
+          echo "Rodtech: ${{ steps.rodtech.outcome }} | GymFlow: ${{ steps.gymflow.outcome }} | Lucra: ${{ steps.lucra.outcome }}"
           exit 1
