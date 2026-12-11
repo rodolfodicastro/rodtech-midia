@@ -3,6 +3,65 @@
   "robo_ativo": true,
   "posts": [
     {
+      "id": "2026-12-11_story",
+      "tipo": "story",
+      "data_hora": "2026-12-11T15:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-11_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-11_prazer-gymflow",
+      "tipo": "feed",
+      "data_hora": "2026-12-11T18:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-11_prazer-gymflow_1.jpg",
+        "gymflow/midia/2026-12-11_prazer-gymflow_2.jpg",
+        "gymflow/midia/2026-12-11_prazer-gymflow_3.jpg"
+      ],
+      "legenda": "Chegou o GymFlow por aqui! 💚\n\nUm sistema de gestão pensado para quem toca academia, studio, box ou trabalha como personal: alunos, planos, mensalidades, cobrança pelo WhatsApp e caixa num app só.\n\nSegue o perfil: todo dia tem dica de gestão para a sua academia.\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-12_story",
+      "tipo": "story",
+      "data_hora": "2026-12-12T09:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-12_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-12_cobranca-whatsapp",
+      "tipo": "feed",
+      "data_hora": "2026-12-12T12:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-12_cobranca-whatsapp.jpg"
+      ],
+      "legenda": "Cobrar aluno é a parte que quase todo dono de academia empurra para depois. 😬\n\nCom o GymFlow, você vê quem está em atraso e manda a mensagem pronta pelo WhatsApp, com a sua chave Pix junto.\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-13_story",
+      "tipo": "story",
+      "data_hora": "2026-12-13T09:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-13_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-13_quantos-alunos",
+      "tipo": "feed",
+      "data_hora": "2026-12-13T12:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-13_quantos-alunos.jpg"
+      ],
+      "legenda": "Responde aqui nos comentários: quantos alunos ativos você tem hoje? 👇\n\nNo GymFlow essa resposta está na tela inicial, sem conta de cabeça.\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-14_story",
       "tipo": "story",
       "data_hora": "2026-12-14T09:00:00-03:00",
@@ -136,12 +195,33 @@
       "status": "pendente"
     },
     {
+      "id": "2026-12-19_esquecer-de-cobrar",
+      "tipo": "feed",
+      "data_hora": "2026-12-19T12:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-19_esquecer-de-cobrar.jpg"
+      ],
+      "legenda": "Cada mensalidade esquecida é dinheiro que sai do seu caixa sem você perceber. 💸\n\nOrganize as cobranças antes de janeiro chegar.\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-20_story",
       "tipo": "story",
       "data_hora": "2026-12-20T09:00:00-03:00",
       "imagens": [
         "gymflow/midia/2026-12-20_story.jpg"
       ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-20_checklist-fim-de-ano",
+      "tipo": "feed",
+      "data_hora": "2026-12-20T12:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-20_checklist-fim-de-ano_1.jpg",
+        "gymflow/midia/2026-12-20_checklist-fim-de-ano_2.jpg"
+      ],
+      "legenda": "Domingo é um bom dia para olhar a academia com calma. ✅\n\nSalva esse checklist e confere item por item antes da virada.\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
       "status": "pendente"
     },
     {
@@ -222,6 +302,16 @@
       "status": "pendente"
     },
     {
+      "id": "2026-12-24_horario-feriado",
+      "tipo": "feed",
+      "data_hora": "2026-12-24T10:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-24_horario-feriado.jpg"
+      ],
+      "legenda": "Dica rápida de véspera: manda hoje para os alunos o horário de funcionamento do Natal e do Ano Novo. 🎄\n\nAluno bem avisado é aluno que não se frustra.\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-25_story",
       "tipo": "story",
       "data_hora": "2026-12-25T09:00:00-03:00",
@@ -275,6 +365,16 @@
       "imagens": [
         "gymflow/midia/2026-12-27_story.jpg"
       ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-27_janeiro-em-5-dias",
+      "tipo": "feed",
+      "data_hora": "2026-12-27T12:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-27_janeiro-em-5-dias.jpg"
+      ],
+      "legenda": "Janeiro é o mês com mais matrículas do ano. ⏳\n\nQuem chega organizado aproveita. Quem chega na planilha, se enrola.\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
       "status": "pendente"
     },
     {
@@ -358,6 +458,16 @@
       "status": "pendente"
     },
     {
+      "id": "2026-12-31_reveillon",
+      "tipo": "feed",
+      "data_hora": "2026-12-31T10:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2026-12-31_reveillon.jpg"
+      ],
+      "legenda": "Feliz Réveillon! 🥂💚\nQue 2027 seja o ano da academia cheia e da gestão leve.\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
       "id": "2027-01-01_story",
       "tipo": "story",
       "data_hora": "2027-01-01T09:00:00-03:00",
@@ -411,6 +521,16 @@
       "imagens": [
         "gymflow/midia/2027-01-03_story.jpg"
       ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-03_aluno-novo",
+      "tipo": "feed",
+      "data_hora": "2027-01-03T12:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2027-01-03_aluno-novo.jpg"
+      ],
+      "legenda": "Janeiro é o mês das matrículas. 📈\n\nCadastrar o aluno no momento da matrícula evita o famoso \"depois eu anoto\" que vira mensalidade perdida.\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
       "status": "pendente"
     },
     {
@@ -547,12 +667,73 @@
       "status": "pendente"
     },
     {
+      "id": "2027-01-09_quem-pagou",
+      "tipo": "feed",
+      "data_hora": "2027-01-09T12:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2027-01-09_quem-pagou.jpg"
+      ],
+      "legenda": "Se para responder essa pergunta você precisa abrir o WhatsApp e procurar comprovante por comprovante, o GymFlow é para você. 😅\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
       "id": "2027-01-10_story",
       "tipo": "story",
       "data_hora": "2027-01-10T09:00:00-03:00",
       "imagens": [
         "gymflow/midia/2027-01-10_story.jpg"
       ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-10_revisao-janeiro",
+      "tipo": "feed",
+      "data_hora": "2027-01-10T12:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2027-01-10_revisao-janeiro_1.jpg",
+        "gymflow/midia/2027-01-10_revisao-janeiro_2.jpg"
+      ],
+      "legenda": "Domingo de revisão. ✅ Salva e confere antes da segunda quinzena de janeiro.\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-08_carnaval",
+      "tipo": "feed",
+      "data_hora": "2027-02-08T10:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2027-02-08_carnaval.jpg"
+      ],
+      "legenda": "Bom Carnaval para todos os alunos, professores e donos de academia! 🎉\nAvisou o horário de funcionamento dos dias de folia? 😉\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-08_dia-da-mulher",
+      "tipo": "feed",
+      "data_hora": "2027-03-08T10:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2027-03-08_dia-da-mulher.jpg"
+      ],
+      "legenda": "Hoje é dia delas. 💚\nUm salve a todas as mulheres que comandam academias, studios e boxes, que dão aula e que não faltam no treino.\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-15_dia-do-consumidor",
+      "tipo": "feed",
+      "data_hora": "2027-03-15T12:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2027-03-15_dia-do-consumidor.jpg"
+      ],
+      "legenda": "Hoje é Dia do Consumidor. 🛒\n\nNa academia, o seu consumidor é o aluno. E nada irrita mais um aluno do que cobrança errada ou confusa. Organização também é atendimento.\n\n✅ 14 dias grátis com o plano Gestão, sem cartão de crédito e sem pré-cadastro.\n(A catraca não entra no teste.)\n👉 Link na bio: gymflow.com.br\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-28_pascoa",
+      "tipo": "feed",
+      "data_hora": "2027-03-28T10:00:00-03:00",
+      "imagens": [
+        "gymflow/midia/2027-03-28_pascoa.jpg"
+      ],
+      "legenda": "Feliz Páscoa! 🐰💚\nQue seja um domingo de descanso e de família.\n\n#GymFlow #GestaoDeAcademia #Academia #Studio #DonoDeAcademia #Personal #Crossfit",
       "status": "pendente"
     }
   ]

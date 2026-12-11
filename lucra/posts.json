@@ -3,6 +3,93 @@
  "robo_ativo": true,
  "posts": [
   {
+   "id": "2026-12-11_story",
+   "tipo": "story",
+   "data_hora": "2026-12-11T15:00:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-11_story.jpg"
+   ],
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-11_prazer-lucra",
+   "tipo": "feed",
+   "data_hora": "2026-12-11T17:30:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-11_prazer-lucra_1.jpg",
+    "lucra/midia/2026-12-11_prazer-lucra_2.jpg",
+    "lucra/midia/2026-12-11_prazer-lucra_3.jpg",
+    "lucra/midia/2026-12-11_prazer-lucra_4.jpg"
+   ],
+   "legenda": "Chegou o Lucra Studio por aqui! 💜\n\nUm app para quem atende sozinha ou com equipe e quer saber, de verdade, quanto sobra no fim do mês: agenda, clientes, lembretes no WhatsApp e o lucro real do studio.\n\nSegue o perfil: todo dia tem dica de gestão para o seu studio.\n\n💜 Lucra Studio: agenda, clientes e o lucro real do seu studio, no celular.\nR$ 29,90/mês, sem fidelidade.\n👉 Link na bio: lucrastudio.com.br\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-11_story-noite",
+   "tipo": "story",
+   "data_hora": "2026-12-11T21:00:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-11_story-noite.jpg"
+   ],
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-12_story",
+   "tipo": "story",
+   "data_hora": "2026-12-12T08:30:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-12_story.jpg"
+   ],
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-12_sabado-cheio",
+   "tipo": "feed",
+   "data_hora": "2026-12-12T11:30:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-12_sabado-cheio.jpg"
+   ],
+   "legenda": "Sábado é dia de agenda lotada. 💅\n\nLançar o atendimento assim que termina é o jeito mais simples de não perder dinheiro de vista.\n\n💜 Lucra Studio: agenda, clientes e o lucro real do seu studio, no celular.\nR$ 29,90/mês, sem fidelidade.\n👉 Link na bio: lucrastudio.com.br\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-12_story-noite",
+   "tipo": "story",
+   "data_hora": "2026-12-12T21:00:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-12_story-noite.jpg"
+   ],
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-13_story",
+   "tipo": "story",
+   "data_hora": "2026-12-13T08:30:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-13_story.jpg"
+   ],
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-13_cliente-que-volta",
+   "tipo": "feed",
+   "data_hora": "2026-12-13T11:30:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-13_cliente-que-volta.jpg"
+   ],
+   "legenda": "Trazer de volta quem já conhece o seu trabalho é bem mais fácil do que conquistar uma cliente nova. 💭\n\nVocê sabe quantas clientes passaram do prazo de voltar este mês?\n\n💜 Lucra Studio: agenda, clientes e o lucro real do seu studio, no celular.\nR$ 29,90/mês, sem fidelidade.\n👉 Link na bio: lucrastudio.com.br\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-13_story-noite",
+   "tipo": "story",
+   "data_hora": "2026-12-13T21:00:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-13_story-noite.jpg"
+   ],
+   "status": "pendente"
+  },
+  {
    "id": "2026-12-14_story",
    "tipo": "story",
    "data_hora": "2026-12-14T08:30:00-03:00",
@@ -1263,6 +1350,46 @@
    "imagens": [
     "lucra/midia/2027-01-10_story-noite.jpg"
    ],
+   "status": "pendente"
+  },
+  {
+   "id": "2027-02-08_carnaval",
+   "tipo": "feed",
+   "data_hora": "2027-02-08T10:00:00-03:00",
+   "imagens": [
+    "lucra/midia/2027-02-08_carnaval.jpg"
+   ],
+   "legenda": "Bom Carnaval para todas as profissionais da beleza! 🎉💜\nDepois da maratona de atendimentos antes da folia, você merece descansar.\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
+   "status": "pendente"
+  },
+  {
+   "id": "2027-03-08_dia-da-mulher",
+   "tipo": "feed",
+   "data_hora": "2027-03-08T10:00:00-03:00",
+   "imagens": [
+    "lucra/midia/2027-03-08_dia-da-mulher.jpg"
+   ],
+   "legenda": "Feliz Dia Internacional da Mulher. 💜\nA maioria dos studios de beleza do Brasil é tocada por mulheres empreendedoras. Hoje a homenagem é para você.\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
+   "status": "pendente"
+  },
+  {
+   "id": "2027-03-15_dia-do-consumidor",
+   "tipo": "feed",
+   "data_hora": "2027-03-15T11:30:00-03:00",
+   "imagens": [
+    "lucra/midia/2027-03-15_dia-do-consumidor.jpg"
+   ],
+   "legenda": "Hoje é Dia do Consumidor. 🛍️\n\nNo studio, encantar a cliente começa antes do atendimento: confirmar o horário, respeitar o tempo dela e lembrar a hora de voltar.\n\n💜 Lucra Studio: agenda, clientes e o lucro real do seu studio, no celular.\nR$ 29,90/mês, sem fidelidade.\n👉 Link na bio: lucrastudio.com.br\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
+   "status": "pendente"
+  },
+  {
+   "id": "2027-03-28_pascoa",
+   "tipo": "feed",
+   "data_hora": "2027-03-28T10:00:00-03:00",
+   "imagens": [
+    "lucra/midia/2027-03-28_pascoa.jpg"
+   ],
+   "legenda": "Feliz Páscoa! 🐰💜\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
    "status": "pendente"
   }
  ]

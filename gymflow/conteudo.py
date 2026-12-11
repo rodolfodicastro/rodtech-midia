@@ -195,3 +195,74 @@ REELS = [
    {"dur": 3.6, "linhas": [("offer", NOTA)]}],
   "legenda": "Seu dinheiro vai direto para você. O GymFlow organiza, registra e ajuda a cobrar. 💸"},
 ]
+
+# ---- Reforço de constância (11/12/2026): post diário nos dias vazios e datas comemorativas ----
+NOVOS_FEED = [
+ {"id": "2026-12-11_prazer-gymflow", "data": "2026-12-11T18:00", "slides": [
+   {"t": "capa", "kick": "Prazer, GymFlow", "h": "A gestão da sua academia *num app só*", "sz": "m",
+    "p": "Para academias, studios, boxes e personal trainers."},
+   {"t": "lista", "h": "O que você *controla*", "itens": ["Alunos e planos", "Mensalidades em dia e em atraso", "Cobrança pelo WhatsApp com o seu Pix", "Caixa: entradas e saídas", "Catraca Control iD (add-on)"]},
+   {"t": "cta", "h": "Teste *agora*", "p": "Conta criada na hora, sem pré-cadastro."}],
+  "legenda": "Chegou o GymFlow por aqui! 💚\n\nUm sistema de gestão pensado para quem toca academia, studio, box ou trabalha como personal: alunos, planos, mensalidades, cobrança pelo WhatsApp e caixa num app só.\n\nSegue o perfil: todo dia tem dica de gestão para a sua academia."},
+ {"id": "2026-12-12_cobranca-whatsapp", "data": "2026-12-12T12:00", "slides": [
+   {"t": "frase", "kick": "Cobrança", "h": "Mensalidade atrasada não se cobra *sozinha*.",
+    "p": "No GymFlow, a cobrança sai pelo WhatsApp, educada e com o seu Pix, em poucos toques."}],
+  "legenda": "Cobrar aluno é a parte que quase todo dono de academia empurra para depois. 😬\n\nCom o GymFlow, você vê quem está em atraso e manda a mensagem pronta pelo WhatsApp, com a sua chave Pix junto."},
+ {"id": "2026-12-13_quantos-alunos", "data": "2026-12-13T12:00", "slides": [
+   {"t": "frase", "kick": "Pergunta rápida", "h": "Quantos alunos *ativos* você tem hoje?",
+    "p": "Se precisou abrir planilha ou pensar muito, está na hora de organizar."}],
+  "legenda": "Responde aqui nos comentários: quantos alunos ativos você tem hoje? 👇\n\nNo GymFlow essa resposta está na tela inicial, sem conta de cabeça."},
+ {"id": "2026-12-19_esquecer-de-cobrar", "data": "2026-12-19T12:00", "slides": [
+   {"t": "frase", "kick": "Gestão de academia", "h": "Cobrar não é chato. *Esquecer* de cobrar é que sai caro.",
+    "p": "Veja quem está devendo em uma tela e cobre no mesmo dia."}],
+  "legenda": "Cada mensalidade esquecida é dinheiro que sai do seu caixa sem você perceber. 💸\n\nOrganize as cobranças antes de janeiro chegar."},
+ {"id": "2026-12-20_checklist-fim-de-ano", "data": "2026-12-20T12:00", "slides": [
+   {"t": "lista", "h": "Checklist de *fim de ano* da academia", "p": "Salve e confira antes do dia 31.",
+    "itens": ["Horário de feriado avisado aos alunos", "Mensalidades de dezembro conferidas", "Planos e valores de 2027 definidos", "Caixa de dezembro fechado", "Equipamentos revisados para janeiro"]},
+   {"t": "cta", "h": "Comece 2027 *organizado*", "p": "Alunos, mensalidades e caixa num app só."}],
+  "legenda": "Domingo é um bom dia para olhar a academia com calma. ✅\n\nSalva esse checklist e confere item por item antes da virada."},
+ {"id": "2026-12-24_horario-feriado", "data": "2026-12-24T10:00", "slides": [
+   {"t": "frase", "kick": "Véspera de Natal", "h": "Avisou os alunos do horário de *feriado*?",
+    "p": "Uma mensagem hoje evita aluno na porta fechada amanhã.", "oferta": False}],
+  "legenda": "Dica rápida de véspera: manda hoje para os alunos o horário de funcionamento do Natal e do Ano Novo. 🎄\n\nAluno bem avisado é aluno que não se frustra.", "sem_rodape": True},
+ {"id": "2026-12-27_janeiro-em-5-dias", "data": "2026-12-27T12:00", "slides": [
+   {"t": "frase", "kick": "Contagem regressiva", "h": "Janeiro chega em *5 dias*.",
+    "p": "Dá tempo de organizar alunos e mensalidades antes da onda de matrículas."}],
+  "legenda": "Janeiro é o mês com mais matrículas do ano. ⏳\n\nQuem chega organizado aproveita. Quem chega na planilha, se enrola."},
+ {"id": "2026-12-31_reveillon", "data": "2026-12-31T10:00", "slides": [
+   {"t": "festa", "h": "Bora pra *2027*", "p": "Obrigado a cada academia, studio e box que confiou no GymFlow. Que o ano novo venha cheio de alunos e de mensalidades em dia. 💚"}],
+  "legenda": "Feliz Réveillon! 🥂💚\nQue 2027 seja o ano da academia cheia e da gestão leve.", "sem_rodape": True},
+ {"id": "2027-01-03_aluno-novo", "data": "2027-01-03T12:00", "slides": [
+   {"t": "frase", "kick": "Matrículas de janeiro", "h": "Aluno novo chegando? Cadastre *na hora*.",
+    "p": "Nome, plano e vencimento no GymFlow. A cobrança do mês já fica no lugar certo."}],
+  "legenda": "Janeiro é o mês das matrículas. 📈\n\nCadastrar o aluno no momento da matrícula evita o famoso \"depois eu anoto\" que vira mensalidade perdida."},
+ {"id": "2027-01-09_quem-pagou", "data": "2027-01-09T12:00", "slides": [
+   {"t": "frase", "kick": "Fim da primeira semana", "h": "Quem já pagou *janeiro*?",
+    "p": "No GymFlow você responde em uma tela, sem caçar comprovante no WhatsApp."}],
+  "legenda": "Se para responder essa pergunta você precisa abrir o WhatsApp e procurar comprovante por comprovante, o GymFlow é para você. 😅"},
+ {"id": "2027-01-10_revisao-janeiro", "data": "2027-01-10T12:00", "slides": [
+   {"t": "lista", "h": "10 dias de janeiro: *revise*", "p": "Antes da segunda quinzena, confira:",
+    "itens": ["Alunos novos cadastrados com plano", "Quem ainda não pagou janeiro", "Cobranças enviadas", "Caixa da semana fechado"]},
+   {"t": "cta", "h": "Tudo isso *no mesmo app*", "p": "Alunos, mensalidades, cobrança e caixa."}],
+  "legenda": "Domingo de revisão. ✅ Salva e confere antes da segunda quinzena de janeiro."},
+ {"id": "2027-02-08_carnaval", "data": "2027-02-08T10:00", "slides": [
+   {"t": "festa", "h": "Bom *Carnaval*!", "p": "Aproveite a folia. Na quarta-feira, a gente volta com tudo para o treino. 💚"}],
+  "legenda": "Bom Carnaval para todos os alunos, professores e donos de academia! 🎉\nAvisou o horário de funcionamento dos dias de folia? 😉", "sem_rodape": True},
+ {"id": "2027-03-08_dia-da-mulher", "data": "2027-03-08T10:00", "slides": [
+   {"t": "festa", "h": "Dia Internacional da *Mulher*", "p": "Para as donas de academia, professoras, personal trainers e alunas que fazem do treino um lugar de força. 💚"}],
+  "legenda": "Hoje é dia delas. 💚\nUm salve a todas as mulheres que comandam academias, studios e boxes, que dão aula e que não faltam no treino.", "sem_rodape": True},
+ {"id": "2027-03-15_dia-do-consumidor", "data": "2027-03-15T12:00", "slides": [
+   {"t": "frase", "kick": "Dia do Consumidor", "h": "Aluno bem atendido *renova*.",
+    "p": "Cobrança clara, plano certo e nada de mensalidade cobrada errada."}],
+  "legenda": "Hoje é Dia do Consumidor. 🛒\n\nNa academia, o seu consumidor é o aluno. E nada irrita mais um aluno do que cobrança errada ou confusa. Organização também é atendimento."},
+ {"id": "2027-03-28_pascoa", "data": "2027-03-28T10:00", "slides": [
+   {"t": "festa", "h": "Feliz *Páscoa*", "p": "Pode comer o chocolate sem culpa. Na segunda, o treino continua. 💚🐰"}],
+  "legenda": "Feliz Páscoa! 🐰💚\nQue seja um domingo de descanso e de família.", "sem_rodape": True},
+]
+NOVOS_STORIES = [
+ {"id": "2026-12-11_story", "data": "2026-12-11T15:00", "t": "pergunta", "h": "Você é dono de *academia*, studio ou box?", "p": "Conta pra gente. 💬"},
+ {"id": "2026-12-12_story", "data": "2026-12-12T09:00", "t": "dica", "h": "Anote o pagamento *na hora*", "p": "Pix recebido e não anotado é a origem de quase toda cobrança errada."},
+ {"id": "2026-12-13_story", "data": "2026-12-13T09:00", "t": "oferta", "h": "Teste o GymFlow *grátis*", "p": "14 dias com o plano Gestão, sem cartão de crédito."},
+]
+FEED_POSTS += NOVOS_FEED
+STORIES += NOVOS_STORIES

@@ -355,3 +355,43 @@ def _novos():
     return out
 
 STORIES += _novos()
+
+# ---- Reforço de constância (11/12/2026): dias vazios antes de 14/12 e datas comemorativas ----
+FEED_POSTS += [
+ {"id": "2026-12-11_prazer-lucra", "data": "2026-12-11T17:30", "slides": [
+   {"t": "capa", "kick": "Prazer, Lucra Studio", "h": "A agenda e o *lucro real* do seu studio, no celular",
+    "p": "Para lash, sobrancelha, unhas, estética, cabelo e todo studio de beleza e bem-estar."},
+   {"t": "lista", "h": "O que você tem no *Lucra*", "itens": ["Agenda com link de agendamento na bio", "Lembrete no WhatsApp com um toque", "Radar de clientes que sumiram", "Lucro real, com as taxas da maquininha", "Ficha de anamnese por link"]},
+   {"t": "preco"},
+   {"t": "cta", "h": "Comece *hoje*", "p": "Sem fidelidade. Cancele quando quiser, direto pelo app."}],
+  "legenda": "Chegou o Lucra Studio por aqui! 💜\n\nUm app para quem atende sozinha ou com equipe e quer saber, de verdade, quanto sobra no fim do mês: agenda, clientes, lembretes no WhatsApp e o lucro real do studio.\n\nSegue o perfil: todo dia tem dica de gestão para o seu studio."},
+ {"id": "2026-12-12_sabado-cheio", "data": "2026-12-12T11:30", "slides": [
+   {"t": "frase", "kick": "Sábado de agenda cheia", "h": "Lance cada atendimento *na hora*.",
+    "p": "No fim do dia, o caixa já está fechado e você sabe quanto entrou."}],
+  "legenda": "Sábado é dia de agenda lotada. 💅\n\nLançar o atendimento assim que termina é o jeito mais simples de não perder dinheiro de vista."},
+ {"id": "2026-12-13_cliente-que-volta", "data": "2026-12-13T11:30", "slides": [
+   {"t": "frase", "kick": "Radar de retorno", "h": "A melhor cliente nova é a que *já voltou*.",
+    "p": "O Lucra mostra quem passou do prazo de voltar e deixa a mensagem pronta no WhatsApp."}],
+  "legenda": "Trazer de volta quem já conhece o seu trabalho é bem mais fácil do que conquistar uma cliente nova. 💭\n\nVocê sabe quantas clientes passaram do prazo de voltar este mês?"},
+ {"id": "2027-02-08_carnaval", "data": "2027-02-08T10:00", "slides": [
+   {"t": "festa", "h": "Bom *Carnaval*!", "p": "Make, glitter, unhas e cabelo prontos? Agora é a sua vez de curtir. 💜"}],
+  "legenda": "Bom Carnaval para todas as profissionais da beleza! 🎉💜\nDepois da maratona de atendimentos antes da folia, você merece descansar.", "sem_rodape": True},
+ {"id": "2027-03-08_dia-da-mulher", "data": "2027-03-08T10:00", "slides": [
+   {"t": "festa", "h": "Dia Internacional da *Mulher*", "p": "Para cada mulher que transformou o próprio talento em negócio. O seu studio é a sua conquista. 💜"}],
+  "legenda": "Feliz Dia Internacional da Mulher. 💜\nA maioria dos studios de beleza do Brasil é tocada por mulheres empreendedoras. Hoje a homenagem é para você.", "sem_rodape": True},
+ {"id": "2027-03-15_dia-do-consumidor", "data": "2027-03-15T11:30", "slides": [
+   {"t": "frase", "kick": "Dia do Consumidor", "h": "Cliente bem lembrada é cliente que *volta*.",
+    "p": "Lembrete na véspera, horário certo e atenção depois do atendimento."}],
+  "legenda": "Hoje é Dia do Consumidor. 🛍️\n\nNo studio, encantar a cliente começa antes do atendimento: confirmar o horário, respeitar o tempo dela e lembrar a hora de voltar."},
+ {"id": "2027-03-28_pascoa", "data": "2027-03-28T10:00", "slides": [
+   {"t": "festa", "h": "Feliz *Páscoa*", "p": "Que seja um domingo de descanso, família e chocolate sem culpa. 🐰💜"}],
+  "legenda": "Feliz Páscoa! 🐰💜", "sem_rodape": True},
+]
+STORIES += [
+ {"id": "2026-12-11_story", "data": "2026-12-11T15:00", "t": "pergunta", "h": "Qual é o *seu* serviço principal?", "p": "Lash, sobrancelha, unhas, cabelo, estética? 💬"},
+ {"id": "2026-12-11_story-noite", "data": "2026-12-11T21:00", "t": "dica", "kick": "Antes de dormir", "h": "Confira a agenda de *amanhã*", "p": "E mande o lembrete para quem ainda não confirmou."},
+ {"id": "2026-12-12_story", "data": "2026-12-12T08:30", "t": "oferta", "h": "Agenda e *lucro real*", "p": "Num app só, no seu celular."},
+ {"id": "2026-12-12_story-noite", "data": "2026-12-12T21:00", "t": "pergunta", "h": "Quantos atendimentos você fez *hoje*?", "p": "Responde com um número. 💜"},
+ {"id": "2026-12-13_story", "data": "2026-12-13T08:30", "t": "dica", "kick": "Domingo", "h": "Defina a *meta* da semana", "p": "Quanto você quer que sobre até sábado?"},
+ {"id": "2026-12-13_story-noite", "data": "2026-12-13T21:00", "t": "lista", "h": "Semana que vem no *perfil*", "itens": ["Como fechar o mês", "Dezembro lotado sem perder dinheiro", "Taxas da maquininha", "Link de agendamento na bio"]},
+]
