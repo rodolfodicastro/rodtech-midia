@@ -677,6 +677,15 @@
       "status": "pendente"
     },
     {
+      "id": "2027-01-11_story",
+      "tipo": "story",
+      "data_hora": "2027-01-11T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-11_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-01-11_ti-terceirizada",
       "data_hora": "2027-01-11T13:00:00-03:00",
       "imagens": [
@@ -685,6 +694,38 @@
         "midia/2027-01-11_ti-terceirizada_3.jpg"
       ],
       "legenda": "Ter alguém de TI cuidando da empresa não precisa pesar na folha. Veja por que muitas empresas terceirizam 👉\n📲 (81) 99733-4571\n#TITerceirizada #SuporteDeTI #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-12_story",
+      "tipo": "story",
+      "data_hora": "2027-01-12T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-12_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-12_onde-investir-ti",
+      "data_hora": "2027-01-12T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-01-12_onde-investir-ti_1.jpg",
+        "midia/2027-01-12_onde-investir-ti_2.jpg",
+        "midia/2027-01-12_onde-investir-ti_3.jpg",
+        "midia/2027-01-12_onde-investir-ti_4.jpg",
+        "midia/2027-01-12_onde-investir-ti_5.jpg",
+        "midia/2027-01-12_onde-investir-ti_6.jpg"
+      ],
+      "legenda": "Orçamento de TI curto? Comece pelo que protege a empresa e siga nesta ordem 👉\n📲 (81) 99733-4571\n#TIparaEmpresas #Planejamento #SuporteDeTI #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-13_story",
+      "tipo": "story",
+      "data_hora": "2027-01-13T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-13_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -701,6 +742,15 @@
       "status": "pendente"
     },
     {
+      "id": "2027-01-14_story",
+      "tipo": "story",
+      "data_hora": "2027-01-14T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-14_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-01-14_gymflow-catraca",
       "data_hora": "2027-01-14T13:00:00-03:00",
       "imagens": [
@@ -712,6 +762,15 @@
       "status": "pendente"
     },
     {
+      "id": "2027-01-15_story",
+      "tipo": "story",
+      "data_hora": "2027-01-15T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-15_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-01-15_automacao",
       "data_hora": "2027-01-15T13:00:00-03:00",
       "imagens": [
@@ -720,6 +779,51 @@
         "midia/2027-01-15_automacao_3.jpg"
       ],
       "legenda": "Tarefa repetida todo dia? Dá para automatizar. Veja exemplos que economizam horas 👉\n📲 (81) 99733-4571\n#Automação #Sistemas #Produtividade #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-16_story",
+      "tipo": "story",
+      "data_hora": "2027-01-16T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-16_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-16_golpe-ipva",
+      "data_hora": "2027-01-16T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-01-16_golpe-ipva.jpg"
+      ],
+      "legenda": "Janeiro é mês de IPVA e também de boleto falso. 🚗\nNão pague por link recebido: emita você mesmo no site oficial.\n📲 (81) 99733-4571\n#Golpes #IPVA #SegurançaDigital #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-17_story",
+      "tipo": "story",
+      "data_hora": "2027-01-17T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-17_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-17_conferir-boleto",
+      "data_hora": "2027-01-17T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-01-17_conferir-boleto.jpg"
+      ],
+      "legenda": "Boleto falso parece verdadeiro. A diferença está nos detalhes. 🧾\nNa dúvida, ligue para quem cobrou, por um número que você já conhece.\n📲 (81) 99733-4571\n#Golpes #BoletoFalso #SegurançaDigital",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-18_story",
+      "tipo": "story",
+      "data_hora": "2027-01-18T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-18_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -737,6 +841,38 @@
       "status": "pendente"
     },
     {
+      "id": "2027-01-19_story",
+      "tipo": "story",
+      "data_hora": "2027-01-19T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-19_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-19_lgpd-basico",
+      "data_hora": "2027-01-19T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-01-19_lgpd-basico_1.jpg",
+        "midia/2027-01-19_lgpd-basico_2.jpg",
+        "midia/2027-01-19_lgpd-basico_3.jpg",
+        "midia/2027-01-19_lgpd-basico_4.jpg",
+        "midia/2027-01-19_lgpd-basico_5.jpg",
+        "midia/2027-01-19_lgpd-basico_6.jpg"
+      ],
+      "legenda": "LGPD começa por arrumar a casa: saber onde estão os dados e quem acessa 👉\n📲 (81) 99733-4571\n#LGPD #SegurançaDaInformação #TIparaEmpresas #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-20_story",
+      "tipo": "story",
+      "data_hora": "2027-01-20T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-20_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-01-20_relatorios-acesso",
       "data_hora": "2027-01-20T13:00:00-03:00",
       "imagens": [
@@ -745,6 +881,15 @@
         "midia/2027-01-20_relatorios-acesso_3.jpg"
       ],
       "legenda": "Quem entrou, por onde e a que horas: com controle de acesso, essa resposta está a um clique 📊\nEspecialistas em Control iD: catracas, faciais e software.\n📲 (81) 99733-4571\n#ControlID #ControleDeAcesso #Segurança",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-21_story",
+      "tipo": "story",
+      "data_hora": "2027-01-21T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-21_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -761,6 +906,15 @@
       "status": "pendente"
     },
     {
+      "id": "2027-01-22_story",
+      "tipo": "story",
+      "data_hora": "2027-01-22T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-22_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-01-22_wifi-visitantes",
       "data_hora": "2027-01-22T13:00:00-03:00",
       "imagens": [
@@ -771,6 +925,51 @@
         "midia/2027-01-22_wifi-visitantes_5.jpg"
       ],
       "legenda": "Wi-Fi de visitante na mesma rede dos computadores da empresa é risco. Separe as redes 📶\n📲 (81) 99733-4571\n#WiFi #Redes #SegurançaDaInformação",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-23_story",
+      "tipo": "story",
+      "data_hora": "2027-01-23T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-23_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-23_email-dominio",
+      "data_hora": "2027-01-23T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-01-23_email-dominio.jpg"
+      ],
+      "legenda": "Seu cartão de visita ainda tem @gmail? ✉️\nE-mail com domínio próprio é mais profissional e mais fácil de controlar.\n📲 (81) 99733-4571\n#EmailCorporativo #TIparaEmpresas #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-24_story",
+      "tipo": "story",
+      "data_hora": "2027-01-24T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-24_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-24_nao-instalar",
+      "data_hora": "2027-01-24T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-01-24_nao-instalar.jpg"
+      ],
+      "legenda": "Boa parte dos vírus entra junto com um programa \"de graça\". 🚫\nNa dúvida, pergunte à TI antes de instalar.\n📲 (81) 99733-4571\n#SegurançaDaInformação #SuporteDeTI #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-25_story",
+      "tipo": "story",
+      "data_hora": "2027-01-25T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-25_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -787,6 +986,38 @@
       "status": "pendente"
     },
     {
+      "id": "2027-01-26_story",
+      "tipo": "story",
+      "data_hora": "2027-01-26T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-26_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-26_erros-cameras",
+      "data_hora": "2027-01-26T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-01-26_erros-cameras_1.jpg",
+        "midia/2027-01-26_erros-cameras_2.jpg",
+        "midia/2027-01-26_erros-cameras_3.jpg",
+        "midia/2027-01-26_erros-cameras_4.jpg",
+        "midia/2027-01-26_erros-cameras_5.jpg",
+        "midia/2027-01-26_erros-cameras_6.jpg"
+      ],
+      "legenda": "Sua câmera mostra o rosto de quem entra ou só uma sombra? Veja os erros mais comuns 👉\n📲 (81) 99733-4571\n#CFTV #Câmeras #Hikvision #Segurança #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-27_story",
+      "tipo": "story",
+      "data_hora": "2027-01-27T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-27_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-01-27_upgrade-ou-novo",
       "data_hora": "2027-01-27T13:00:00-03:00",
       "imagens": [
@@ -798,6 +1029,15 @@
       "status": "pendente"
     },
     {
+      "id": "2027-01-28_story",
+      "tipo": "story",
+      "data_hora": "2027-01-28T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-28_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-01-28_case-central-suporte",
       "data_hora": "2027-01-28T13:00:00-03:00",
       "imagens": [
@@ -806,6 +1046,15 @@
         "midia/2027-01-28_case-central-suporte_3.jpg"
       ],
       "legenda": "Case Rodtech: central de suporte técnico 🛠️\nPara uma equipe de suporte, desenvolvemos um painel com atendimento pelo WhatsApp oficial, fila inteligente, checklists, base de conhecimento e IA para analisar chamados.\nSua equipe precisa se organizar melhor? 📲 (81) 99733-4571\n#CaseRodtech #SuporteTécnico #WhatsApp #Sistemas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-29_story",
+      "tipo": "story",
+      "data_hora": "2027-01-29T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-29_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -823,6 +1072,74 @@
       "status": "pendente"
     },
     {
+      "id": "2027-01-30_story",
+      "tipo": "story",
+      "data_hora": "2027-01-30T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-30_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-30_backup-mesmo-lugar",
+      "data_hora": "2027-01-30T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-01-30_backup-mesmo-lugar.jpg"
+      ],
+      "legenda": "Backup do lado do computador protege de defeito, mas não de roubo. 💾\nGuarde uma cópia em outro lugar.\n📲 (81) 99733-4571\n#Backup #SegurançaDaInformação #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-31_story",
+      "tipo": "story",
+      "data_hora": "2027-01-31T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-01-31_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-31_escola-revisar",
+      "data_hora": "2027-01-31T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-01-31_escola-revisar.jpg"
+      ],
+      "legenda": "Escola, curso ou faculdade? Revise a tecnologia antes das turmas chegarem. 🎒\n📲 (81) 99733-4571\n#VoltaÀsAulas #Escolas #ControleDeAcesso #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-01_story",
+      "tipo": "story",
+      "data_hora": "2027-02-01T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-01_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-01_acesso-escolas",
+      "data_hora": "2027-02-01T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-01_acesso-escolas_1.jpg",
+        "midia/2027-02-01_acesso-escolas_2.jpg",
+        "midia/2027-02-01_acesso-escolas_3.jpg",
+        "midia/2027-02-01_acesso-escolas_4.jpg",
+        "midia/2027-02-01_acesso-escolas_5.jpg",
+        "midia/2027-02-01_acesso-escolas_6.jpg"
+      ],
+      "legenda": "Volta às aulas é o momento de organizar a entrada da escola. Veja como funciona 👉\n📲 (81) 99733-4571\n#ControleDeAcesso #ControlID #Escolas #VoltaÀsAulas #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-02_story",
+      "tipo": "story",
+      "data_hora": "2027-02-02T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-02_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-02-02_tendencia-agentes-ia",
       "data_hora": "2027-02-02T13:00:00-03:00",
       "imagens": [
@@ -835,12 +1152,261 @@
       "status": "pendente"
     },
     {
+      "id": "2027-02-03_story",
+      "tipo": "story",
+      "data_hora": "2027-02-03T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-03_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-03_impressora-rede",
+      "data_hora": "2027-02-03T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-03_impressora-rede.jpg"
+      ],
+      "legenda": "Impressora compartilhada pelo computador de um funcionário dá problema todo dia. 🖨️\nNa rede, ela funciona sozinha.\n📲 (81) 99733-4571\n#Impressora #SuporteDeTI #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-04_story",
+      "tipo": "story",
+      "data_hora": "2027-02-04T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-04_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-04_checklist-carnaval",
+      "data_hora": "2027-02-04T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-04_checklist-carnaval_1.jpg",
+        "midia/2027-02-04_checklist-carnaval_2.jpg",
+        "midia/2027-02-04_checklist-carnaval_3.jpg",
+        "midia/2027-02-04_checklist-carnaval_4.jpg",
+        "midia/2027-02-04_checklist-carnaval_5.jpg",
+        "midia/2027-02-04_checklist-carnaval_6.jpg"
+      ],
+      "legenda": "Carnaval chegando! Antes de fechar a empresa, faça esse checklist 👉\n📲 (81) 99733-4571\n#Carnaval #TIparaEmpresas #Segurança #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-05_story",
+      "tipo": "story",
+      "data_hora": "2027-02-05T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-05_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-05_golpes-carnaval",
+      "data_hora": "2027-02-05T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-05_golpes-carnaval.jpg"
+      ],
+      "legenda": "Na folia, os golpistas também trabalham. 🎭\nConfirme sempre por ligação antes de mandar qualquer Pix.\n📲 (81) 99733-4571\n#Carnaval #Golpes #SegurançaDigital",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-06_story",
+      "tipo": "story",
+      "data_hora": "2027-02-06T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-06_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-06_celular-folia",
+      "data_hora": "2027-02-06T10:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-06_celular-folia.jpg"
+      ],
+      "legenda": "Vai para a rua? Três ajustes no celular antes de sair. 📱🎉\n📲 (81) 99733-4571\n#Carnaval #Celular #SegurançaDigital",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-07_story",
+      "tipo": "story",
+      "data_hora": "2027-02-07T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-07_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-07_empresa-vigiada",
+      "data_hora": "2027-02-07T10:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-07_empresa-vigiada.jpg"
+      ],
+      "legenda": "Aproveite o Carnaval sabendo o que acontece na empresa. 📹\n📲 (81) 99733-4571\n#Câmeras #CFTV #Carnaval #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-08_story",
+      "tipo": "story",
+      "data_hora": "2027-02-08T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-08_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-02-08_carnaval",
       "data_hora": "2027-02-08T10:00:00-03:00",
       "imagens": [
         "midia/2027-02-08_carnaval.jpg"
       ],
       "legenda": "Bom Carnaval! 🎉\nAproveite a folia com a empresa protegida.\n#Rodtech #Carnaval",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-09_story",
+      "tipo": "story",
+      "data_hora": "2027-02-09T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-09_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-09_antes-de-reabrir",
+      "data_hora": "2027-02-09T10:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-09_antes-de-reabrir.jpg"
+      ],
+      "legenda": "Último dia de folia! Amanhã, religue a TI na ordem certa e evite dor de cabeça. ✅\n📲 (81) 99733-4571\n#SuporteDeTI #TIparaEmpresas #Carnaval",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-10_story",
+      "tipo": "story",
+      "data_hora": "2027-02-10T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-10_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-10_cinzas-emails",
+      "data_hora": "2027-02-10T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-10_cinzas-emails.jpg"
+      ],
+      "legenda": "Voltou do Carnaval com centenas de e-mails? Calma: é nessa pressa que o golpe funciona. ⚠️\n📲 (81) 99733-4571\n#Phishing #Golpes #SegurançaDaInformação",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-11_story",
+      "tipo": "story",
+      "data_hora": "2027-02-11T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-11_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-11_senhas-equipe",
+      "data_hora": "2027-02-11T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-11_senhas-equipe_1.jpg",
+        "midia/2027-02-11_senhas-equipe_2.jpg",
+        "midia/2027-02-11_senhas-equipe_3.jpg",
+        "midia/2027-02-11_senhas-equipe_4.jpg",
+        "midia/2027-02-11_senhas-equipe_5.jpg",
+        "midia/2027-02-11_senhas-equipe_6.jpg"
+      ],
+      "legenda": "Todo mundo sabe a mesma senha? Veja como organizar os acessos da equipe 👉\n📲 (81) 99733-4571\n#Senhas #SegurançaDaInformação #TIparaEmpresas #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-12_story",
+      "tipo": "story",
+      "data_hora": "2027-02-12T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-12_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-12_lento-pos-feriado",
+      "data_hora": "2027-02-12T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-12_lento-pos-feriado.jpg"
+      ],
+      "legenda": "Ligou o computador e está tudo travando? Pode ser só atualização. 🖥️\n📲 (81) 99733-4571\n#SuporteDeTI #Windows #ManutençãoDeComputadores",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-13_story",
+      "tipo": "story",
+      "data_hora": "2027-02-13T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-13_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-13_temporal-verao",
+      "data_hora": "2027-02-13T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-13_temporal-verao.jpg"
+      ],
+      "legenda": "Raio e queda de energia queimam equipamento em segundos. ⛈️\nProteja o que a empresa não pode perder.\n📲 (81) 99733-4571\n#Nobreak #Infraestrutura #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-14_story",
+      "tipo": "story",
+      "data_hora": "2027-02-14T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-14_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-14_regra-321",
+      "data_hora": "2027-02-14T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-14_regra-321.jpg"
+      ],
+      "legenda": "Já conhece a regra 3-2-1 do backup? 💾\nSalve este post e confira se a sua empresa segue.\n📲 (81) 99733-4571\n#Backup #SegurançaDaInformação #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-15_story",
+      "tipo": "story",
+      "data_hora": "2027-02-15T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-15_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-15_wifi-fraco",
+      "data_hora": "2027-02-15T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-15_wifi-fraco_1.jpg",
+        "midia/2027-02-15_wifi-fraco_2.jpg",
+        "midia/2027-02-15_wifi-fraco_3.jpg",
+        "midia/2027-02-15_wifi-fraco_4.jpg",
+        "midia/2027-02-15_wifi-fraco_5.jpg",
+        "midia/2027-02-15_wifi-fraco_6.jpg"
+      ],
+      "legenda": "Tem sala da empresa onde o Wi-Fi não chega? Veja 4 soluções 👉\n📲 (81) 99733-4571\n#WiFi #Redes #InfraestruturaDeTI #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-16_story",
+      "tipo": "story",
+      "data_hora": "2027-02-16T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-16_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -857,6 +1423,133 @@
       "status": "pendente"
     },
     {
+      "id": "2027-02-17_story",
+      "tipo": "story",
+      "data_hora": "2027-02-17T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-17_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-17_caixa-cheia",
+      "data_hora": "2027-02-17T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-17_caixa-cheia.jpg"
+      ],
+      "legenda": "Quando foi a última vez que você olhou o espaço do seu e-mail? 📥\n📲 (81) 99733-4571\n#EmailCorporativo #SuporteDeTI #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-18_story",
+      "tipo": "story",
+      "data_hora": "2027-02-18T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-18_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-18_acesso-por-horario",
+      "data_hora": "2027-02-18T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-18_acesso-por-horario_1.jpg",
+        "midia/2027-02-18_acesso-por-horario_2.jpg",
+        "midia/2027-02-18_acesso-por-horario_3.jpg",
+        "midia/2027-02-18_acesso-por-horario_4.jpg",
+        "midia/2027-02-18_acesso-por-horario_5.jpg",
+        "midia/2027-02-18_acesso-por-horario_6.jpg"
+      ],
+      "legenda": "Controle de acesso bem configurado decide quem entra, onde e quando 👉\n📲 (81) 99733-4571\n#ControleDeAcesso #ControlID #Segurança #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-19_story",
+      "tipo": "story",
+      "data_hora": "2027-02-19T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-19_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-19_impressora-problema",
+      "data_hora": "2027-02-19T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-19_impressora-problema.jpg"
+      ],
+      "legenda": "Nem toda impressora com defeito precisa ser trocada. 🖨️\nConfira estes pontos antes.\n📲 (81) 99733-4571\n#Impressora #SuporteDeTI #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-20_story",
+      "tipo": "story",
+      "data_hora": "2027-02-20T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-20_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-20_pen-drive-achado",
+      "data_hora": "2027-02-20T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-20_pen-drive-achado.jpg"
+      ],
+      "legenda": "Curiosidade é a melhor amiga do golpista. 🔌\nPen drive desconhecido não se conecta.\n📲 (81) 99733-4571\n#SegurançaDaInformação #Vírus #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-21_story",
+      "tipo": "story",
+      "data_hora": "2027-02-21T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-21_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-21_do-cabo-ao-sistema",
+      "data_hora": "2027-02-21T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-21_do-cabo-ao-sistema.jpg"
+      ],
+      "legenda": "Um só contato para a tecnologia da sua empresa. 💚\n📲 (81) 99733-4571\n#Rodtech #SuporteDeTI #TIparaEmpresas #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-22_story",
+      "tipo": "story",
+      "data_hora": "2027-02-22T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-22_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-22_backup-nuvem-local",
+      "data_hora": "2027-02-22T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-22_backup-nuvem-local_1.jpg",
+        "midia/2027-02-22_backup-nuvem-local_2.jpg",
+        "midia/2027-02-22_backup-nuvem-local_3.jpg",
+        "midia/2027-02-22_backup-nuvem-local_4.jpg",
+        "midia/2027-02-22_backup-nuvem-local_5.jpg",
+        "midia/2027-02-22_backup-nuvem-local_6.jpg"
+      ],
+      "legenda": "Nuvem ou HD externo? Veja as diferenças e por que o ideal é combinar 👉\n📲 (81) 99733-4571\n#Backup #Nuvem #SegurançaDaInformação #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-23_story",
+      "tipo": "story",
+      "data_hora": "2027-02-23T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-23_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-02-23_tendencia-deepfake",
       "data_hora": "2027-02-23T13:00:00-03:00",
       "imagens": [
@@ -867,6 +1560,133 @@
         "midia/2027-02-23_tendencia-deepfake_5.jpg"
       ],
       "legenda": "Voz clonada e vídeo falso já são usados em golpes contra empresas 🎭\nOs casos de deepfake e identidade falsa cresceram 126% no Brasil em 2025, segundo relatório do setor. O golpe clássico: alguém com a voz do chefe pedindo um Pix urgente.\nReconhecer a voz não é mais prova. Combine regras de confirmação com a sua equipe.\n📲 (81) 99733-4571\n#Seguranca #Deepfake #Golpes #CiberSeguranca #TendenciasRodtech",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-24_story",
+      "tipo": "story",
+      "data_hora": "2027-02-24T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-24_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-24_golpe-iptu",
+      "data_hora": "2027-02-24T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-24_golpe-iptu.jpg"
+      ],
+      "legenda": "Desconto bom demais em mensagem é sinal de golpe. 🏠\nIPTU se emite no site da prefeitura.\n📲 (81) 99733-4571\n#Golpes #IPTU #SegurançaDigital #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-25_story",
+      "tipo": "story",
+      "data_hora": "2027-02-25T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-25_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-25_manutencao-preventiva",
+      "data_hora": "2027-02-25T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-25_manutencao-preventiva_1.jpg",
+        "midia/2027-02-25_manutencao-preventiva_2.jpg",
+        "midia/2027-02-25_manutencao-preventiva_3.jpg",
+        "midia/2027-02-25_manutencao-preventiva_4.jpg",
+        "midia/2027-02-25_manutencao-preventiva_5.jpg",
+        "midia/2027-02-25_manutencao-preventiva_6.jpg"
+      ],
+      "legenda": "O que acontece numa manutenção preventiva? A gente mostra 👉\n📲 (81) 99733-4571\n#ManutençãoDeComputadores #SuporteDeTI #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-26_story",
+      "tipo": "story",
+      "data_hora": "2027-02-26T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-26_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-26_processos-sistema",
+      "data_hora": "2027-02-26T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-26_processos-sistema.jpg"
+      ],
+      "legenda": "Alguma dessas rotinas ainda depende de papel ou planilha na sua empresa? 💻\n📲 (81) 99733-4571\n#SistemaSobMedida #Desenvolvimento #Automação #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-27_story",
+      "tipo": "story",
+      "data_hora": "2027-02-27T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-27_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-27_desligar-ligar",
+      "data_hora": "2027-02-27T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-27_desligar-ligar.jpg"
+      ],
+      "legenda": "O clássico da TI funciona, mas tem limite. 🔄\nProblema que sempre volta merece diagnóstico.\n📲 (81) 99733-4571\n#SuporteDeTI #Computador #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-28_story",
+      "tipo": "story",
+      "data_hora": "2027-02-28T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-02-28_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-02-28_dados-onde-nao",
+      "data_hora": "2027-02-28T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-02-28_dados-onde-nao.jpg"
+      ],
+      "legenda": "Dado de cliente é responsabilidade da empresa. 🔒\nGuarde em lugar com senha e backup.\n📲 (81) 99733-4571\n#LGPD #SegurançaDaInformação #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-01_story",
+      "tipo": "story",
+      "data_hora": "2027-03-01T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-01_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-01_chuvas-marco",
+      "data_hora": "2027-03-01T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-01_chuvas-marco_1.jpg",
+        "midia/2027-03-01_chuvas-marco_2.jpg",
+        "midia/2027-03-01_chuvas-marco_3.jpg",
+        "midia/2027-03-01_chuvas-marco_4.jpg",
+        "midia/2027-03-01_chuvas-marco_5.jpg",
+        "midia/2027-03-01_chuvas-marco_6.jpg"
+      ],
+      "legenda": "Março chegou com chuva. A TI da sua empresa está preparada? 🌧️👉\n📲 (81) 99733-4571\n#Nobreak #Infraestrutura #ChuvasDeMarço #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-02_story",
+      "tipo": "story",
+      "data_hora": "2027-03-02T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-02_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -882,12 +1702,125 @@
       "status": "pendente"
     },
     {
+      "id": "2027-03-03_story",
+      "tipo": "story",
+      "data_hora": "2027-03-03T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-03_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-03_nobreak-apitando",
+      "data_hora": "2027-03-03T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-03_nobreak-apitando.jpg"
+      ],
+      "legenda": "Aquele bipe do nobreak está avisando alguma coisa. 🔋\n📲 (81) 99733-4571\n#Nobreak #Infraestrutura #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-04_story",
+      "tipo": "story",
+      "data_hora": "2027-03-04T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-04_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-04_email-seguro",
+      "data_hora": "2027-03-04T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-04_email-seguro_1.jpg",
+        "midia/2027-03-04_email-seguro_2.jpg",
+        "midia/2027-03-04_email-seguro_3.jpg",
+        "midia/2027-03-04_email-seguro_4.jpg",
+        "midia/2027-03-04_email-seguro_5.jpg",
+        "midia/2027-03-04_email-seguro_6.jpg"
+      ],
+      "legenda": "O e-mail é a porta de entrada mais usada pelos golpes. Veja como proteger 👉\n📲 (81) 99733-4571\n#EmailCorporativo #SegurançaDaInformação #Phishing #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-05_story",
+      "tipo": "story",
+      "data_hora": "2027-03-05T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-05_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-05_gravador-cameras",
+      "data_hora": "2027-03-05T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-05_gravador-cameras.jpg"
+      ],
+      "legenda": "O gravador é o coração do sistema de câmeras. 📹\nSe ele falha, nada fica gravado.\n📲 (81) 99733-4571\n#CFTV #Câmeras #Hikvision #Segurança",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-06_story",
+      "tipo": "story",
+      "data_hora": "2027-03-06T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-06_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-06_antivirus-gratuito",
+      "data_hora": "2027-03-06T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-06_antivirus-gratuito.jpg"
+      ],
+      "legenda": "Antivírus é a última linha de defesa. Vale escolher bem. 🛡️\n📲 (81) 99733-4571\n#Antivírus #SegurançaDaInformação #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-07_story",
+      "tipo": "story",
+      "data_hora": "2027-03-07T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-07_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-07_problema-pequeno",
+      "data_hora": "2027-03-07T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-07_problema-pequeno.jpg"
+      ],
+      "legenda": "Tem algum problema que você está deixando para depois? 🛠️\n📲 (81) 99733-4571\n#SuporteDeTI #TIparaEmpresas #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-08_story",
+      "tipo": "story",
+      "data_hora": "2027-03-08T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-08_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-03-08_dia-da-mulher",
       "data_hora": "2027-03-08T10:00:00-03:00",
       "imagens": [
         "midia/2027-03-08_dia-da-mulher.jpg"
       ],
       "legenda": "Feliz Dia Internacional da Mulher a todas as clientes, parceiras e profissionais que fazem a diferença. 💚\n#Rodtech #DiaDaMulher",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-09_story",
+      "tipo": "story",
+      "data_hora": "2027-03-09T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-09_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -903,12 +1836,130 @@
       "status": "pendente"
     },
     {
+      "id": "2027-03-10_story",
+      "tipo": "story",
+      "data_hora": "2027-03-10T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-10_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-10_rede-cabeada",
+      "data_hora": "2027-03-10T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-10_rede-cabeada_1.jpg",
+        "midia/2027-03-10_rede-cabeada_2.jpg",
+        "midia/2027-03-10_rede-cabeada_3.jpg",
+        "midia/2027-03-10_rede-cabeada_4.jpg",
+        "midia/2027-03-10_rede-cabeada_5.jpg",
+        "midia/2027-03-10_rede-cabeada_6.jpg"
+      ],
+      "legenda": "Nem tudo precisa estar no Wi-Fi. Veja o que funciona melhor no cabo 👉\n📲 (81) 99733-4571\n#Redes #Cabeamento #InfraestruturaDeTI #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-11_story",
+      "tipo": "story",
+      "data_hora": "2027-03-11T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-11_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-11_falso-tecnico",
+      "data_hora": "2027-03-11T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-11_falso-tecnico.jpg"
+      ],
+      "legenda": "Golpe do falso suporte está cada vez mais comum. ☎️\nSó libere acesso remoto para quem você chamou.\n📲 (81) 99733-4571\n#Golpes #SegurançaDigital #SuporteDeTI",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-12_story",
+      "tipo": "story",
+      "data_hora": "2027-03-12T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-12_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-12_implantacao-acesso",
+      "data_hora": "2027-03-12T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-12_implantacao-acesso_1.jpg",
+        "midia/2027-03-12_implantacao-acesso_2.jpg",
+        "midia/2027-03-12_implantacao-acesso_3.jpg",
+        "midia/2027-03-12_implantacao-acesso_4.jpg",
+        "midia/2027-03-12_implantacao-acesso_5.jpg",
+        "midia/2027-03-12_implantacao-acesso_6.jpg"
+      ],
+      "legenda": "Pensando em controle de acesso? Veja como funciona a implantação 👉\n📲 (81) 99733-4571\n#ControleDeAcesso #ControlID #Catraca #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-13_story",
+      "tipo": "story",
+      "data_hora": "2027-03-13T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-13_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-13_atalhos-windows",
+      "data_hora": "2027-03-13T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-13_atalhos-windows.jpg"
+      ],
+      "legenda": "Salve e teste na segunda-feira. ⌨️\n📲 (81) 99733-4571\n#Windows #Produtividade #DicasDeTI",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-14_story",
+      "tipo": "story",
+      "data_hora": "2027-03-14T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-14_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-14_senha-navegador",
+      "data_hora": "2027-03-14T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-14_senha-navegador.jpg"
+      ],
+      "legenda": "Computador de uso comum não é lugar de senha salva. 🔐\n📲 (81) 99733-4571\n#Senhas #SegurançaDaInformação #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-15_story",
+      "tipo": "story",
+      "data_hora": "2027-03-15T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-15_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-03-15_dia-do-consumidor",
       "data_hora": "2027-03-15T13:00:00-03:00",
       "imagens": [
         "midia/2027-03-15_dia-do-consumidor.jpg"
       ],
       "legenda": "Hoje é Dia do Consumidor. 🛒\nQuando a tecnologia da empresa para, quem sente primeiro é o seu cliente.\n📲 (81) 99733-4571\n#DiaDoConsumidor #TIparaEmpresas #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-16_story",
+      "tipo": "story",
+      "data_hora": "2027-03-16T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-16_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -920,6 +1971,138 @@
         "midia/2027-03-16_tendencia-acesso-facial_3.jpg"
       ],
       "legenda": "Cartão perdido, crachá emprestado, chave copiada... o controle de acesso está mudando 🙂\nA biometria facial vem substituindo cartões e chaves em empresas, condomínios e academias: entrada mais rápida, registro de cada acesso e liberação pelo painel.\nSomos especialistas em controle de acesso Control iD: projeto, instalação no local já preparado, configuração e integração conforme a sua necessidade.\n📲 (81) 99733-4571\n#ControleDeAcesso #ControlID #Biometria #Facial #TendenciasRodtech",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-17_story",
+      "tipo": "story",
+      "data_hora": "2027-03-17T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-17_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-17_funcionario-novo",
+      "data_hora": "2027-03-17T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-17_funcionario-novo_1.jpg",
+        "midia/2027-03-17_funcionario-novo_2.jpg",
+        "midia/2027-03-17_funcionario-novo_3.jpg",
+        "midia/2027-03-17_funcionario-novo_4.jpg",
+        "midia/2027-03-17_funcionario-novo_5.jpg",
+        "midia/2027-03-17_funcionario-novo_6.jpg"
+      ],
+      "legenda": "Contratou alguém? Veja o que a TI precisa preparar antes do primeiro dia 👉\n📲 (81) 99733-4571\n#TIparaEmpresas #GestãoDeTI #SuporteDeTI #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-18_story",
+      "tipo": "story",
+      "data_hora": "2027-03-18T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-18_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-18_wifi-horario-pico",
+      "data_hora": "2027-03-18T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-18_wifi-horario-pico.jpg"
+      ],
+      "legenda": "Se o Wi-Fi piora quando a equipe toda chega, o problema é a rede. 📶\n📲 (81) 99733-4571\n#WiFi #Redes #InfraestruturaDeTI",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-19_story",
+      "tipo": "story",
+      "data_hora": "2027-03-19T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-19_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-19_antes-instalar-cameras",
+      "data_hora": "2027-03-19T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-19_antes-instalar-cameras_1.jpg",
+        "midia/2027-03-19_antes-instalar-cameras_2.jpg",
+        "midia/2027-03-19_antes-instalar-cameras_3.jpg",
+        "midia/2027-03-19_antes-instalar-cameras_4.jpg",
+        "midia/2027-03-19_antes-instalar-cameras_5.jpg",
+        "midia/2027-03-19_antes-instalar-cameras_6.jpg"
+      ],
+      "legenda": "Vai instalar câmeras? Defina estes pontos antes de comprar 👉\n📲 (81) 99733-4571\n#CFTV #Câmeras #Hikvision #Segurança #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-20_story",
+      "tipo": "story",
+      "data_hora": "2027-03-20T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-20_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-20_funcionario-saiu",
+      "data_hora": "2027-03-20T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-20_funcionario-saiu.jpg"
+      ],
+      "legenda": "Desligamento também é assunto de TI. ✅\nSalve a lista para usar quando precisar.\n📲 (81) 99733-4571\n#SegurançaDaInformação #GestãoDeTI #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-21_story",
+      "tipo": "story",
+      "data_hora": "2027-03-21T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-21_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-21_arquivo-desktop",
+      "data_hora": "2027-03-21T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-21_arquivo-desktop.jpg"
+      ],
+      "legenda": "A área de trabalho é prática, mas não é cofre. 💾\n📲 (81) 99733-4571\n#Backup #SegurançaDaInformação #TIparaEmpresas",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-22_story",
+      "tipo": "story",
+      "data_hora": "2027-03-22T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-22_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-22_revisao-trimestre",
+      "data_hora": "2027-03-22T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-22_revisao-trimestre_1.jpg",
+        "midia/2027-03-22_revisao-trimestre_2.jpg",
+        "midia/2027-03-22_revisao-trimestre_3.jpg",
+        "midia/2027-03-22_revisao-trimestre_4.jpg",
+        "midia/2027-03-22_revisao-trimestre_5.jpg",
+        "midia/2027-03-22_revisao-trimestre_6.jpg"
+      ],
+      "legenda": "Março está acabando. Faça esta revisão rápida da TI antes do próximo trimestre 👉\n📲 (81) 99733-4571\n#TIparaEmpresas #Planejamento #SuporteDeTI #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-23_story",
+      "tipo": "story",
+      "data_hora": "2027-03-23T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-23_story.jpg"
+      ],
       "status": "pendente"
     },
     {
@@ -936,12 +2119,148 @@
       "status": "pendente"
     },
     {
+      "id": "2027-03-24_story",
+      "tipo": "story",
+      "data_hora": "2027-03-24T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-24_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-24_computador-unico",
+      "data_hora": "2027-03-24T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-24_computador-unico_1.jpg",
+        "midia/2027-03-24_computador-unico_2.jpg",
+        "midia/2027-03-24_computador-unico_3.jpg",
+        "midia/2027-03-24_computador-unico_4.jpg",
+        "midia/2027-03-24_computador-unico_5.jpg",
+        "midia/2027-03-24_computador-unico_6.jpg"
+      ],
+      "legenda": "Se o computador principal da empresa parasse hoje, o que aconteceria? 👉\n📲 (81) 99733-4571\n#TIparaEmpresas #Backup #SuporteDeTI #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-25_story",
+      "tipo": "story",
+      "data_hora": "2027-03-25T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-25_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-25_semana-santa",
+      "data_hora": "2027-03-25T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-25_semana-santa.jpg"
+      ],
+      "legenda": "Feriado de Sexta-feira Santa chegando. Deixe a empresa protegida antes de sair. ✅\n📲 (81) 99733-4571\n#Feriado #TIparaEmpresas #Segurança",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-26_story",
+      "tipo": "story",
+      "data_hora": "2027-03-26T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-26_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-26_sexta-santa",
+      "data_hora": "2027-03-26T10:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-26_sexta-santa.jpg"
+      ],
+      "legenda": "Bom feriado de Sexta-feira Santa! 🕊️\n#Rodtech #SextaFeiraSanta",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-27_story",
+      "tipo": "story",
+      "data_hora": "2027-03-27T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-27_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-27_wifi-oculto",
+      "data_hora": "2027-03-27T11:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-27_wifi-oculto.jpg"
+      ],
+      "legenda": "Rede escondida ainda aparece para quem sabe procurar. 📶\n📲 (81) 99733-4571\n#WiFi #SegurançaDaInformação #Redes",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-28_story",
+      "tipo": "story",
+      "data_hora": "2027-03-28T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-28_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2027-03-28_pascoa",
       "data_hora": "2027-03-28T10:00:00-03:00",
       "imagens": [
         "midia/2027-03-28_pascoa.jpg"
       ],
       "legenda": "Feliz Páscoa! 🐰\n#Rodtech #Pascoa",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-29_story",
+      "tipo": "story",
+      "data_hora": "2027-03-29T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-29_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-29_equipamento-molhado",
+      "data_hora": "2027-03-29T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-29_equipamento-molhado.jpg"
+      ],
+      "legenda": "Goteira ou alagamento atingiu algum equipamento? 🌧️\nAntes de ligar, chame a gente para avaliar.\n📲 (81) 99733-4571\n#ManutençãoDeComputadores #SuporteDeTI #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-30_story",
+      "tipo": "story",
+      "data_hora": "2027-03-30T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-30_story.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-30_avulso-ou-mensal",
+      "data_hora": "2027-03-30T13:00:00-03:00",
+      "imagens": [
+        "midia/2027-03-30_avulso-ou-mensal_1.jpg",
+        "midia/2027-03-30_avulso-ou-mensal_2.jpg",
+        "midia/2027-03-30_avulso-ou-mensal_3.jpg",
+        "midia/2027-03-30_avulso-ou-mensal_4.jpg",
+        "midia/2027-03-30_avulso-ou-mensal_5.jpg",
+        "midia/2027-03-30_avulso-ou-mensal_6.jpg"
+      ],
+      "legenda": "Chamar só quando quebra ou ter alguém cuidando o tempo todo? Veja a diferença 👉\n📲 (81) 99733-4571\n#TITerceirizada #SuporteDeTI #TIparaEmpresas #Recife",
+      "status": "pendente"
+    },
+    {
+      "id": "2027-03-31_story",
+      "tipo": "story",
+      "data_hora": "2027-03-31T09:30:00-03:00",
+      "imagens": [
+        "midia/2027-03-31_story.jpg"
+      ],
       "status": "pendente"
     },
     {
