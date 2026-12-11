@@ -202,6 +202,15 @@ def publicar(post):
     return pub["id"]
 
 
+def buscar_link(media_id):
+    """Link público do post no Instagram (para o calendário do site). Nunca derruba a publicação."""
+    try:
+        return api("GET", str(media_id), {"fields": "permalink"}).get("permalink")
+    except Exception as e:  # noqa: BLE001
+        log(f"  sem link para {media_id}: {e}")
+        return None
+
+
 def conferir(p):
     """Modo teste: confere se as mídias do post existem."""
     for n in p.get("imagens", []):
@@ -254,6 +263,13 @@ def main():
         log(f"TOKEN COM PROBLEMA, nada publicado: {e}")
         return 1
 
+    # Completa o link dos posts já publicados que ainda não têm (poucos por execução).
+    sem_link = [p for p in dados["posts"] if p.get("status") == "publicado" and p.get("media_id") and "link" not in p]
+    for p in sem_link[:15]:
+        p["link"] = buscar_link(p["media_id"]) or ""  # "" = já tentou (ex.: story expirado)
+    if sem_link:
+        salvar(dados)
+
     falhas = 0
     for p in pendentes:
         quando = datetime.fromisoformat(p["data_hora"])
@@ -279,6 +295,7 @@ def main():
             p["media_id"] = media_id
             p["publicado_em"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
             p.pop("erro", None)
+            p["link"] = buscar_link(media_id) or ""
             log(f"PUBLICADO  {p['id']}  media_id={media_id}")
         salvar(dados)
     return 1 if falhas else 0
