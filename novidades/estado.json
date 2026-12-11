@@ -1,0 +1,6 @@
+{
+  "_como_funciona": "A tarefa agendada 'Novidades dos apps no Instagram' lê os commits novos de cada app desde o último SHA visto, transforma novidades que o cliente percebe em post + story e atualiza este arquivo.",
+  "gymflow": {"repo": "rodolfodicastro/gymflow", "ultimo_sha": "66a452b040dac7229f2448a5b8d51e8421a970d2", "visto_em": "2026-12-11"},
+  "lucra": {"repo": "rodolfodicastro/monanails", "ultimo_sha": null, "visto_em": null, "obs": "repositório ainda não liberado para o Claude; sem acesso, a tarefa pula o Lucra"},
+  "publicados": []
+}
