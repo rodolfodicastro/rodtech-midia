@@ -118,7 +118,10 @@
       "imagens": [
         "midia/2026-12-12_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18097614509274307",
+      "publicado_em": "2026-12-12T12:31:28+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4050511991722128217"
     },
     {
       "id": "2026-12-12_backup-testado",
