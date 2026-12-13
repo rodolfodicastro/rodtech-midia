@@ -86,7 +86,10 @@
       "imagens": [
         "lucra/midia/2026-12-13_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17982941453982563",
+      "publicado_em": "2026-12-13T11:31:40+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4051206679412100872"
     },
     {
       "id": "2026-12-13_cliente-que-volta",
