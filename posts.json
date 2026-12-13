@@ -142,7 +142,10 @@
       "imagens": [
         "midia/2026-12-13_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18023918688003880",
+      "publicado_em": "2026-12-13T12:31:33+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4051236805000593727"
     },
     {
       "id": "2026-12-13_sinais-manutencao",
