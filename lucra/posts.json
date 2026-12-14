@@ -154,7 +154,10 @@
       "imagens": [
         "lucra/midia/2026-12-14_story-novo.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17964971679267251",
+      "publicado_em": "2026-12-14T15:02:01+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4052037353283360309"
     },
     {
       "id": "2026-12-14_reels-cobra-sobra",
