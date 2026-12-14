@@ -166,7 +166,10 @@
       "imagens": [
         "midia/2026-12-14_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18113565053200079",
+      "publicado_em": "2026-12-14T12:31:27+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4051961553921621424"
     },
     {
       "id": "2026-12-14_golpes-por-email",
