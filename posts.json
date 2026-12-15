@@ -195,7 +195,10 @@
       "imagens": [
         "midia/2026-12-15_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18225673030356423",
+      "publicado_em": "2026-12-15T12:31:26+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4052686330164537266"
     },
     {
       "id": "2026-12-15_tendencia-reforma-tributaria",
