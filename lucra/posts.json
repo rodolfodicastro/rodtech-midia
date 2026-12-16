@@ -285,7 +285,10 @@
       "imagens": [
         "lucra/midia/2026-12-16_story-novo.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17988535826898571",
+      "publicado_em": "2026-12-16T15:01:40+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4053486725497870595"
     },
     {
       "id": "2026-12-16_story-noite",
