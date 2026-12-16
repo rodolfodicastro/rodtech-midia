@@ -30,6 +30,7 @@ jobs:
         continue-on-error: true
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: "101654386148662"
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           MODO_TESTE: ${{ github.event_name == 'workflow_dispatch' && inputs.modo_teste && '1' || '0' }}
         run: python3 robo/publicar.py
@@ -39,6 +40,7 @@ jobs:
         continue-on-error: true
         env:
           IG_USER_ID: "17841453290848004"
+          FB_PAGE_ID: "1563994593455663"
           IG_ACCESS_TOKEN: ${{ secrets.GF_IG_ACCESS_TOKEN }}
           POSTS_JSON: gymflow/posts.json
           CONTA_OPCIONAL: "1"
@@ -50,6 +52,7 @@ jobs:
         continue-on-error: true
         env:
           IG_USER_ID: "17841450899685570"
+          FB_PAGE_ID: "1525355367322199"
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           POSTS_JSON: lucra/posts.json
           CONTA_OPCIONAL: "1"

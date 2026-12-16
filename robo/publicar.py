@@ -19,6 +19,7 @@ Variáveis de ambiente:
   IMAGENS_BASE_URL  URL base das imagens (padrão: raw do próprio repositório)
   POSTS_JSON        caminho do posts.json (padrão: posts.json na raiz)
   CONTA_OPCIONAL    "1" = sem token configurado não é erro (conta ainda em implantação)
+  FB_PAGE_ID        id da página do Facebook: publica lá também (ver robo/facebook.py)
 """
 import json
 import os
@@ -43,6 +44,7 @@ BASE_IMG = os.environ.get(
 )
 # Post com mais atraso que isso não é publicado sozinho (evita post de Natal em janeiro).
 ATRASO_MAXIMO = timedelta(hours=int(os.environ.get("ATRASO_MAXIMO_HORAS", "24")))
+FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()
 
 
 def log(msg):
@@ -231,6 +233,11 @@ def main():
     with open(POSTS_JSON, encoding="utf-8") as f:
         dados = json.load(f)
 
+    fb = None
+    if FB_PAGE_ID:
+        from facebook import Facebook
+        fb = Facebook(api, FB_PAGE_ID, url_imagem, caminho_local, VERSAO, log)
+
     if not TOKEN or not IG_USER:
         log("Falta IG_ACCESS_TOKEN ou IG_USER_ID nos Secrets do GitHub. Nada feito.")
         return 1 if MODO_TESTE and not CONTA_OPCIONAL else 0
@@ -247,6 +254,8 @@ def main():
         if any(p.get("musica") for p in pendentes):
             aid = buscar_musica(["treino"], 10)
             log(f"API de áudio: {'OK' if aid else 'sem resultado (Reels sairão sem música)'}")
+        if fb:
+            log(f"Facebook: {fb.conferir()}")
         log(f"Modo teste: {len(pendentes)} post(s) pendentes conferidos. Nada foi publicado.")
         return 0
 
@@ -269,6 +278,9 @@ def main():
         p["link"] = buscar_link(p["media_id"]) or ""  # "" = já tentou (ex.: story expirado)
     if sem_link:
         salvar(dados)
+
+    if fb:
+        fb.retentar(dados["posts"], lambda: salvar(dados))
 
     falhas = 0
     for p in pendentes:
@@ -297,6 +309,9 @@ def main():
             p.pop("erro", None)
             p["link"] = buscar_link(media_id) or ""
             log(f"PUBLICADO  {p['id']}  media_id={media_id}")
+            if fb:
+                salvar(dados)  # o Instagram já saiu: grava antes de tentar o Facebook
+                fb.tentar(p)
         salvar(dados)
     return 1 if falhas else 0
 
