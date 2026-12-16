@@ -1,0 +1,44 @@
+name: Relatório semanal
+
+on:
+  schedule:
+    # Segunda-feira, 08:17 em Brasília (11:17 UTC): fecha a semana de segunda a domingo.
+    - cron: "17 11 * * 1"
+  workflow_dispatch:
+    inputs:
+      fim:
+        description: "Último dia da semana (AAAA-MM-DD). Vazio = ontem."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  relatorio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Coletar métricas
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841456073441533"
+          RELATORIO_FIM: ${{ inputs.fim }}
+        run: python3 robo/relatorio.py
+
+      - name: Salvar relatório
+        run: |
+          git config user.name "Robo Rodtech"
+          git config user.email "rodtechinformatica@gmail.com"
+          git add relatorios
+          if ! git diff --cached --quiet; then
+            git commit -m "Relatório semanal [skip ci]"
+            git pull --rebase
+            git push
+          fi
