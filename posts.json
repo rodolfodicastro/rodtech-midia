@@ -224,7 +224,10 @@
       "imagens": [
         "midia/2026-12-16_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18420471841091396",
+      "publicado_em": "2026-12-16T12:31:31+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4053411114511328251"
     },
     {
       "id": "2026-12-16_checklist-recesso",
