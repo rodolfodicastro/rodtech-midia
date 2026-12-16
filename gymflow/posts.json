@@ -152,7 +152,10 @@
       "imagens": [
         "gymflow/midia/2026-12-16_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18503145448107220",
+      "publicado_em": "2026-12-16T12:01:35+00:00",
+      "link": "https://www.instagram.com/stories/appgymflow/4053396049225545302"
     },
     {
       "id": "2026-12-16_planilha-nao-avisa",
