@@ -67,6 +67,7 @@ class Facebook:
         except Exception as e:  # noqa: BLE001
             ok = set()
             self.log(f"  Facebook: não consegui ler as permissões ({e})")
+        self.log(f"  permissões do token: {', '.join(sorted(ok)) or '(nenhuma lida)'}")
         nome = None
         try:
             nome = self.api("GET", self.page_id, {"fields": "name"}).get("name")
