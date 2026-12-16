@@ -1,0 +1,431 @@
+{
+ "semana": {
+  "inicio": "2026-12-09",
+  "fim": "2026-12-15"
+ },
+ "gerado_em": "2026-12-16T20:54-03:00",
+ "contas": [
+  {
+   "chave": "rodtech",
+   "nome": "Rodtech",
+   "instagram": {
+    "usuario": "rodtech.ti",
+    "seguidores": 112,
+    "posts_total": 30,
+    "semana": {
+     "reach": 66,
+     "views": 347,
+     "accounts_engaged": 4,
+     "total_interactions": 17,
+     "likes": 10,
+     "comments": 0,
+     "shares": 5,
+     "saves": 1,
+     "profile_views": 18,
+     "profile_links_taps": 0,
+     "follows_and_unfollows": null
+    },
+    "posts": [
+     {
+      "id": "18132357929492913",
+      "tipo": "FEED",
+      "data": "2026-12-10T13:11-03:00",
+      "titulo": "Case Rodtech: Lucra Studio 💅",
+      "link": "https://www.instagram.com/p/DgxjaDYCSqi/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 50,
+      "views": 98,
+      "likes": 1,
+      "comments": 0,
+      "saved": 1,
+      "shares": 2,
+      "total_interactions": 5
+     },
+     {
+      "id": "18025326746988614",
+      "tipo": "FEED",
+      "data": "2026-12-09T13:11-03:00",
+      "titulo": "Nem sempre o problema é a internet contratada. Veja 4 causas comuns de Wi-Fi lento na empr",
+      "link": "https://www.instagram.com/p/Dgu-mjMDKIB/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 18,
+      "views": 39,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 2,
+      "total_interactions": 4
+     },
+     {
+      "id": "18173995840412395",
+      "tipo": "FEED",
+      "data": "2026-12-11T13:11-03:00",
+      "titulo": "Planilha pra tudo, informação digitada duas vezes, processo que para quando alguém falta? ",
+      "link": "https://www.instagram.com/p/Dg0IMzlDGQQ/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 10,
+      "views": 39,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 3
+     },
+     {
+      "id": "18355511113280948",
+      "tipo": "FEED",
+      "data": "2026-12-14T13:01-03:00",
+      "titulo": "Um clique errado num e-mail falso pode parar a empresa inteira. Veja os 4 sinais de golpe ",
+      "link": "https://www.instagram.com/p/Dg71eaPF2yf/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 7,
+      "views": 25,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2
+     },
+     {
+      "id": "18031150406817830",
+      "tipo": "FEED",
+      "data": "2026-12-13T11:01-03:00",
+      "titulo": "Seu computador está dando algum desses sinais? 🖥️",
+      "link": "https://www.instagram.com/p/Dg5C5KbDCNi/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 6,
+      "views": 13,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18148717387591229",
+      "tipo": "FEED",
+      "data": "2026-12-15T13:02-03:00",
+      "titulo": "2027 começa com a Reforma Tributária valendo na prática 🧾",
+      "link": "https://www.instagram.com/p/Dg-aSuWD7Zx/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 5,
+      "views": 13,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18092178239307755",
+      "tipo": "FEED",
+      "data": "2026-12-12T11:01-03:00",
+      "titulo": "Muita empresa descobre que o backup não funcionava no dia em que precisa dele. 💾",
+      "link": "https://www.instagram.com/p/Dg2eGYhGrrQ/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 5,
+      "views": 15,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1
+     }
+    ]
+   },
+   "facebook": {
+    "nome": "rodtech.ti",
+    "seguidores": 0,
+    "semana": {
+     "page_post_engagements": 0,
+     "page_daily_follows_unique": 0,
+     "page_daily_unfollows_unique": 0,
+     "page_impressions": null,
+     "page_media_view": 3
+    },
+    "posts": []
+   },
+   "robo": {
+    "feed": 7,
+    "reels": 0,
+    "story": 5,
+    "facebook": 0,
+    "erros": 0
+   }
+  },
+  {
+   "chave": "gymflow",
+   "nome": "GymFlow",
+   "instagram": {
+    "usuario": "appgymflow",
+    "seguidores": 7,
+    "posts_total": 6,
+    "semana": {
+     "reach": 34,
+     "views": 140,
+     "accounts_engaged": 6,
+     "total_interactions": 51,
+     "likes": 14,
+     "comments": 0,
+     "shares": 37,
+     "saves": 0,
+     "profile_views": 16,
+     "profile_links_taps": 0,
+     "follows_and_unfollows": null
+    },
+    "posts": [
+     {
+      "id": "17915463198588975",
+      "tipo": "FEED",
+      "data": "2026-12-11T18:01-03:00",
+      "titulo": "Chegou o GymFlow por aqui! 💚",
+      "link": "https://www.instagram.com/p/Dg0pZgqD34k/",
+      "curtidas": 3,
+      "comentarios": 0,
+      "reach": 13,
+      "views": 28,
+      "likes": 3,
+      "comments": 0,
+      "saved": 0,
+      "shares": 36,
+      "total_interactions": 39
+     },
+     {
+      "id": "18129188807024256",
+      "tipo": "FEED",
+      "data": "2026-12-12T12:01-03:00",
+      "titulo": "Cobrar aluno é a parte que quase todo dono de academia empurra para depois. 😬",
+      "link": "https://www.instagram.com/p/Dg2k-DVjEnq/",
+      "curtidas": 4,
+      "comentarios": 0,
+      "reach": 8,
+      "views": 20,
+      "likes": 4,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 5
+     },
+     {
+      "id": "18136330726690112",
+      "tipo": "FEED",
+      "data": "2026-12-13T12:01-03:00",
+      "titulo": "Responde aqui nos comentários: quantos alunos ativos você tem hoje? 👇",
+      "link": "https://www.instagram.com/p/Dg5Jw0VjoFT/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 7,
+      "views": 15,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1
+     },
+     {
+      "id": "17897154297686527",
+      "tipo": "REELS",
+      "data": "2026-12-15T18:31-03:00",
+      "titulo": "Se você já passou o dia 10 caçando comprovante de Pix no WhatsApp, esse vídeo é pra você. ",
+      "link": "https://www.instagram.com/reel/Dg-__efOWAR/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 6,
+      "views": 14,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2
+     },
+     {
+      "id": "18097160390499517",
+      "tipo": "FEED",
+      "data": "2026-12-14T12:01-03:00",
+      "titulo": "Janeiro é o mês das matrículas. E também o mês em que a planilha começa a não dar conta. 📈",
+      "link": "https://www.instagram.com/p/Dg7umlVjCWT/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 5,
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     }
+    ]
+   },
+   "facebook": {
+    "nome": "GymFlow",
+    "seguidores": 0,
+    "semana": {
+     "page_post_engagements": 0,
+     "page_daily_follows_unique": 0,
+     "page_daily_unfollows_unique": 0,
+     "page_impressions": null,
+     "page_media_view": 3
+    },
+    "posts": []
+   },
+   "robo": {
+    "feed": 4,
+    "reels": 1,
+    "story": 5,
+    "facebook": 0,
+    "erros": 0
+   }
+  },
+  {
+   "chave": "lucra",
+   "nome": "Lucra Studio",
+   "instagram": {
+    "usuario": "lucrastudio",
+    "seguidores": 3,
+    "posts_total": 7,
+    "semana": {
+     "reach": 4,
+     "views": 68,
+     "accounts_engaged": 3,
+     "total_interactions": 10,
+     "likes": 10,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "profile_views": 4,
+     "profile_links_taps": 0,
+     "follows_and_unfollows": null
+    },
+    "posts": [
+     {
+      "id": "17934506028426375",
+      "tipo": "REELS",
+      "data": "2026-12-14T19:01-03:00",
+      "titulo": "Cobrar bem é o primeiro passo. Saber quanto sobra é o segundo. 💜",
+      "link": "https://www.instagram.com/reel/Dg8eoOmAlL8/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 3,
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18164214643460764",
+      "tipo": "REELS",
+      "data": "2026-12-15T19:01-03:00",
+      "titulo": "Se você já fechou o mês sem saber quanto ficou no seu bolso, esse vídeo é para você. 💜",
+      "link": "https://www.instagram.com/reel/Dg_DbVNRIn8/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18094719419256905",
+      "tipo": "FEED",
+      "data": "2026-12-14T11:31-03:00",
+      "titulo": "Faturar bem e lucrar bem são coisas diferentes. 💜",
+      "link": "https://www.instagram.com/p/Dg7rLilAFr5/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18134042089907824",
+      "tipo": "FEED",
+      "data": "2026-12-13T11:31-03:00",
+      "titulo": "Trazer de volta quem já conhece o seu trabalho é bem mais fácil do que conquistar uma clie",
+      "link": "https://www.instagram.com/p/Dg5GVidDKKU/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "17916031782572165",
+      "tipo": "FEED",
+      "data": "2026-12-12T11:31-03:00",
+      "titulo": "Sábado é dia de agenda lotada. 💅",
+      "link": "https://www.instagram.com/p/Dg2hiPamg3A/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18174430939462867",
+      "tipo": "FEED",
+      "data": "2026-12-11T17:31-03:00",
+      "titulo": "Chegou o Lucra Studio por aqui! 💜",
+      "link": "https://www.instagram.com/p/Dg0l-BKDiG1/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 11,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1
+     }
+    ]
+   },
+   "facebook": {
+    "nome": "Lucra Studio",
+    "seguidores": 0,
+    "semana": {
+     "page_post_engagements": 0,
+     "page_daily_follows_unique": 0,
+     "page_daily_unfollows_unique": 0,
+     "page_impressions": null,
+     "page_media_view": 27
+    },
+    "posts": []
+   },
+   "robo": {
+    "feed": 4,
+    "reels": 2,
+    "story": 12,
+    "facebook": 0,
+    "erros": 0
+   }
+  }
+ ],
+ "avisos": [
+  "Rodtech FB page_impressions: Facebook 400 em 101654386148662/insights: (#100) The value must be a valid insights metric",
+  "GymFlow FB page_impressions: Facebook 400 em 1563994593455663/insights: (#100) The value must be a valid insights metric",
+  "Lucra Studio FB page_impressions: Facebook 400 em 1525355367322199/insights: (#100) The value must be a valid insights metric"
+ ]
+}
