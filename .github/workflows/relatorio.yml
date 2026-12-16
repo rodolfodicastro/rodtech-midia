@@ -30,7 +30,9 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: "17841456073441533"
           RELATORIO_FIM: ${{ inputs.fim }}
-        run: python3 robo/relatorio.py
+        run: |
+          python3 robo/relatorio.py
+          python3 robo/relatorio_csv.py
 
       - name: Salvar relatório
         run: |
