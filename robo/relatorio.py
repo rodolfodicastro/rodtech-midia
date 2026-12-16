@@ -31,7 +31,7 @@ IG_METRICAS = ["reach", "views", "accounts_engaged", "total_interactions", "like
                "shares", "saves", "profile_views", "profile_links_taps", "follows_and_unfollows"]
 MIDIA_METRICAS = ["reach", "views", "likes", "comments", "saved", "shares", "total_interactions"]
 PAGINA_METRICAS = ["page_post_engagements", "page_daily_follows_unique", "page_daily_unfollows_unique",
-                   "page_impressions", "page_media_view"]
+                   "page_media_view"]
 
 avisos = []
 api = publicar.api
