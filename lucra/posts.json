@@ -260,7 +260,10 @@
       "imagens": [
         "lucra/midia/2026-12-16_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18135709720864735",
+      "publicado_em": "2026-12-16T11:31:34+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4053380951635340839"
     },
     {
       "id": "2026-12-16_faturar-lucrar",
