@@ -45,7 +45,7 @@ class Facebook:
         url = f"https://graph.facebook.com/{self.versao}/{caminho}"
         dados = urllib.parse.urlencode(params).encode()
         req = (urllib.request.Request(f"{url}?{dados.decode()}") if metodo == "GET"
-               else urllib.request.Request(url, data=dados, method="POST"))
+               else urllib.request.Request(url, data=dados, method="DELETE" if metodo == "DELETE" else "POST"))
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 return json.loads(r.read().decode())

@@ -5,6 +5,11 @@ on:
     # Todo dia às 06:23, 12:23 e 18:23 em Brasília
     - cron: "23 9,15,21 * * *"
   workflow_dispatch:
+    inputs:
+      iniciadores:
+        description: "Iniciadores de conversa do direct: conferir ou aplicar"
+        required: false
+        default: "nada"
 
 permissions:
   contents: write
@@ -24,6 +29,12 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: "17841450899685570"
         run: python3 robo/prospeccao.py
+      - name: Iniciadores de conversa
+        if: github.event.inputs.iniciadores == 'conferir' || github.event.inputs.iniciadores == 'aplicar'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          INICIADORES_APLICAR: ${{ github.event.inputs.iniciadores == 'aplicar' && '1' || '0' }}
+        run: python3 robo/iniciadores.py
       - name: Salvar sugestões
         run: |
           git config user.name "Robo Rodtech"

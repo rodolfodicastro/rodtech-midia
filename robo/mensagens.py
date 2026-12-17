@@ -148,10 +148,36 @@ def main():
             print(f"{c['nome']}: não consegui ler o direct ({str(e)[:220]})")
             continue
         print(f"{c['nome']}: {len(lista)} conversa(s) no direct")
+        ini = cfg.get("iniciadores", {})
+        perguntas = {normal(i["pergunta"]).strip(): i["resposta"] for i in ini.get("contas", {}).get(c["chave"], [])} if ini.get("ativo") else {}
         for conv in lista:
             msgs = (conv.get("messages") or {}).get("data", [])
             if not msgs:
                 continue
+            # botão de iniciador de conversa: a pergunta chega como mensagem da pessoa
+            respondeu_botao = False
+            for m in sorted(msgs, key=lambda m: m["created_time"]):
+                de = (m.get("from") or {}).get("id")
+                resp = perguntas.get(normal(m.get("message")).strip())
+                if not resp or de in (c["ig"], c["pagina"]) or agora - quando(m["created_time"]) > timedelta(hours=23):
+                    continue
+                k = c["chave"] + ":ini:" + hashlib.sha256(m["id"].encode()).hexdigest()[:16]
+                if k in estado:
+                    respondeu_botao = True
+                    continue
+                base = {"conta": c["nome"], "tipo": "botão do direct", "quando": m["created_time"]}
+                if modo != "ativo" or enviadas >= cfg.get("max_por_execucao", 10):
+                    estado[k] = base | {"status": "proposto"}
+                else:
+                    try:
+                        enviar(c, fb, {"id": de}, resp)
+                        estado[k] = base | {"status": "enviado", "enviado_em": agora.isoformat(timespec="seconds")}
+                        enviadas += 1
+                    except Exception as e:  # noqa: BLE001
+                        estado[k] = base | {"status": "erro", "erro": re.sub(r"\d{6,}", "…", str(e))[:200]}
+                respondeu_botao = True
+            if respondeu_botao:
+                continue  # quem tocou num botão já recebeu a resposta certa: sem boas-vindas genéricas
             nossas = [m for m in msgs if (m.get("from") or {}).get("id") in (c["ig"], c["pagina"])]
             delas = [m for m in msgs if m not in nossas]
             if nossas or not delas or len(msgs) >= 20:

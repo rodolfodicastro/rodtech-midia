@@ -131,10 +131,33 @@ def main():
         vistos_link.add(m["link"])
         frescos.append(m | {"novo": m["link"] not in antigos})
     manter = [x for x in sug.get("posts", []) if (x.get("quando") or "")[:10] >= limite and x["link"] not in vistos_link]
+    # quem postou: a busca por hashtag não diz, mas o embed oficial do post (oEmbed) diz
+    autores = {x["link"]: x["autor"] for x in sug.get("posts", []) if x.get("autor")}
+    consultas_embed = 0
+    for m in frescos[: cfg.get("posts_por_dia", 60)] + manter:
+        if m.get("autor") or autores.get(m["link"]):
+            m["autor"] = m.get("autor") or autores[m["link"]]
+            continue
+        if consultas_embed >= cfg.get("embeds_por_execucao", 80):
+            continue
+        consultas_embed += 1
+        try:
+            r = api("GET", "instagram_oembed", {"url": m["link"], "omitscript": "true"})
+            achado = re.search(r"\(@([A-Za-z0-9._]{1,30})\)", r.get("html") or "") or \
+                re.search(r"instagram\.com/([A-Za-z0-9._]{1,30})/?\?utm_source=ig_embed", r.get("html") or "")
+            nome = (r.get("author_name") or "").lstrip("@")
+            autor = nome if re.fullmatch(r"[A-Za-z0-9._]{1,30}", nome) else (achado.group(1) if achado else "")
+            if autor:
+                m["autor"] = autor.lower()
+            elif consultas_embed <= 2:
+                avisos.append("oEmbed sem autor: " + json.dumps({k: (v[:120] if isinstance(v, str) else v) for k, v in r.items()}, ensure_ascii=False)[:300])
+        except Exception as e:  # noqa: BLE001
+            if consultas_embed <= 2:
+                avisos.append(f"oEmbed: {str(e)[:200]}")
     sug["posts"] = (frescos[: cfg.get("posts_por_dia", 60)] + manter)[:200]
     sug["descartados_auto"] = sorted(descartados)[-3000:]
     sug["atualizado_em"] = datetime.now(BRT).isoformat(timespec="minutes")
-    sug["ultima_execucao"] = {"hashtags": do_dia, "posts_por_tag": por_tag, "candidatos": len(candidatos), "consultados": consultas,
+    sug["ultima_execucao"] = {"hashtags": do_dia, "posts_por_tag": por_tag, "autores": sum(1 for x in sug["posts"] if x.get("autor")), "candidatos": len(candidatos), "consultados": consultas,
                               "novos": min(len(novos), cfg.get("sugestoes_por_dia", 15)), "posts": len(sug["posts"]), "avisos": avisos[:20]}
     with open(os.path.join(PASTA, "sugestoes.json"), "w", encoding="utf-8") as f:
         json.dump(sug, f, ensure_ascii=False, indent=1)
