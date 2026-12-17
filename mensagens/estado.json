@@ -4,5 +4,12 @@
   "tipo": "boas-vindas",
   "quando": "2026-12-16T15:22:52+0000",
   "status": "proposto"
+ },
+ "lucra:89836b671725235b": {
+  "conta": "Lucra Studio",
+  "tipo": "boas-vindas",
+  "quando": "2026-12-17T14:08:41+0000",
+  "status": "erro",
+  "erro": "Graph API 400 em …/messages: (#10) Essa mensagem foi enviada fora do período permitido."
  }
 }
