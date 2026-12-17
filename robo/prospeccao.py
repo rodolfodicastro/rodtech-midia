@@ -45,7 +45,7 @@ def desempenho_tags():
     if not jwt:
         return {}
     try:
-        req = urllib.request.Request("https://rodtech.com.br/api/prospeccao?desempenho=1", headers={"Authorization": "Bearer " + jwt})
+        req = urllib.request.Request("https://www.rodtech.com.br/api/prospeccao?desempenho=1", headers={"Authorization": "Bearer " + jwt})
         with urllib.request.urlopen(req, timeout=20) as r:
             return json.loads(r.read()).get("tags", {})
     except Exception as e:  # noqa: BLE001

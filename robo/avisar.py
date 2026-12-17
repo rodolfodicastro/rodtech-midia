@@ -12,7 +12,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-URL = "https://rodtech.com.br/api/push"
+URL = "https://www.rodtech.com.br/api/push"  # o domínio sem www redireciona para cá
 
 
 def identidade():
@@ -42,8 +42,8 @@ def avisar(titulo, texto, url="/painel"):
             if e.code not in (301, 302, 307, 308) or not e.headers.get("Location"):
                 raise
             # o domínio redireciona (ex.: para www): repete o POST no endereço final
-            print("  redirecionado para", e.headers["Location"])
-            req.full_url = urllib.parse.urljoin(URL, e.headers["Location"])
+            novo = urllib.parse.urljoin(URL, e.headers["Location"])
+            req = urllib.request.Request(novo, data=req.data, headers=dict(req.header_items()), method="POST")
             r = urllib.request.urlopen(req, timeout=20)
         with r:
             print("Aviso enviado:", json.loads(r.read() or b"{}"))
