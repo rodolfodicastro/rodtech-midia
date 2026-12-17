@@ -1,0 +1,22 @@
+name: Aviso de teste no celular
+
+# Manda um aviso de teste para os celulares inscritos no painel (rodtech.com.br, aba Hoje → Ligar avisos).
+on:
+  workflow_dispatch:
+    inputs:
+      texto:
+        description: "Texto do aviso"
+        default: "Teste: os avisos do robô estão chegando no seu celular 💚"
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  aviso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Enviar aviso
+        run: python3 robo/avisar.py "Painel Rodtech" "${{ github.event.inputs.texto }}" "/painel"

@@ -90,7 +90,6 @@ jobs:
           fi
 
       - name: Avisar falha
-        env:
         if: steps.rodtech.outcome == 'failure' || steps.gymflow.outcome == 'failure' || steps.lucra.outcome == 'failure'
         run: |
           echo "Rodtech: ${{ steps.rodtech.outcome }} | GymFlow: ${{ steps.gymflow.outcome }} | Lucra: ${{ steps.lucra.outcome }}"
