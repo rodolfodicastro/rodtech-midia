@@ -59,13 +59,22 @@ jobs:
           MODO_TESTE: ${{ github.event_name == 'workflow_dispatch' && inputs.modo_teste && '1' || '0' }}
         run: python3 robo/publicar.py
 
+      - name: Comentários (respostas automáticas)
+        id: comentarios
+        continue-on-error: true
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841456073441533"
+        run: python3 robo/comentarios.py
+
       - name: Salvar status no posts.json
         if: always()
         run: |
-          if ! git diff --quiet posts.json gymflow/posts.json lucra/posts.json; then
+          git add -N comentarios 2>/dev/null || true
+          if ! git diff --quiet posts.json gymflow/posts.json lucra/posts.json comentarios; then
             git config user.name "Robo Rodtech"
             git config user.email "rodtechinformatica@gmail.com"
-            git add posts.json gymflow/posts.json lucra/posts.json
+            git add posts.json gymflow/posts.json lucra/posts.json comentarios
             git commit -m "Atualiza status dos posts [skip ci]"
             git push
           fi

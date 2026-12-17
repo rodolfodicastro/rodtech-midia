@@ -1,0 +1,40 @@
+{
+  "modo": "rascunho",
+  "max_respostas_por_execucao": 10,
+  "idade_maxima_horas": 72,
+  "contas": {
+    "rodtech": {
+      "preco": [
+        "Oi! O valor depende do que você precisa, então a gente monta um orçamento sem compromisso. Chama no WhatsApp (81) 99733-4571 que a gente responde rapidinho. 😉",
+        "Oi! Cada projeto tem um orçamento próprio, sem compromisso. Manda uma mensagem no WhatsApp (81) 99733-4571 que a gente te passa os detalhes. 💻"
+      ],
+      "interesse": [
+        "Oi! Que bom que chamou sua atenção. Fala com a gente no WhatsApp (81) 99733-4571 que a gente explica tudo direitinho. 💻",
+        "Oi! A gente te explica sem compromisso: é só chamar no WhatsApp (81) 99733-4571. 😉"
+      ],
+      "elogio": ["Valeu demais! 🙌", "Obrigado pelo apoio! 🙌", "Tamo junto! 💻"]
+    },
+    "gymflow": {
+      "preco": [
+        "Oi! Os planos e valores estão em gymflow.com.br. E dá para testar 14 dias grátis com o plano Gestão, sem cartão de crédito. 💪",
+        "Oi! Você vê os planos em gymflow.com.br e pode começar com 14 dias grátis no plano Gestão, sem cartão. 💚"
+      ],
+      "interesse": [
+        "Oi! É só entrar em gymflow.com.br e começar o teste de 14 dias grátis no plano Gestão, sem cartão de crédito. 💚",
+        "Oi! Começa por gymflow.com.br: são 14 dias grátis no plano Gestão, sem cartão e sem pré-cadastro. 💪"
+      ],
+      "elogio": ["Valeu! 💚💪", "Obrigado pelo apoio! 💚", "Bora pra cima! 💪"]
+    },
+    "lucra": {
+      "preco": [
+        "Oi! O Lucra custa R$ 29,90 por mês, sem fidelidade, ou R$ 299 no plano anual (2 meses grátis). Link na bio: lucrastudio.com.br 💜",
+        "Oi! São R$ 29,90 por mês, sem fidelidade. No plano anual sai R$ 299, com 2 meses grátis. Tudo pelo link na bio: lucrastudio.com.br 💜"
+      ],
+      "interesse": [
+        "Oi! Tudo começa pelo link na bio, lucrastudio.com.br: lá você vê como funciona e assina em poucos minutos. 💜",
+        "Oi! Dá uma olhada em lucrastudio.com.br (link na bio): agenda, clientes e o lucro real do seu studio num app só. 💜"
+      ],
+      "elogio": ["Que bom que gostou! 💜", "Obrigada pelo carinho! 💜", "💜✨"]
+    }
+  }
+}
