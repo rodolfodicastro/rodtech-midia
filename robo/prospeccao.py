@@ -96,7 +96,7 @@ def main():
             p = r.get("business_discovery") or {}
         except Exception as e:  # noqa: BLE001
             msg = str(e)
-            if "Invalid user id" in msg or "Cannot find User" in msg or "(#110)" in msg or "not a business" in msg.lower():
+            if "encontrar o usu" in msg or "Invalid user id" in msg or "Cannot find User" in msg or "(#110)" in msg or "not a business" in msg.lower():
                 descartados.add(u)  # conta pessoal ou inexistente: a API não mostra
             else:
                 avisos.append(f"@{u}: {msg[:160]}")
