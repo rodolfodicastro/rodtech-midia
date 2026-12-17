@@ -150,16 +150,50 @@ def escrever_rascunho(estado, modo):
         f.write("\n".join(linhas) + "\n")
 
 
+def responder_fila(estado):
+    """Respostas que você escreveu no painel (rodtech.com.br): o painel grava em
+    comentarios/fila_respostas.json e o robô publica na rodada seguinte."""
+    fila = carregar("fila_respostas.json", [])
+    if not fila:
+        return
+    sobra = []
+    for item in fila:
+        c = next((x for x in CONTAS if x["chave"] == item.get("conta")), None)
+        cid, texto = item.get("id"), (item.get("texto") or "").strip()
+        if not c or not cid or not texto:
+            continue
+        try:
+            if item.get("rede") == "Facebook":
+                Facebook(api, c["pagina"], publicar.url_imagem, publicar.caminho_local, publicar.VERSAO, print) \
+                    .chamar("POST", f"{cid}/comments", {"message": texto})
+            else:
+                api("POST", f"{cid}/replies", {"message": texto})
+            estado[cid] = {**estado.get(cid, {}), "status": "respondido", "resposta": texto, "por": "você",
+                           "respondido_em": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+            print(f"Resposta do painel publicada ({c['nome']} {item.get('rede')})")
+        except Exception as e:  # noqa: BLE001
+            item["tentativas"] = item.get("tentativas", 0) + 1
+            item["erro"] = str(e)[:200]
+            if item["tentativas"] < 3:
+                sobra.append(item)
+            else:
+                estado[cid] = {**estado.get(cid, {}), "status": "erro", "resposta": texto, "erro": item["erro"]}
+            print(f"Resposta do painel falhou: {e}")
+    salvar("fila_respostas.json", sobra)
+    salvar("estado.json", estado)
+
+
 def main():
     cfg = carregar("modelos.json", {})
     modo = cfg.get("modo", "rascunho")
-    if modo == "desligado":
-        print("Respostas automáticas desligadas.")
-        return 0
     if not publicar.TOKEN:
         print("Falta IG_ACCESS_TOKEN.")
         return 0
     estado = carregar("estado.json", {})
+    responder_fila(estado)
+    if modo == "desligado":
+        print("Respostas automáticas desligadas.")
+        return 0
     agora = datetime.now(timezone.utc)
     limite = agora - timedelta(hours=cfg.get("idade_maxima_horas", 72))
     respondidas = 0
