@@ -68,12 +68,18 @@ def _fb(c):
 
 
 def enviar(c, fb, recipient, texto):
-    """POST /{ig}/messages. Tenta com o token da página (Facebook Login); se falhar, com o token do sistema."""
+    """Envia pelo direct. Tenta, em ordem: /{página}/messages e /{ig}/messages com o token da página,
+    depois /{ig}/messages com o token do sistema. Se todos falharem, junta os erros."""
     corpo = {"recipient": json.dumps(recipient), "message": json.dumps({"text": texto})}
-    try:
-        return fb.chamar("POST", f"{c['ig']}/messages", corpo)
-    except Exception:  # noqa: BLE001
-        return api("POST", f"{c['ig']}/messages", corpo)
+    erros = []
+    for rotulo, fn in ((f"página", lambda: fb.chamar("POST", f"{c['pagina']}/messages", corpo | {"messaging_type": "RESPONSE"})),
+                       ("ig+página", lambda: fb.chamar("POST", f"{c['ig']}/messages", corpo)),
+                       ("ig+sistema", lambda: api("POST", f"{c['ig']}/messages", corpo))):
+        try:
+            return fn()
+        except Exception as e:  # noqa: BLE001
+            erros.append(f"[{rotulo}] {re.sub(r'[0-9]{6,}', '…', str(e))[:160]}")
+    raise RuntimeError(" | ".join(erros))
 
 
 def palavra_chave(chave, texto):
