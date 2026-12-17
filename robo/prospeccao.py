@@ -56,6 +56,7 @@ def main():
     ini = (hoje.toordinal() * n) % len(tags)
     do_dia = [tags[(ini + i) % len(tags)] for i in range(min(n, len(tags)))]
     candidatos = {}
+    posts_dia = []
     for tag in do_dia:
         try:
             if tag not in ht_ids:
@@ -65,8 +66,12 @@ def main():
             if not hid:
                 continue
             for borda in ("recent_media", "top_media"):
-                r = api("GET", f"{hid}/{borda}", {"user_id": ig, "fields": "caption,permalink,timestamp", "limit": 50})
+                r = api("GET", f"{hid}/{borda}", {"user_id": ig, "fields": "caption,permalink,timestamp,like_count,comments_count,media_type", "limit": 50})
                 for m in r.get("data", []):
+                    if m.get("permalink"):
+                        posts_dia.append({"tag": tag, "link": m["permalink"], "legenda": (m.get("caption") or "")[:220],
+                                          "quando": m.get("timestamp"), "curtidas": m.get("like_count"),
+                                          "comentarios": m.get("comments_count"), "tipo": m.get("media_type")})
                     for u in re.findall(r"@([A-Za-z0-9._]{3,30})", m.get("caption") or ""):
                         u = u.rstrip(".").lower()
                         candidatos.setdefault(u, {"origem": f"#{tag}", "post": m.get("permalink")})
@@ -109,10 +114,21 @@ def main():
     novos.sort(key=lambda x: (-x["pontos"], x["seguidores"]))
     for p in novos[: cfg.get("sugestoes_por_dia", 15)]:
         perfis[p["usuario"].lower()] = p
+    # posts do dia nas hashtags: garimpo manual (a API não diz quem postou, o link abre o post)
+    antigos = {x["link"] for x in sug.get("posts", [])}
+    limite = (hoje - timedelta(days=3)).isoformat()
+    frescos, vistos_link = [], set()
+    for m in sorted(posts_dia, key=lambda x: x.get("quando") or "", reverse=True):
+        if m["link"] in vistos_link or (m.get("quando") or "")[:10] < limite:
+            continue
+        vistos_link.add(m["link"])
+        frescos.append(m | {"novo": m["link"] not in antigos})
+    manter = [x for x in sug.get("posts", []) if (x.get("quando") or "")[:10] >= limite and x["link"] not in vistos_link]
+    sug["posts"] = (frescos[: cfg.get("posts_por_dia", 40)] + manter)[:120]
     sug["descartados_auto"] = sorted(descartados)[-3000:]
     sug["atualizado_em"] = datetime.now(BRT).isoformat(timespec="minutes")
     sug["ultima_execucao"] = {"hashtags": do_dia, "candidatos": len(candidatos), "consultados": consultas,
-                              "novos": min(len(novos), cfg.get("sugestoes_por_dia", 15)), "avisos": avisos[:20]}
+                              "novos": min(len(novos), cfg.get("sugestoes_por_dia", 15)), "posts": len(sug["posts"]), "avisos": avisos[:20]}
     with open(os.path.join(PASTA, "sugestoes.json"), "w", encoding="utf-8") as f:
         json.dump(sug, f, ensure_ascii=False, indent=1)
         f.write("\n")
