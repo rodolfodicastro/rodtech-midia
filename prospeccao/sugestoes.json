@@ -1,0 +1,25 @@
+{
+ "perfis": {},
+ "hashtags": {
+  "podologia": "17841561586116744",
+  "extensaodecilios": "17841530338076400",
+  "manicurerecife": "17843434921025333",
+  "lashrecife": "17855649241050566"
+ },
+ "descartados_auto": [],
+ "atualizado_em": "2026-12-17T09:05-03:00",
+ "ultima_execucao": {
+  "hashtags": [
+   "podologia",
+   "extensaodecilios",
+   "manicurerecife",
+   "lashrecife"
+  ],
+  "candidatos": 1,
+  "consultados": 1,
+  "novos": 0,
+  "avisos": [
+   "@podologiahispalis.es: Graph API 400 em 17841450899685570: Não foi possível encontrar o usuário com o nome de usuário podologiahispalis.es."
+  ]
+ }
+}
