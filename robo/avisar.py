@@ -8,6 +8,8 @@ Uso no terminal: python3 robo/avisar.py "Título" "Texto" "/painel"
 import json
 import os
 import sys
+import urllib.error
+import urllib.parse
 import urllib.request
 
 URL = "https://rodtech.com.br/api/push"
@@ -34,7 +36,15 @@ def avisar(titulo, texto, url="/painel"):
     req = urllib.request.Request(URL, data=json.dumps({"titulo": titulo, "texto": texto, "url": url}).encode(),
                                  headers={"Content-Type": "application/json", "Authorization": "Bearer " + jwt}, method="POST")
     try:
-        with urllib.request.urlopen(req, timeout=20) as r:
+        try:
+            r = urllib.request.urlopen(req, timeout=20)
+        except urllib.error.HTTPError as e:
+            if e.code not in (301, 302, 307, 308) or not e.headers.get("Location"):
+                raise
+            # o domínio redireciona (ex.: para www): repete o POST no endereço final
+            req.full_url = urllib.parse.urljoin(URL, e.headers["Location"])
+            r = urllib.request.urlopen(req, timeout=20)
+        with r:
             print("Aviso enviado:", json.loads(r.read() or b"{}"))
             return True
     except Exception as e:  # noqa: BLE001 — aviso nunca derruba o robô
