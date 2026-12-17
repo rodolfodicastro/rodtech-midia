@@ -42,6 +42,7 @@ def avisar(titulo, texto, url="/painel"):
             if e.code not in (301, 302, 307, 308) or not e.headers.get("Location"):
                 raise
             # o domínio redireciona (ex.: para www): repete o POST no endereço final
+            print("  redirecionado para", e.headers["Location"])
             req.full_url = urllib.parse.urljoin(URL, e.headers["Location"])
             r = urllib.request.urlopen(req, timeout=20)
         with r:
