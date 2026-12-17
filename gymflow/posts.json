@@ -128,7 +128,7 @@
       "data_hora": "2026-12-15T18:30:00-03:00",
       "video": "gymflow/midia/2026-12-15_reels-dia-10.mp4",
       "capa": "gymflow/midia/2026-12-15_reels-dia-10_capa.jpg",
-      "duracao_s": 16.0,
+      "duracao_s": 16,
       "musica": {
         "buscas": [
           "treino",
@@ -193,7 +193,7 @@
       "data_hora": "2026-12-17T18:30:00-03:00",
       "video": "gymflow/midia/2026-12-17_reels-cobranca.mp4",
       "capa": "gymflow/midia/2026-12-17_reels-cobranca_capa.jpg",
-      "duracao_s": 18.0,
+      "duracao_s": 18,
       "musica": {
         "buscas": [
           "treino",
@@ -213,7 +213,8 @@
       "imagens": [
         "gymflow/midia/2026-12-18_story.jpg"
       ],
-      "status": "pendente"
+      "status": "pausado",
+      "editado_em": "2026-12-17T16:50:55.366Z"
     },
     {
       "id": "2026-12-18_cobrar-sem-constrangimento",
@@ -390,7 +391,7 @@
       "data_hora": "2026-12-26T10:00:00-03:00",
       "video": "gymflow/midia/2026-12-26_reels-janeiro.mp4",
       "capa": "gymflow/midia/2026-12-26_reels-janeiro_capa.jpg",
-      "duracao_s": 13.0,
+      "duracao_s": 13,
       "musica": {
         "buscas": [
           "treino",
@@ -780,7 +781,7 @@
       "data_hora": "2027-01-12T18:30:00-03:00",
       "video": "gymflow/midia/2027-01-12_reels-fila-cobranca.mp4",
       "capa": "gymflow/midia/2027-01-12_reels-fila-cobranca_capa.jpg",
-      "duracao_s": 16.0,
+      "duracao_s": 16,
       "musica": {
         "buscas": [
           "treino",
@@ -1419,7 +1420,7 @@
       "data_hora": "2027-02-09T10:00:00-03:00",
       "video": "gymflow/midia/2027-02-09_reels-cinzas-amanha.mp4",
       "capa": "gymflow/midia/2027-02-09_reels-cinzas-amanha_capa.jpg",
-      "duracao_s": 15.0,
+      "duracao_s": 15,
       "musica": {
         "buscas": [
           "treino",
@@ -1835,7 +1836,7 @@
       "data_hora": "2027-02-27T10:00:00-03:00",
       "video": "gymflow/midia/2027-02-27_reels-trimestre.mp4",
       "capa": "gymflow/midia/2027-02-27_reels-trimestre_capa.jpg",
-      "duracao_s": 16.0,
+      "duracao_s": 16,
       "musica": {
         "buscas": [
           "treino",
@@ -1997,7 +1998,7 @@
       "data_hora": "2027-03-06T10:00:00-03:00",
       "video": "gymflow/midia/2027-03-06_reels-frequencia.mp4",
       "capa": "gymflow/midia/2027-03-06_reels-frequencia_capa.jpg",
-      "duracao_s": 13.0,
+      "duracao_s": 13,
       "musica": {
         "buscas": [
           "treino",
