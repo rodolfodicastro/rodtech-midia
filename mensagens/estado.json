@@ -10,6 +10,6 @@
   "tipo": "boas-vindas",
   "quando": "2026-12-17T14:08:41+0000",
   "status": "erro",
-  "erro": "Graph API 400 em …/messages: (#10) Essa mensagem foi enviada fora do período permitido."
+  "erro": "[página] Facebook 400 em …/messages: (#10) Essa mensagem foi enviada fora do período permitido. | [ig+página] Facebook 400 em …/messages: (#100) Não foi possível encontrar o usuário solicitado. | [ig+"
  }
 }
