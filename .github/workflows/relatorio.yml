@@ -35,6 +35,7 @@ jobs:
         if: github.event.schedule == '17 11 * * 1' || (github.event_name == 'workflow_dispatch' && inputs.modo == 'semana')
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
           IG_USER_ID: "17841456073441533"
           RELATORIO_MODO: semana
           RELATORIO_FIM: ${{ inputs.fim }}
@@ -43,6 +44,7 @@ jobs:
       - name: Últimos 7 dias
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
           IG_USER_ID: "17841456073441533"
           RELATORIO_MODO: atual
         run: |

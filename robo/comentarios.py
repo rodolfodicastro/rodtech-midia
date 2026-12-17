@@ -23,6 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import publicar  # noqa: E402
 from facebook import Facebook  # noqa: E402
 import mensagens  # noqa: E402
+import avisar  # noqa: E402
 
 RAIZ = publicar.RAIZ
 PASTA = os.path.join(RAIZ, "comentarios")
@@ -190,6 +191,7 @@ def main():
         print("Falta IG_ACCESS_TOKEN.")
         return 0
     estado = carregar("estado.json", {})
+    ja_humanos = {k for k, v in estado.items() if v.get("status") == "humano"}
     responder_fila(estado)
     if modo == "desligado":
         print("Respostas automáticas desligadas.")
@@ -266,6 +268,11 @@ def main():
                 print(f"Erro ao responder {c['nome']} {k['rede']}: {e}")
     salvar("estado.json", estado)
     escrever_rascunho(estado, modo)
+    novos = [v for k, v in estado.items() if v["status"] == "humano" and k not in ja_humanos]
+    if novos:
+        v = novos[0]
+        avisar.avisar("Comentário para você responder" if len(novos) == 1 else f"{len(novos)} comentários para você",
+                      f"{v.get('autor') or 'Alguém'} no {v['conta']}: {(v.get('texto') or '')[:90]}", "/relatorios#comentarios")
     pend = sum(1 for v in estado.values() if v["status"] == "proposto")
     hum = sum(1 for v in estado.values() if v["status"] == "humano")
     print(f"Comentários: modo {modo}, {respondidas} respondido(s) agora, {pend} em rascunho, {hum} para você.")

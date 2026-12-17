@@ -1,0 +1,24 @@
+{
+ "gerado_em": "2026-12-17T16:04-03:00",
+ "contas": {
+  "rodtech": {
+   "posts_com_numeros": 5,
+   "campeoes": [],
+   "fila_ate": "2027-03-31",
+   "fila_dias": 103
+  },
+  "gymflow": {
+   "posts_com_numeros": 4,
+   "campeoes": [],
+   "fila_ate": "2027-03-31",
+   "fila_dias": 103
+  },
+  "lucra": {
+   "posts_com_numeros": 5,
+   "campeoes": [],
+   "fila_ate": "2027-03-31",
+   "fila_dias": 103
+  }
+ },
+ "avisos": {}
+}

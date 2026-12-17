@@ -37,6 +37,21 @@ def carregar(nome, padrao):
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else padrao
 
 
+def desempenho_tags():
+    """Pede ao painel (rodtech.com.br) o retorno de cada hashtag. Sem a chave NOTIFY_KEY, segue sem aprender."""
+    chave = os.environ.get("NOTIFY_KEY")
+    if not chave:
+        return {}
+    import urllib.request
+    try:
+        req = urllib.request.Request("https://rodtech.com.br/api/prospeccao?desempenho=1", headers={"x-notificar-key": chave})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.loads(r.read()).get("tags", {})
+    except Exception as e:  # noqa: BLE001
+        print("Desempenho das hashtags indisponível:", str(e)[:150])
+        return {}
+
+
 def main():
     if not publicar.TOKEN:
         print("Falta IG_ACCESS_TOKEN.")
@@ -56,8 +71,18 @@ def main():
     # 3 buscas por dia (manhã, tarde, noite), cada uma com um grupo diferente. Todas as hashtags
     # da lista entram na semana; a lista fica abaixo de 30 por causa do limite da Meta.
     turno = min(2, datetime.now(BRT).hour // 8)
-    ini = ((hoje.toordinal() * 3 + turno) * n) % len(tags)
-    do_dia = [tags[(ini + i) % len(tags)] for i in range(min(n, len(tags)))]
+    # garimpo que aprende: o painel conta, por hashtag, quantas pessoas você seguiu e quantas seguiram de volta.
+    # As 3 hashtags com melhor retorno (com pelo menos 3 seguidos) entram em toda busca; o resto continua no rodízio.
+    desempenho = desempenho_tags()
+    def taxa(t):
+        d = desempenho.get(t) or {}
+        return (d.get("voltaram", 0) + 1) / (d.get("seguidos", 0) + 3)
+    fixas = [t for t in sorted(tags, key=taxa, reverse=True) if (desempenho.get(t) or {}).get("seguidos", 0) >= 3][:3]
+    resto = [t for t in tags if t not in fixas]
+    m = max(0, min(n, len(tags)) - len(fixas))
+    ini = ((hoje.toordinal() * 3 + turno) * max(m, 1)) % max(len(resto), 1)
+    do_dia = fixas + [resto[(ini + i) % len(resto)] for i in range(min(m, len(resto)))]
+    sug_desempenho = {t: {**(desempenho.get(t) or {}), "taxa": round(taxa(t), 3), "fixa": t in fixas} for t in tags if desempenho.get(t)}
     candidatos = {}
     posts_dia = []
     for tag in do_dia:
@@ -160,7 +185,8 @@ def main():
     sug["posts"] = (frescos[: cfg.get("posts_por_dia", 60)] + manter)[:200]
     sug["descartados_auto"] = sorted(descartados)[-3000:]
     sug["atualizado_em"] = datetime.now(BRT).isoformat(timespec="minutes")
-    sug["ultima_execucao"] = {"hashtags": do_dia, "posts_por_tag": por_tag, "autores": sum(1 for x in sug["posts"] if x.get("autor")), "candidatos": len(candidatos), "consultados": consultas,
+    sug["desempenho_tags"] = sug_desempenho
+    sug["ultima_execucao"] = {"hashtags": do_dia, "fixas": fixas, "posts_por_tag": por_tag, "autores": sum(1 for x in sug["posts"] if x.get("autor")), "candidatos": len(candidatos), "consultados": consultas,
                               "novos": min(len(novos), cfg.get("sugestoes_por_dia", 15)), "posts": len(sug["posts"]), "avisos": avisos[:20]}
     with open(os.path.join(PASTA, "sugestoes.json"), "w", encoding="utf-8") as f:
         json.dump(sug, f, ensure_ascii=False, indent=1)

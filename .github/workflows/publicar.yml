@@ -65,6 +65,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: "17841456073441533"
+          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
         run: python3 robo/comentarios.py
 
       - name: Direct (boas-vindas automáticas)
@@ -89,7 +90,10 @@ jobs:
           fi
 
       - name: Avisar falha
+        env:
+          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
         if: steps.rodtech.outcome == 'failure' || steps.gymflow.outcome == 'failure' || steps.lucra.outcome == 'failure'
         run: |
           echo "Rodtech: ${{ steps.rodtech.outcome }} | GymFlow: ${{ steps.gymflow.outcome }} | Lucra: ${{ steps.lucra.outcome }}"
+          python3 robo/avisar.py "Robô com problema" "Rodtech: ${{ steps.rodtech.outcome }} · GymFlow: ${{ steps.gymflow.outcome }} · Lucra: ${{ steps.lucra.outcome }}. Toque para ver." "/calendario"
           exit 1

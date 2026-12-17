@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import publicar  # noqa: E402  (reaproveita api(), token e versão)
 from facebook import Facebook  # noqa: E402
+import analise  # noqa: E402
 
 BRT = timezone(timedelta(hours=-3))
 RAIZ = publicar.RAIZ
@@ -206,6 +207,10 @@ def main():
     print(f"Relatório salvo em {os.path.relpath(destino, RAIZ)} ({len(avisos)} aviso(s))")
     for a in avisos[:40]:
         print("  aviso:", a)
+    try:
+        analise.analisar(rel, MODO)
+    except Exception as e:  # noqa: BLE001 — a análise nunca derruba o relatório
+        print("Análise falhou:", e)
     return 0
 
 
