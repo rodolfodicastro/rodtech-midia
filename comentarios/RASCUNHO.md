@@ -1,8 +1,8 @@
 # Comentários: respostas automáticas
 
-Modo atual: **rascunho**. Nada foi publicado: abaixo está o que o robô responderia.
+Modo atual: **ativo**. As respostas abaixo já foram publicadas.
 
-Atualizado em 16/12/2026 21:04 (Brasília). Últimos 14 dias.
+Atualizado em 16/12/2026 21:16 (Brasília). Últimos 14 dias.
 
 ## Para você responder
 
