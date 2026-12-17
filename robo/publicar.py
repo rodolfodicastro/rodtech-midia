@@ -106,7 +106,7 @@ def caminho_local(nome):
 def enviar_video(params, tentativas=3):
     """Cria o container de vídeo e envia o arquivo direto para a Meta (upload resumível).
     A Meta às vezes recusa o envio com "ProcessingFailedError" e aceita o mesmo arquivo minutos depois
-    (aconteceu em 17/12/2026): por isso tenta de novo, com um container novo, antes de desistir."""
+    (aconteceu em 17/12/2026): por isso tenta de novo, 45 s depois, com um container novo, antes de desistir."""
     arquivo = caminho_local(params.pop("_arquivo"))
     params = dict(params, upload_type="resumable")
     with open(arquivo, "rb") as f:
@@ -127,8 +127,8 @@ def enviar_video(params, tentativas=3):
             msg = f"Falha no envio do vídeo: {e.code} {e.read().decode(errors='replace')}"
             if n == tentativas or e.code in (401, 403):
                 raise RuntimeError(msg) from None
-            print(f"  envio do vídeo recusado (tentativa {n} de {tentativas}); tentando de novo em 30 s")
-            time.sleep(30)
+            print(f"  envio do vídeo recusado (tentativa {n} de {tentativas}); tentando de novo em 45 s")
+            time.sleep(45)
     esperar_container(c["id"])
     return c["id"]
 
