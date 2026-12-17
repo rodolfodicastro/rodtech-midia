@@ -45,7 +45,14 @@ def tenta(rotulo, fn, padrao=None):
         return padrao
 
 
+MODO = os.environ.get("RELATORIO_MODO", "semana")  # "semana" (fechada) ou "atual" (últimos 7 dias até agora)
+
+
 def semana():
+    if MODO == "atual":
+        t1 = datetime.now(BRT)
+        t0 = t1 - timedelta(days=7)
+        return t0.date(), t1.date(), t0, t1
     fim_txt = os.environ.get("RELATORIO_FIM")
     fim = (datetime.fromisoformat(fim_txt).date() if fim_txt
            else (datetime.now(BRT) - timedelta(days=1)).date())
@@ -153,9 +160,11 @@ def main():
     ini, fim, t0, t1 = semana()
     pasta = os.path.join(RAIZ, "relatorios")
     os.makedirs(pasta, exist_ok=True)
-    anteriores = sorted(f for f in os.listdir(pasta) if f.endswith(".json") and f[:10] < (fim + timedelta(days=1)).isoformat())
+    semanais = sorted(f for f in os.listdir(pasta) if f.startswith("20") and f.endswith(".json"))
+    limite = fim.isoformat() if MODO == "atual" else (fim + timedelta(days=1)).isoformat()
+    anteriores = [f for f in semanais if f[:10] < limite or (MODO == "atual" and f[:10] <= limite)]
     anterior = json.load(open(os.path.join(pasta, anteriores[-1]), encoding="utf-8")) if anteriores else None
-    rel = {"semana": {"inicio": ini.isoformat(), "fim": fim.isoformat()},
+    rel = {"tipo": MODO, "semana": {"inicio": ini.isoformat(), "fim": fim.isoformat()},
            "gerado_em": datetime.now(BRT).isoformat(timespec="minutes"), "contas": []}
     for c in CONTAS:
         print(f"Coletando {c['nome']} ...", flush=True)
@@ -169,9 +178,20 @@ def main():
                 item["instagram"]["semana_antes"] = ant["instagram"].get("semana")
         rel["contas"].append(item)
     rel["avisos"] = avisos
-    destino = os.path.join(pasta, f"{(fim + timedelta(days=1)).isoformat()}.json")
+    if anterior:
+        rel["comparado_com"] = anterior["semana"]
+    nome = "atual.json" if MODO == "atual" else f"{(fim + timedelta(days=1)).isoformat()}.json"
+    destino = os.path.join(pasta, nome)
     with open(destino, "w", encoding="utf-8") as f:
         json.dump(rel, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    semanais = sorted(f for f in os.listdir(pasta) if f.startswith("20") and f.endswith(".json"))
+    indice = []
+    for f in semanais:
+        r = json.load(open(os.path.join(pasta, f), encoding="utf-8"))
+        indice.append({"arquivo": f, "inicio": r["semana"]["inicio"], "fim": r["semana"]["fim"]})
+    with open(os.path.join(pasta, "indice.json"), "w", encoding="utf-8") as f:
+        json.dump({"semanas": indice, "atual": os.path.exists(os.path.join(pasta, "atual.json"))}, f, ensure_ascii=False, indent=1)
         f.write("\n")
     print(f"Relatório salvo em {os.path.relpath(destino, RAIZ)} ({len(avisos)} aviso(s))")
     for a in avisos[:40]:
