@@ -177,7 +177,15 @@
       "imagens": [
         "gymflow/midia/2026-12-17_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18149038813718014",
+      "publicado_em": "2026-12-17T12:01:28+00:00",
+      "link": "https://www.instagram.com/stories/appgymflow/4054120798264980767",
+      "facebook": {
+        "status": "publicado",
+        "id": "1203746652603141",
+        "publicado_em": "2026-12-17T12:01:34+00:00"
+      }
     },
     {
       "id": "2026-12-17_reels-cobranca",
