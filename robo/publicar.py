@@ -103,24 +103,32 @@ def caminho_local(nome):
     return os.path.join(RAIZ, nome)
 
 
-def enviar_video(params):
-    """Cria o container de vídeo e envia o arquivo direto para a Meta (upload resumível)."""
+def enviar_video(params, tentativas=3):
+    """Cria o container de vídeo e envia o arquivo direto para a Meta (upload resumível).
+    A Meta às vezes recusa o envio com "ProcessingFailedError" e aceita o mesmo arquivo minutos depois
+    (aconteceu em 17/12/2026): por isso tenta de novo, com um container novo, antes de desistir."""
     arquivo = caminho_local(params.pop("_arquivo"))
     params = dict(params, upload_type="resumable")
-    c = api("POST", f"{IG_USER}/media", params)
     with open(arquivo, "rb") as f:
         corpo = f.read()
-    req = urllib.request.Request(
-        c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VERSAO}/{c['id']}",
-        data=corpo,
-        method="POST",
-        headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(corpo))},
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=300) as r:
-            r.read()
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Falha no envio do vídeo: {e.code} {e.read().decode(errors='replace')}") from None
+    for n in range(1, tentativas + 1):
+        c = api("POST", f"{IG_USER}/media", params)
+        req = urllib.request.Request(
+            c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VERSAO}/{c['id']}",
+            data=corpo,
+            method="POST",
+            headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(corpo))},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                r.read()
+            break
+        except urllib.error.HTTPError as e:
+            msg = f"Falha no envio do vídeo: {e.code} {e.read().decode(errors='replace')}"
+            if n == tentativas or e.code in (401, 403):
+                raise RuntimeError(msg) from None
+            print(f"  envio do vídeo recusado (tentativa {n} de {tentativas}); tentando de novo em 30 s")
+            time.sleep(30)
     esperar_container(c["id"])
     return c["id"]
 

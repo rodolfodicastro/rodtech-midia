@@ -341,8 +341,7 @@
         "volume": 60
       },
       "legenda": "Lembrete na véspera, sem digitar mensagem por mensagem. 📲\n\n💜 Lucra Studio: agenda, clientes e o lucro real do seu studio, no celular.\nR$ 29,90/mês, sem fidelidade.\n👉 Comenta LUCRA que eu te mando o link no direct 💜\nOu acessa: lucrastudio.com.br\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
-      "status": "erro",
-      "erro": "Falha no envio do vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "status": "pendente"
     },
     {
       "id": "2026-12-17_story-novo",
