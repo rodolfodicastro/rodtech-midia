@@ -67,14 +67,22 @@ jobs:
           IG_USER_ID: "17841456073441533"
         run: python3 robo/comentarios.py
 
+      - name: Direct (boas-vindas automáticas)
+        id: mensagens
+        continue-on-error: true
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841456073441533"
+        run: python3 robo/mensagens.py
+
       - name: Salvar status no posts.json
         if: always()
         run: |
-          git add -N comentarios 2>/dev/null || true
-          if ! git diff --quiet posts.json gymflow/posts.json lucra/posts.json comentarios; then
+          git add -N comentarios mensagens 2>/dev/null || true
+          if ! git diff --quiet posts.json gymflow/posts.json lucra/posts.json comentarios mensagens; then
             git config user.name "Robo Rodtech"
             git config user.email "rodtechinformatica@gmail.com"
-            git add posts.json gymflow/posts.json lucra/posts.json comentarios
+            git add posts.json gymflow/posts.json lucra/posts.json comentarios mensagens
             git commit -m "Atualiza status dos posts [skip ci]"
             git push
           fi

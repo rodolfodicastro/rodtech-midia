@@ -22,6 +22,7 @@ from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import publicar  # noqa: E402
 from facebook import Facebook  # noqa: E402
+import mensagens  # noqa: E402
 
 RAIZ = publicar.RAIZ
 PASTA = os.path.join(RAIZ, "comentarios")
@@ -172,13 +173,37 @@ def main():
             except Exception as e:  # noqa: BLE001
                 print(f"{c['nome']} {rotulo}: não consegui ler os comentários ({str(e)[:160]})")
         for k in lista:
-            if k["proprio"] or k["id"] in estado and estado[k["id"]]["status"] in ("respondido", "humano", "ignorado"):
+            if k["proprio"] or k["id"] in estado and estado[k["id"]]["status"] in ("respondido", "humano", "ignorado", "erro") \
+                    and not (estado[k["id"]]["status"] == "ignorado" and mensagens.palavra_chave(c["chave"], k["texto"]) and k["rede"] == "Instagram"):
                 continue
             if k["ja_respondido"]:
                 estado[k["id"]] = {**{x: k[x] for x in ("rede", "autor", "texto", "quando", "post")},
                                    "conta": c["nome"], "status": "ignorado", "motivo": "a conta já respondeu"}
                 continue
             if quando(k["quando"]) < limite and k["id"] not in estado:
+                continue
+            pc = mensagens.palavra_chave(c["chave"], k["texto"]) if k["rede"] == "Instagram" else None
+            if pc:
+                if quando(k["quando"]) < agora - timedelta(days=6):
+                    continue  # a Meta só deixa responder no direct até 7 dias depois do comentário
+                modo_dm = mensagens.config().get("modo", "rascunho")
+                st, texto_dm, erro = mensagens.enviar_palavra_chave(c, k["id"], pc, modo_dm)
+                publica = escolher(pc["resposta_publica"], k["id"])
+                base = {**{x: k[x] for x in ("rede", "autor", "texto", "quando", "post")}, "conta": c["nome"],
+                        "assunto": "palavra-chave", "motivo": "pediu pelo comentário", "direct": texto_dm}
+                if st == "enviado":
+                    try:
+                        api("POST", f"{k['id']}/replies", {"message": publica})
+                    except Exception as e:  # noqa: BLE001
+                        print(f"Direct enviado, mas a resposta pública falhou: {e}")
+                    estado[k["id"]] = base | {"status": "respondido", "resposta": publica + " (e mandou o direct)",
+                                              "respondido_em": agora.isoformat(timespec="seconds")}
+                    print(f"Palavra-chave: direct enviado ({c['nome']})")
+                elif st == "erro":
+                    estado[k["id"]] = base | {"status": "erro", "resposta": publica, "erro": erro}
+                    print(f"Palavra-chave: direct falhou ({c['nome']}): {erro}")
+                else:
+                    estado[k["id"]] = base | {"status": "proposto", "resposta": publica + " (e mandaria o direct)"}
                 continue
             assunto, motivo = classificar(k["texto"])
             base = {**{x: k[x] for x in ("rede", "autor", "texto", "quando", "post")}, "conta": c["nome"],

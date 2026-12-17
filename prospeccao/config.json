@@ -2,17 +2,35 @@
  "conta_ig": "17841450899685570",
  "hashtags": [
   "lashrecife",
+  "designdesobrancelhasrecife",
   "manicurerecife",
-  "sobrancelharecife",
   "naildesignerrecife",
   "esteticarecife",
+  "cabeleireirarecife",
+  "maquiadorarecife",
+  "micropigmentacaorecife",
+  "depilacaorecife",
   "podologiarecife",
-  "designdesobrancelhasrecife",
   "extensaodeciliosrecife",
-  "lashdesigner",
-  "naildesigner"
+  "salaodebelezarecife",
+  "esteticistarecife",
+  "sobrancelharecife",
+  "limpezadepelerecife",
+  "massoterapiarecife",
+  "trancasrecife",
+  "barbeariarecife",
+  "unhasrecife",
+  "esteticaboaviagem",
+  "designdesobrancelhas",
+  "micropigmentacao",
+  "esteticista",
+  "maquiadora",
+  "cabeleireira",
+  "podologia",
+  "depilacao",
+  "lashdesigner"
  ],
- "hashtags_por_dia": 5,
+ "hashtags_por_dia": 7,
  "consultas_de_perfil_por_dia": 60,
  "sugestoes_por_dia": 15,
  "seguidores_min": 150,
@@ -29,5 +47,6 @@
   "Oi, {nome}! Obrigada por seguir de volta 💜 Queria te apresentar o Lucra Studio: ele organiza sua agenda (com link para as clientes marcarem sozinhas), lembra a cliente no WhatsApp e mostra quanto sobra de verdade no fim do mês. Dá uma olhada: lucrastudio.com.br",
   "Oi, {nome}! Que trabalho lindo o seu ✨ Criamos o Lucra Studio pensando em quem atende com hora marcada: agenda, ficha de anamnese por link e o lucro real do studio num app só, por R$ 29,90/mês. Se fizer sentido para você: lucrastudio.com.br"
  ],
- "posts_por_dia": 40
+ "posts_por_dia": 60,
+ "posts_por_tag": 8
 }

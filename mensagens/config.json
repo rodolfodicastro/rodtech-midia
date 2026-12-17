@@ -1,0 +1,18 @@
+{
+ "modo": "rascunho",
+ "max_por_execucao": 10,
+ "palavra_chave": {
+  "lucra": {
+   "palavras": ["lucra"],
+   "direct": [
+    "Oi! Aqui está o que você pediu 💜 O Lucra Studio é o app para profissionais da beleza: agenda com link para as clientes marcarem sozinhas, lembrete de horário no WhatsApp, ficha de anamnese e o lucro real do mês, já descontando custos e taxas. R$ 29,90/mês, sem fidelidade. Conheça em https://lucrastudio.com.br e, se tiver qualquer dúvida, é só responder aqui."
+   ],
+   "resposta_publica": ["Te mandei no direct! 💜", "Já te chamei no direct 💜", "Olha o direct! ✨"]
+  }
+ },
+ "boas_vindas": {
+  "lucra": "Oi! Obrigada por chamar o Lucra Studio 💜 Já já a gente te responde por aqui. Enquanto isso, você pode conhecer o app em https://lucrastudio.com.br (R$ 29,90/mês, sem fidelidade).",
+  "gymflow": "Oi! Valeu por chamar o GymFlow 💪 Já já a gente te responde por aqui. Se quiser adiantar, dá para testar 14 dias grátis no plano Gestão, sem cartão: https://gymflow.com.br",
+  "rodtech": "Oi! Obrigado por chamar a Rodtech 💻 A gente te responde em breve por aqui. Se for urgente, chama no WhatsApp (81) 99733-4571."
+ }
+}

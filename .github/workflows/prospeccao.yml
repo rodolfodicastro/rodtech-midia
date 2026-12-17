@@ -2,8 +2,8 @@ name: Prospecção de perfis de beleza
 
 on:
   schedule:
-    # Todo dia às 06:23 em Brasília (09:23 UTC)
-    - cron: "23 9 * * *"
+    # Todo dia às 06:23, 12:23 e 18:23 em Brasília
+    - cron: "23 9,15,21 * * *"
   workflow_dispatch:
 
 permissions:

@@ -53,7 +53,10 @@ def main():
     # 1. hashtags do dia, em rodízio
     tags = cfg["hashtags"]
     n = cfg.get("hashtags_por_dia", 4)
-    ini = (hoje.toordinal() * n) % len(tags)
+    # 3 buscas por dia (manhã, tarde, noite), cada uma com um grupo diferente. Todas as hashtags
+    # da lista entram na semana; a lista fica abaixo de 30 por causa do limite da Meta.
+    turno = min(2, datetime.now(BRT).hour // 8)
+    ini = ((hoje.toordinal() * 3 + turno) * n) % len(tags)
     do_dia = [tags[(ini + i) % len(tags)] for i in range(min(n, len(tags)))]
     candidatos = {}
     posts_dia = []
@@ -117,17 +120,21 @@ def main():
     # posts do dia nas hashtags: garimpo manual (a API não diz quem postou, o link abre o post)
     antigos = {x["link"] for x in sug.get("posts", [])}
     limite = (hoje - timedelta(days=3)).isoformat()
-    frescos, vistos_link = [], set()
+    # no máximo N posts por hashtag, para uma tag grande não esconder as outras profissões
+    frescos, vistos_link, por_tag = [], set(), {}
     for m in sorted(posts_dia, key=lambda x: x.get("quando") or "", reverse=True):
         if m["link"] in vistos_link or (m.get("quando") or "")[:10] < limite:
             continue
+        if por_tag.get(m["tag"], 0) >= cfg.get("posts_por_tag", 8):
+            continue
+        por_tag[m["tag"]] = por_tag.get(m["tag"], 0) + 1
         vistos_link.add(m["link"])
         frescos.append(m | {"novo": m["link"] not in antigos})
     manter = [x for x in sug.get("posts", []) if (x.get("quando") or "")[:10] >= limite and x["link"] not in vistos_link]
-    sug["posts"] = (frescos[: cfg.get("posts_por_dia", 40)] + manter)[:120]
+    sug["posts"] = (frescos[: cfg.get("posts_por_dia", 60)] + manter)[:200]
     sug["descartados_auto"] = sorted(descartados)[-3000:]
     sug["atualizado_em"] = datetime.now(BRT).isoformat(timespec="minutes")
-    sug["ultima_execucao"] = {"hashtags": do_dia, "candidatos": len(candidatos), "consultados": consultas,
+    sug["ultima_execucao"] = {"hashtags": do_dia, "posts_por_tag": por_tag, "candidatos": len(candidatos), "consultados": consultas,
                               "novos": min(len(novos), cfg.get("sugestoes_por_dia", 15)), "posts": len(sug["posts"]), "avisos": avisos[:20]}
     with open(os.path.join(PASTA, "sugestoes.json"), "w", encoding="utf-8") as f:
         json.dump(sug, f, ensure_ascii=False, indent=1)
