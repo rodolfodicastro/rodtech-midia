@@ -22,7 +22,7 @@
   "rodtech": "Oi! Obrigado por chamar a Rodtech 💻 A gente te responde em breve por aqui. Se for urgente, chama no WhatsApp (81) 99733-4571."
  },
  "iniciadores": {
-  "ativo": false,
+  "ativo": true,
   "contas": {
    "lucra": [
     {
@@ -41,8 +41,45 @@
      "pergunta": "Quero falar com alguém",
      "resposta": "Claro! Já já alguém da equipe te responde por aqui 💜"
     }
+   ],
+   "gymflow": [
+    {
+     "pergunta": "Quanto custa o GymFlow?",
+     "resposta": "(Business Suite)"
+    },
+    {
+     "pergunta": "Como funciona o teste grátis?",
+     "resposta": "(Business Suite)"
+    },
+    {
+     "pergunta": "Serve para a minha academia?",
+     "resposta": "(Business Suite)"
+    },
+    {
+     "pergunta": "Quero falar com alguém",
+     "resposta": "(Business Suite)"
+    }
+   ],
+   "rodtech": [
+    {
+     "pergunta": "Quais serviços a Rodtech faz?",
+     "resposta": "(Business Suite)"
+    },
+    {
+     "pergunta": "Como peço um orçamento?",
+     "resposta": "(Business Suite)"
+    },
+    {
+     "pergunta": "Atendem fora de Recife?",
+     "resposta": "(Business Suite)"
+    },
+    {
+     "pergunta": "Quero falar com alguém",
+     "resposta": "(Business Suite)"
+    }
    ]
-  }
+  },
+  "_nota": "Só as perguntas (botões) são gravadas pelo robô. Quem responde é a automação \"Perguntas frequentes\" do Meta Business Suite, com os mesmos textos. O direct do robô (modo) segue desligado."
  },
  "_nota": "Desligado em 17/12/2026: o app Robo Rodtech está em desenvolvimento e a Meta só libera direct para terceiros com a empresa verificada (CNPJ previsto para jan/fev 2027). Enquanto isso, use as automações nativas do Meta Business Suite. Para religar: modo \"ativo\", iniciadores.ativo true e rodar o workflow Prospecção com iniciadores=aplicar."
 }
