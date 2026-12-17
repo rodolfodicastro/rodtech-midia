@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Sugere perfis de profissionais da beleza para o @lucrastudio seguir (a pessoa segue à mão).
+
+Só lê dados públicos pela API oficial da Meta:
+1. Busca posts recentes e em alta em hashtags do ramo (prospeccao/config.json). A Meta permite
+   30 hashtags diferentes por semana, então o robô usa algumas por dia, em rodízio.
+2. Junta os @perfis citados nas legendas desses posts e os de prospeccao/sementes.txt.
+3. Consulta cada perfil (Business Discovery: só contas comerciais ou de criador) e fica com quem
+   tem bio de beleza e um número de seguidores de profissional, não de marca grande.
+4. Grava as novas sugestões em prospeccao/sugestoes.json. Quem segue, quem seguiu de volta e quem
+   recebeu convite é marcado na página do site (rodtech.com.br/prospeccao), não aqui.
+
+Nunca segue ninguém nem manda mensagem.
+"""
+import json
+import os
+import re
+import sys
+import unicodedata
+from datetime import datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import publicar  # noqa: E402
+
+RAIZ = publicar.RAIZ
+PASTA = os.path.join(RAIZ, "prospeccao")
+BRT = timezone(timedelta(hours=-3))
+api = publicar.api
+
+
+def normal(t):
+    return unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+
+
+def carregar(nome, padrao):
+    p = os.path.join(PASTA, nome)
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else padrao
+
+
+def main():
+    if not publicar.TOKEN:
+        print("Falta IG_ACCESS_TOKEN.")
+        return 1
+    cfg = carregar("config.json", {})
+    ig = cfg["conta_ig"]
+    sug = carregar("sugestoes.json", {"perfis": {}, "hashtags": {}})
+    perfis, ht_ids = sug["perfis"], sug.setdefault("hashtags", {})
+    vistos = set(perfis) | set(sug.get("descartados_auto", []))
+    ignorar = set(cfg.get("ignorar", []))
+    hoje = datetime.now(BRT).date()
+    avisos = []
+
+    # 1. hashtags do dia, em rodízio
+    tags = cfg["hashtags"]
+    n = cfg.get("hashtags_por_dia", 4)
+    ini = (hoje.toordinal() * n) % len(tags)
+    do_dia = [tags[(ini + i) % len(tags)] for i in range(min(n, len(tags)))]
+    candidatos = {}
+    for tag in do_dia:
+        try:
+            if tag not in ht_ids:
+                r = api("GET", "ig_hashtag_search", {"user_id": ig, "q": tag})
+                ht_ids[tag] = (r.get("data") or [{}])[0].get("id")
+            hid = ht_ids[tag]
+            if not hid:
+                continue
+            for borda in ("recent_media", "top_media"):
+                r = api("GET", f"{hid}/{borda}", {"user_id": ig, "fields": "caption,permalink,timestamp", "limit": 50})
+                for m in r.get("data", []):
+                    for u in re.findall(r"@([A-Za-z0-9._]{3,30})", m.get("caption") or ""):
+                        u = u.rstrip(".").lower()
+                        candidatos.setdefault(u, {"origem": f"#{tag}", "post": m.get("permalink")})
+        except Exception as e:  # noqa: BLE001
+            avisos.append(f"#{tag}: {str(e)[:180]}")
+    for linha in open(os.path.join(PASTA, "sementes.txt"), encoding="utf-8") if os.path.exists(os.path.join(PASTA, "sementes.txt")) else []:
+        u = linha.strip().lstrip("@").lower()
+        if u and not u.startswith("#"):
+            candidatos.setdefault(u, {"origem": "lista manual", "post": None})
+
+    # 2. consulta os perfis novos
+    bio_ok = re.compile(cfg["bio_beleza"])
+    local = re.compile(cfg["bio_local"])
+    novos, consultas = [], 0
+    descartados = set(sug.get("descartados_auto", []))
+    for u, info in candidatos.items():
+        if u in vistos or u in ignorar or consultas >= cfg.get("consultas_de_perfil_por_dia", 60):
+            continue
+        consultas += 1
+        try:
+            r = api("GET", ig, {"fields": f"business_discovery.username({u}){{username,name,biography,followers_count,media_count,website}}"})
+            p = r.get("business_discovery") or {}
+        except Exception as e:  # noqa: BLE001
+            msg = str(e)
+            if "Invalid user id" in msg or "Cannot find User" in msg or "(#110)" in msg or "not a business" in msg.lower():
+                descartados.add(u)  # conta pessoal ou inexistente: a API não mostra
+            else:
+                avisos.append(f"@{u}: {msg[:160]}")
+            continue
+        bio = normal((p.get("biography") or "") + " " + (p.get("name") or ""))
+        seg = p.get("followers_count") or 0
+        if not bio_ok.search(bio) or not (cfg["seguidores_min"] <= seg <= cfg["seguidores_max"]):
+            descartados.add(u)
+            continue
+        pontos = (3 if local.search(bio) else 0) + (1 if seg < 5000 else 0) + (1 if (p.get("media_count") or 0) > 30 else 0)
+        novos.append({"usuario": p.get("username") or u, "nome": p.get("name") or "", "bio": (p.get("biography") or "")[:300],
+                      "seguidores": seg, "posts": p.get("media_count"), "site": p.get("website") or "",
+                      "local": bool(local.search(bio)), "pontos": pontos, "origem": info["origem"],
+                      "post_origem": info["post"], "sugerido_em": hoje.isoformat()})
+    novos.sort(key=lambda x: (-x["pontos"], x["seguidores"]))
+    for p in novos[: cfg.get("sugestoes_por_dia", 15)]:
+        perfis[p["usuario"].lower()] = p
+    sug["descartados_auto"] = sorted(descartados)[-3000:]
+    sug["atualizado_em"] = datetime.now(BRT).isoformat(timespec="minutes")
+    sug["ultima_execucao"] = {"hashtags": do_dia, "candidatos": len(candidatos), "consultados": consultas,
+                              "novos": min(len(novos), cfg.get("sugestoes_por_dia", 15)), "avisos": avisos[:20]}
+    with open(os.path.join(PASTA, "sugestoes.json"), "w", encoding="utf-8") as f:
+        json.dump(sug, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(json.dumps(sug["ultima_execucao"], ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,17 @@
+{
+  "conta_ig": "17841450899685570",
+  "hashtags": ["lashdesigner", "designdesobrancelhas", "naildesigner", "esteticista", "podologia", "extensaodecilios", "manicurerecife", "lashrecife"],
+  "hashtags_por_dia": 4,
+  "consultas_de_perfil_por_dia": 60,
+  "sugestoes_por_dia": 15,
+  "seguidores_min": 150,
+  "seguidores_max": 40000,
+  "bio_beleza": "lash|cilios|sobrancelha|brow|design|nail|unha|manicure|pedicure|estetic|podolog|depila|micropig|maquiag|make|cabelei|hair|beleza|beauty|spa|massag|harmoniza|limpeza de pele|esmalte|alongamento|studio|salao",
+  "bio_local": "recife|olinda|jaboat|paulista|pernambuco|\\bpe\\b|boa viagem|camaragibe|cabo de santo",
+  "ignorar": ["rodtech.ti", "appgymflow", "lucrastudio"],
+  "convites": [
+    "Oi, {nome}! Tudo bem? Vi seu trabalho e amei 💜 Sou do Lucra Studio, um app feito para profissionais da beleza: agenda com link na bio, lembrete de horário no WhatsApp e o lucro real do mês, já descontando custos e taxas da maquininha. Se quiser conhecer: lucrastudio.com.br",
+    "Oi, {nome}! Obrigada por seguir de volta 💜 Queria te apresentar o Lucra Studio: ele organiza sua agenda (com link para as clientes marcarem sozinhas), lembra a cliente no WhatsApp e mostra quanto sobra de verdade no fim do mês. Dá uma olhada: lucrastudio.com.br",
+    "Oi, {nome}! Que trabalho lindo o seu ✨ Criamos o Lucra Studio pensando em quem atende com hora marcada: agenda, ficha de anamnese por link e o lucro real do studio num app só, por R$ 29,90/mês. Se fizer sentido para você: lucrastudio.com.br"
+  ]
+}

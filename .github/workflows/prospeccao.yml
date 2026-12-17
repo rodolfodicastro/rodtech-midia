@@ -1,0 +1,36 @@
+name: Prospecção de perfis de beleza
+
+on:
+  schedule:
+    # Todo dia às 06:23 em Brasília (09:23 UTC)
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  prospeccao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Buscar perfis
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841450899685570"
+        run: python3 robo/prospeccao.py
+      - name: Salvar sugestões
+        run: |
+          git config user.name "Robo Rodtech"
+          git config user.email "rodtechinformatica@gmail.com"
+          git add prospeccao
+          if ! git diff --cached --quiet; then
+            git commit -m "Prospecção: novas sugestões [skip ci]"
+            git pull --rebase
+            git push
+          fi
