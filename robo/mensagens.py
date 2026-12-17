@@ -212,6 +212,8 @@ def main():
             except Exception as e:  # noqa: BLE001
                 estado[chave] = base | {"status": "erro", "erro": re.sub(r"\d{6,}", "…", str(e))[:200]}
                 print(f"Erro ao responder direct {c['nome']}: {e}")
+    # a política de privacidade promete apagar o registro depois de 90 dias
+    estado = {k: v for k, v in estado.items() if agora - quando(v["quando"]) < timedelta(days=90)}
     salvar("estado.json", estado)
     escrever_rascunho(estado, modo)
     print(f"Direct: modo {modo}, {enviadas} enviada(s) agora.")
