@@ -4,18 +4,18 @@
   "inicio": "2026-12-10",
   "fim": "2026-12-17"
  },
- "gerado_em": "2026-12-17T13:31-03:00",
+ "gerado_em": "2026-12-17T13:56-03:00",
  "contas": [
   {
    "chave": "rodtech",
    "nome": "Rodtech",
    "instagram": {
     "usuario": "rodtech.ti",
-    "seguidores": 112,
+    "seguidores": 113,
     "posts_total": 32,
     "semana": {
      "reach": 42,
-     "views": 278,
+     "views": 279,
      "accounts_engaged": 3,
      "total_interactions": 15,
      "likes": 11,
@@ -28,6 +28,22 @@
     },
     "posts": [
      {
+      "id": "18048658331832073",
+      "tipo": "FEED",
+      "data": "2026-12-16T13:01-03:00",
+      "titulo": "Antes do recesso, faça esse checklist e volte em janeiro sem surpresa ✅",
+      "link": "https://www.instagram.com/p/DhA_EitncWV/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 10,
+      "views": 27,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 3
+     },
+     {
       "id": "18173995840412395",
       "tipo": "FEED",
       "data": "2026-12-11T13:11-03:00",
@@ -37,22 +53,6 @@
       "comentarios": 0,
       "reach": 10,
       "views": 39,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 3
-     },
-     {
-      "id": "18048658331832073",
-      "tipo": "FEED",
-      "data": "2026-12-16T13:01-03:00",
-      "titulo": "Antes do recesso, faça esse checklist e volte em janeiro sem surpresa ✅",
-      "link": "https://www.instagram.com/p/DhA_EitncWV/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 9,
-      "views": 26,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -189,7 +189,7 @@
    "nome": "GymFlow",
    "instagram": {
     "usuario": "appgymflow",
-    "seguidores": 7,
+    "seguidores": 8,
     "posts_total": 6,
     "semana": {
      "reach": 34,
@@ -246,7 +246,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 7,
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -342,7 +342,7 @@
    "nome": "Lucra Studio",
    "instagram": {
     "usuario": "lucrastudio",
-    "seguidores": 11,
+    "seguidores": 12,
     "posts_total": 7,
     "semana": {
      "reach": 8,
@@ -353,7 +353,7 @@
      "comments": 2,
      "shares": 0,
      "saves": 0,
-     "profile_views": 33,
+     "profile_views": 34,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -431,7 +431,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 3,
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "saved": 0,
