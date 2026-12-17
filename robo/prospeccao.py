@@ -87,6 +87,8 @@ def main():
 
     # 2. consulta os perfis novos
     bio_ok = re.compile(cfg["bio_beleza"])
+    # público fora do Lucra por enquanto (ex.: barbearias): fica de fora das sugestões e do garimpo
+    fora = re.compile(cfg["excluir_texto"], re.I) if cfg.get("excluir_texto") else None
     local = re.compile(cfg["bio_local"])
     novos, consultas = [], 0
     descartados = set(sug.get("descartados_auto", []))
@@ -106,7 +108,7 @@ def main():
             continue
         bio = normal((p.get("biography") or "") + " " + (p.get("name") or ""))
         seg = p.get("followers_count") or 0
-        if not bio_ok.search(bio) or not (cfg["seguidores_min"] <= seg <= cfg["seguidores_max"]):
+        if not bio_ok.search(bio) or (fora and fora.search(bio + " " + u)) or not (cfg["seguidores_min"] <= seg <= cfg["seguidores_max"]):
             descartados.add(u)
             continue
         pontos = (3 if local.search(bio) else 0) + (1 if seg < 5000 else 0) + (1 if (p.get("media_count") or 0) > 30 else 0)
@@ -123,14 +125,15 @@ def main():
     # no máximo N posts por hashtag, para uma tag grande não esconder as outras profissões
     frescos, vistos_link, por_tag = [], set(), {}
     for m in sorted(posts_dia, key=lambda x: x.get("quando") or "", reverse=True):
-        if m["link"] in vistos_link or (m.get("quando") or "")[:10] < limite:
+        if m["link"] in vistos_link or (m.get("quando") or "")[:10] < limite or (fora and fora.search(m["tag"] + " " + (m.get("legenda") or ""))):
             continue
         if por_tag.get(m["tag"], 0) >= cfg.get("posts_por_tag", 8):
             continue
         por_tag[m["tag"]] = por_tag.get(m["tag"], 0) + 1
         vistos_link.add(m["link"])
         frescos.append(m | {"novo": m["link"] not in antigos})
-    manter = [x for x in sug.get("posts", []) if (x.get("quando") or "")[:10] >= limite and x["link"] not in vistos_link]
+    manter = [x for x in sug.get("posts", []) if (x.get("quando") or "")[:10] >= limite and x["link"] not in vistos_link
+              and not (fora and fora.search(x.get("tag", "") + " " + (x.get("legenda") or "")))]
     # quem postou: a busca por hashtag não diz, mas o embed oficial do post (oEmbed) diz
     autores = {x["link"]: x["autor"] for x in sug.get("posts", []) if x.get("autor")}
     consultas_embed = 0

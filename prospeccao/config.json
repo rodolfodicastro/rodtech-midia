@@ -18,7 +18,6 @@
   "limpezadepelerecife",
   "massoterapiarecife",
   "trancasrecife",
-  "barbeariarecife",
   "unhasrecife",
   "esteticaboaviagem",
   "designdesobrancelhas",
@@ -49,5 +48,6 @@
  ],
  "posts_por_dia": 60,
  "posts_por_tag": 8,
- "embeds_por_execucao": 0
+ "embeds_por_execucao": 0,
+ "excluir_texto": "barb|barbeir|barber|navalhad|degrad[eê]|corte masculino"
 }
