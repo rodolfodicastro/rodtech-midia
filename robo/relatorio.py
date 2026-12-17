@@ -160,6 +160,16 @@ def main():
     ini, fim, t0, t1 = semana()
     pasta = os.path.join(RAIZ, "relatorios")
     os.makedirs(pasta, exist_ok=True)
+    # histórico diário de seguidores (um ponto por dia, o último valor do dia), para o gráfico do painel
+    hp = os.path.join(pasta, "historico.json")
+    hist = json.load(open(hp, encoding="utf-8")) if os.path.exists(hp) else {"dias": {}}
+    hoje_brt = (datetime.now(timezone.utc) - timedelta(hours=3)).date().isoformat()
+    hist["dias"][hoje_brt] = {c["chave"]: {"ig": c["instagram"].get("seguidores"), "fb": c["facebook"].get("seguidores")}
+                              for c in rel["contas"]}
+    hist["dias"] = dict(sorted(hist["dias"].items())[-400:])
+    with open(hp, "w", encoding="utf-8") as f:
+        json.dump(hist, f, ensure_ascii=False, indent=1)
+        f.write("\n")
     semanais = sorted(f for f in os.listdir(pasta) if f.startswith("20") and f.endswith(".json"))
     limite = fim.isoformat() if MODO == "atual" else (fim + timedelta(days=1)).isoformat()
     anteriores = [f for f in semanais if f[:10] < limite or (MODO == "atual" and f[:10] <= limite)]

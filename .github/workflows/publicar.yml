@@ -84,7 +84,8 @@ jobs:
             git config user.email "rodtechinformatica@gmail.com"
             git add posts.json gymflow/posts.json lucra/posts.json comentarios mensagens
             git commit -m "Atualiza status dos posts [skip ci]"
-            git push
+            # o painel (rodtech.com.br) pode ter editado um post enquanto o robô rodava
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
           fi
 
       - name: Avisar falha
