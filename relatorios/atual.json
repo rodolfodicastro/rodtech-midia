@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-09",
-  "fim": "2026-12-16"
+  "inicio": "2026-12-10",
+  "fim": "2026-12-17"
  },
- "gerado_em": "2026-12-16T21:10-03:00",
+ "gerado_em": "2026-12-17T13:31-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,37 +12,21 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 112,
-    "posts_total": 30,
+    "posts_total": 32,
     "semana": {
-     "reach": 69,
-     "views": 358,
-     "accounts_engaged": 4,
-     "total_interactions": 18,
+     "reach": 42,
+     "views": 278,
+     "accounts_engaged": 3,
+     "total_interactions": 15,
      "likes": 11,
      "comments": 0,
-     "shares": 5,
-     "saves": 1,
-     "profile_views": 16,
+     "shares": 4,
+     "saves": 0,
+     "profile_views": 11,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
     "posts": [
-     {
-      "id": "18132357929492913",
-      "tipo": "FEED",
-      "data": "2026-12-10T13:11-03:00",
-      "titulo": "Case Rodtech: Lucra Studio 💅",
-      "link": "https://www.instagram.com/p/DgxjaDYCSqi/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 50,
-      "views": 98,
-      "likes": 1,
-      "comments": 0,
-      "saved": 1,
-      "shares": 2,
-      "total_interactions": 5
-     },
      {
       "id": "18173995840412395",
       "tipo": "FEED",
@@ -60,6 +44,22 @@
       "total_interactions": 3
      },
      {
+      "id": "18048658331832073",
+      "tipo": "FEED",
+      "data": "2026-12-16T13:01-03:00",
+      "titulo": "Antes do recesso, faça esse checklist e volte em janeiro sem surpresa ✅",
+      "link": "https://www.instagram.com/p/DhA_EitncWV/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 9,
+      "views": 26,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 3
+     },
+     {
       "id": "18355511113280948",
       "tipo": "FEED",
       "data": "2026-12-14T13:01-03:00",
@@ -67,13 +67,29 @@
       "link": "https://www.instagram.com/p/Dg71eaPF2yf/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 7,
-      "views": 25,
+      "reach": 8,
+      "views": 26,
       "likes": 1,
       "comments": 0,
       "saved": 0,
       "shares": 0,
       "total_interactions": 2
+     },
+     {
+      "id": "18148717387591229",
+      "tipo": "FEED",
+      "data": "2026-12-15T13:02-03:00",
+      "titulo": "2027 começa com a Reforma Tributária valendo na prática 🧾",
+      "link": "https://www.instagram.com/p/Dg-aSuWD7Zx/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 6,
+      "views": 14,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
      },
      {
       "id": "18031150406817830",
@@ -84,22 +100,6 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 6,
-      "views": 13,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
-      "id": "18148717387591229",
-      "tipo": "FEED",
-      "data": "2026-12-15T13:02-03:00",
-      "titulo": "2027 começa com a Reforma Tributária valendo na prática 🧾",
-      "link": "https://www.instagram.com/p/Dg-aSuWD7Zx/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 5,
       "views": 13,
       "likes": 0,
       "comments": 0,
@@ -124,20 +124,20 @@
       "total_interactions": 1
      },
      {
-      "id": "18048658331832073",
+      "id": "17929935918448578",
       "tipo": "FEED",
-      "data": "2026-12-16T13:01-03:00",
-      "titulo": "Antes do recesso, faça esse checklist e volte em janeiro sem surpresa ✅",
-      "link": "https://www.instagram.com/p/DhA_EitncWV/",
-      "curtidas": 1,
+      "data": "2026-12-17T13:01-03:00",
+      "titulo": "Case Rodtech: cotação de frete integrada ao ERP 🚚",
+      "link": "https://www.instagram.com/p/DhDj1r_H4lN/",
+      "curtidas": 0,
       "comentarios": 0,
-      "reach": 4,
-      "views": 21,
-      "likes": 1,
+      "reach": 1,
+      "views": 1,
+      "likes": 0,
       "comments": 0,
       "saved": 0,
-      "shares": 1,
-      "total_interactions": 3
+      "shares": 0,
+      "total_interactions": 0
      }
     ],
     "seguidores_antes": 112,
@@ -164,14 +164,23 @@
      "page_daily_unfollows_unique": 0,
      "page_media_view": 0
     },
-    "posts": [],
+    "posts": [
+     {
+      "id": "2026-12-17_case-cotacao-frete-erp",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1195467483430387",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+     }
+    ],
     "seguidores_antes": 0
    },
    "robo": {
     "feed": 7,
     "reels": 0,
-    "story": 6,
-    "facebook": 0,
+    "story": 7,
+    "facebook": 2,
     "erros": 0
    }
   },
@@ -184,14 +193,14 @@
     "posts_total": 6,
     "semana": {
      "reach": 34,
-     "views": 160,
+     "views": 162,
      "accounts_engaged": 6,
      "total_interactions": 53,
      "likes": 16,
      "comments": 0,
      "shares": 37,
      "saves": 0,
-     "profile_views": 15,
+     "profile_views": 11,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -323,8 +332,8 @@
    "robo": {
     "feed": 5,
     "reels": 1,
-    "story": 6,
-    "facebook": 0,
+    "story": 7,
+    "facebook": 1,
     "erros": 0
    }
   },
@@ -333,18 +342,18 @@
    "nome": "Lucra Studio",
    "instagram": {
     "usuario": "lucrastudio",
-    "seguidores": 3,
+    "seguidores": 11,
     "posts_total": 7,
     "semana": {
-     "reach": 5,
-     "views": 76,
-     "accounts_engaged": 3,
-     "total_interactions": 10,
+     "reach": 8,
+     "views": 100,
+     "accounts_engaged": 4,
+     "total_interactions": 12,
      "likes": 10,
-     "comments": 0,
+     "comments": 2,
      "shares": 0,
      "saves": 0,
-     "profile_views": 6,
+     "profile_views": 33,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -356,8 +365,24 @@
       "titulo": "Já trabalhou o mês inteiro sem folga e, no fim, ficou na dúvida para onde foi o dinheiro? ",
       "link": "https://www.instagram.com/p/DhA0vMZjm7E/",
       "curtidas": 0,
+      "comentarios": 2,
+      "reach": 6,
+      "views": 8,
+      "likes": 0,
+      "comments": 2,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2
+     },
+     {
+      "id": "18164214643460764",
+      "tipo": "REELS",
+      "data": "2026-12-15T19:01-03:00",
+      "titulo": "Se você já fechou o mês sem saber quanto ficou no seu bolso, esse vídeo é para você. 💜",
+      "link": "https://www.instagram.com/reel/Dg_DbVNRIn8/",
+      "curtidas": 0,
       "comentarios": 0,
-      "reach": 3,
+      "reach": 5,
       "views": 5,
       "likes": 0,
       "comments": 0,
@@ -373,24 +398,8 @@
       "link": "https://www.instagram.com/reel/Dg8eoOmAlL8/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 3,
+      "reach": 4,
       "views": 5,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
-      "id": "18164214643460764",
-      "tipo": "REELS",
-      "data": "2026-12-15T19:01-03:00",
-      "titulo": "Se você já fechou o mês sem saber quanto ficou no seu bolso, esse vídeo é para você. 💜",
-      "link": "https://www.instagram.com/reel/Dg_DbVNRIn8/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 2,
-      "views": 4,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -405,8 +414,8 @@
       "link": "https://www.instagram.com/p/Dg7rLilAFr5/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 2,
-      "views": 7,
+      "reach": 3,
+      "views": 8,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -421,8 +430,8 @@
       "link": "https://www.instagram.com/p/Dg5GVidDKKU/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 2,
-      "views": 5,
+      "reach": 3,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -437,8 +446,8 @@
       "link": "https://www.instagram.com/p/Dg2hiPamg3A/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 2,
-      "views": 7,
+      "reach": 3,
+      "views": 8,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -453,8 +462,8 @@
       "link": "https://www.instagram.com/p/Dg0l-BKDiG1/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 2,
-      "views": 11,
+      "reach": 3,
+      "views": 12,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -484,7 +493,7 @@
      "page_post_engagements": 0,
      "page_daily_follows_unique": 0,
      "page_daily_unfollows_unique": 0,
-     "page_media_view": 14
+     "page_media_view": 11
     },
     "posts": [],
     "seguidores_antes": 0
@@ -492,8 +501,8 @@
    "robo": {
     "feed": 5,
     "reels": 2,
-    "story": 15,
-    "facebook": 1,
+    "story": 16,
+    "facebook": 2,
     "erros": 0
    }
   }
