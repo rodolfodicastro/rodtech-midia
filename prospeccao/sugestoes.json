@@ -22,7 +22,7 @@
   "afya.org",
   "n07"
  ],
- "atualizado_em": "2026-12-17T10:50-03:00",
+ "atualizado_em": "2026-12-17T10:59-03:00",
  "ultima_execucao": {
   "hashtags": [
    "limpezadepelerecife",
@@ -45,21 +45,88 @@
   "candidatos": 2,
   "consultados": 0,
   "novos": 0,
-  "posts": 90,
-  "avisos": [
-   "oEmbed: Graph API 400 em instagram_oembed: (#10) To use 'Meta oEmbed Read', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Meta oEmbed Read' feature for review please rea",
-   "oEmbed: Graph API 400 em instagram_oembed: (#10) To use 'Meta oEmbed Read', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Meta oEmbed Read' feature for review please rea"
-  ]
+  "posts": 98,
+  "avisos": []
  },
  "posts": [
   {
    "tag": "designdesobrancelhas",
-   "link": "https://www.instagram.com/p/DhDUtgFCaVD/",
-   "legenda": "Seu olhar merece ser o centro das atenções. ✨\n\nSobrancelhas desenhadas + cílios poderosos: beleza pronta todos os dias, sem esforço e sem maquiagem.\n\nQuer se olhar no espelho e se apaixonar também? Chame no WhatsApp pelo",
-   "quando": "2026-12-17T13:49:27+0000",
+   "link": "https://www.instagram.com/reel/DhDVphXBcGP/",
+   "legenda": "Uma sobrancelha bem desenhada não muda quem você é. Ela revela ainda mais a sua beleza. ✨\n\nO segredo está nos detalhes: respeitar o formato do seu rosto, valorizar sua expressão e encontrar o desenho que combina com você",
+   "quando": "2026-12-17T13:58:18+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhDVnm3kbSE/",
+   "legenda": "A beleza está nos detalhes 🤎\n\nUm olhar mais definido, sobrancelhas cuidadas e sempre com respeito pela sua forma natural\n\nPorque cada sobrancelha tem a sua beleza✨\n\nBy Juliana \n\n#designdesobrancelhas #browdesign #belezan",
+   "quando": "2026-12-17T13:57:20+0000",
    "curtidas": 0,
    "comentarios": 0,
    "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhDVkkkFbjq/",
+   "legenda": "Fala sério, só tenho clientes lindas! E por aqui esse procedimento segue sendo o preferido entre elas - Brow lamination 😆💖\n.\n.\n.\n.\n.\n#browlamination #sobrancelhasperfeitas #sobrancelhaslindas #designdesobrancelhas #brows",
+   "quando": "2026-12-17T13:56:55+0000",
+   "curtidas": 3,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/reel/DhDU5ABPmWH/",
+   "legenda": "Eu não sei quem vai ficar com as sobrancelhas feias… mas as minhas clientes, não! 😌💗\n\nPor aqui, elas já garantiram o atendimento pra esse fim de ano. 🤍\n\nE você, já garantiu o seu? Corre que dezembro passa voando! Me cont",
+   "quando": "2026-12-17T13:55:32+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/reel/DhDVKjeRI84/",
+   "legenda": "Tintura de sobrancelhas não precisa significar sobrancelhas escuras!\n\nSe você tem receio de fazer tintura por medo de escurecer demais os fios, esse vídeo é para você!\n\nA descoloração antes da tintura é uma alternativa p",
+   "quando": "2026-12-17T13:55:24+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/reel/DhDVQ8kBtWm/",
+   "legenda": "Vai fazer seu agendamento ou vai esperar a agenda fechar por completo????\n\n#lashextensions #humour#autoridadeoficialexpressivekollors #designdesobrancelhas #vassourasrj",
+   "quando": "2026-12-17T13:55:04+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/reel/DhDU-NjP2Ku/",
+   "legenda": "-O passo a passo de como é realizado o seu momento de cuidado, cada detalhe é pensado com carinho para entregar um resultado que valoriza ainda mais a beleza de cada cliente. ✨\n\n📲 Agende seu horário!\n\n#sobrancelhas \n#des",
+   "quando": "2026-12-17T13:53:36+0000",
+   "curtidas": 2,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhDU9xoul0Y/",
+   "legenda": "Tabela de valores ✨\n\nDesign de sobrancelhas feito com cuidado, delicadeza e naturalidade, do jeitinho que seu rosto merece.\n\nE tem novidade chegando: Brow Lamination, em breve! 👀\n\nTambém atendo a domicílio 🏠\nMenos de 5 k",
+   "quando": "2026-12-17T13:52:05+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
    "novo": true
   },
   {
@@ -70,7 +137,7 @@
    "curtidas": null,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
@@ -80,7 +147,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "tipo": "VIDEO",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
@@ -90,47 +157,7 @@
    "curtidas": null,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
-  },
-  {
-   "tag": "designdesobrancelhas",
-   "link": "https://www.instagram.com/p/DhDUKoys-IG/",
-   "legenda": "🎄✨ O encanto do Natal também está nos pequenos detalhes!\nUm olhar bem cuidado realça a beleza natural e faz toda a diferença. 🤎\nQue essa época seja repleta de amor, beleza e momentos especiais!\n\nCom carinho, Suelen Pitan",
-   "quando": "2026-12-17T13:47:43+0000",
-   "curtidas": 2,
-   "comentarios": 0,
-   "tipo": "IMAGE",
-   "novo": true
-  },
-  {
-   "tag": "designdesobrancelhas",
-   "link": "https://www.instagram.com/p/DhDUafNCeWz/",
-   "legenda": "Fez brow lamination e achou que os fios “bagunçaram”? 🤎\n\nNa maioria das vezes, não é o procedimento: é só o cuidado em casa pedindo atenção. Escovar, hidratar e entender o ciclo natural dos fios faz o resultado durar mui",
-   "quando": "2026-12-17T13:46:51+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "designdesobrancelhas",
-   "link": "https://www.instagram.com/reel/DhDUU_-trQs/",
-   "legenda": "Sombrancelhas perfeitas 😍✨\n\n#karollashebeauty #sobrancelhasperfeitas #designdesobrancelhas #autoestimafeminina",
-   "quando": "2026-12-17T13:46:36+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "designdesobrancelhas",
-   "link": "https://www.instagram.com/p/DhDUFVIOnNo/",
-   "legenda": "Atendimento a domicílio 🏠✨\n\nVocê não precisa sair de casa pra cuidar do seu olhar!\n\nAté 5 km, o deslocamento é GRÁTIS, sem nenhum acréscimo.\nAcima de 5 km, confira o valor do acréscimo na tabelinha, de acordo com a distâ",
-   "quando": "2026-12-17T13:45:45+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "IMAGE",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
@@ -140,7 +167,7 @@
    "curtidas": null,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
@@ -150,7 +177,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "tipo": "CAROUSEL_ALBUM",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
@@ -160,7 +187,7 @@
    "curtidas": null,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
@@ -170,17 +197,7 @@
    "curtidas": null,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
-  },
-  {
-   "tag": "designdesobrancelhas",
-   "link": "https://www.instagram.com/p/DhDT7M9jNVT/",
-   "legenda": "Realçando com naturalidade o que já é bom. ✨\n\nBrow lamination para fios alinhados, volume na medida e um olhar valorizado. Pronta para transformar o seu? Agende pelo link da bio. 📍 Divinópolis\n\n#BrowLamination #DesignDeS",
-   "quando": "2026-12-17T13:42:37+0000",
-   "curtidas": 2,
-   "comentarios": 0,
-   "tipo": "IMAGE",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
@@ -190,47 +207,27 @@
    "curtidas": null,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
-  },
-  {
-   "tag": "designdesobrancelhas",
-   "link": "https://www.instagram.com/reel/DhDT00stqeg/",
-   "legenda": "✨ O poder de um olhar bem cuidado! ✨\n\nUm antes e depois que valoriza ainda mais a beleza natural. 🤎\n\nSobrancelhas alinhadas, definidas e respeitando a harmonia de cada rosto. Porque cada detalhe faz toda a diferença!\n\nRe",
-   "quando": "2026-12-17T13:42:00+0000",
-   "curtidas": 2,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "designdesobrancelhas",
-   "link": "https://www.instagram.com/p/DhDTSPftlaR/",
-   "legenda": "✨ Tudo pronto por aqui pra deixar seu olhar ainda mais marcante.\nCada detalhe, cada traço e cada escolha são pensados com técnica e sensibilidade para realçar a sua beleza natural, respeitando a sua identidade e os seus ",
-   "quando": "2026-12-17T13:41:44+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "IMAGE",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "barbeariarecife",
    "link": "https://www.instagram.com/reel/DhDS2zYS3GQ/",
    "legenda": "Até os maquinários estarão cansados ✂️😂.\n.\n.\n.\n#barbearia #recife #arruda #barbeariarecife #originalbarbearia",
    "quando": "2026-12-17T13:35:11+0000",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0,
    "tipo": "VIDEO",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "barbeariarecife",
    "link": "https://www.instagram.com/p/DhDS75_KwDc/",
    "legenda": "Mais do que estética, cultivamos identidade, cultura e pertencimento.\n\nNa Seu Ambrósio, cada corte carrega a dedicação de quem acredita na beleza que nasce do reconhecimento de quem somos.\n\nAtualizamos os valores dos ate",
    "quando": "2026-12-17T13:33:58+0000",
-   "curtidas": 6,
+   "curtidas": 8,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "esteticaboaviagem",
@@ -240,7 +237,7 @@
    "curtidas": 1,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "limpezadepelerecife",
@@ -327,7 +324,7 @@
    "link": "https://www.instagram.com/reel/DhBwHwWTxHE/",
    "legenda": "Você sabe a diferença entre Botox e harmonização facial? 🤔\n\nExiste uma grande diferença entre os dois! Enquanto o Botox ajuda a amenizar e prevenir rugas de expressão, a harmonização facial utiliza preenchedores que modi",
    "quando": "2026-12-16T23:11:52+0000",
-   "curtidas": 19,
+   "curtidas": 20,
    "comentarios": 9,
    "tipo": "VIDEO",
    "novo": false
@@ -371,6 +368,86 @@
    "comentarios": 11,
    "tipo": "VIDEO",
    "novo": false
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhDUtgFCaVD/",
+   "legenda": "Seu olhar merece ser o centro das atenções. ✨\n\nSobrancelhas desenhadas + cílios poderosos: beleza pronta todos os dias, sem esforço e sem maquiagem.\n\nQuer se olhar no espelho e se apaixonar também? Chame no WhatsApp pelo",
+   "quando": "2026-12-17T13:49:27+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhDUKoys-IG/",
+   "legenda": "🎄✨ O encanto do Natal também está nos pequenos detalhes!\nUm olhar bem cuidado realça a beleza natural e faz toda a diferença. 🤎\nQue essa época seja repleta de amor, beleza e momentos especiais!\n\nCom carinho, Suelen Pitan",
+   "quando": "2026-12-17T13:47:43+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhDUafNCeWz/",
+   "legenda": "Fez brow lamination e achou que os fios “bagunçaram”? 🤎\n\nNa maioria das vezes, não é o procedimento: é só o cuidado em casa pedindo atenção. Escovar, hidratar e entender o ciclo natural dos fios faz o resultado durar mui",
+   "quando": "2026-12-17T13:46:51+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/reel/DhDUU_-trQs/",
+   "legenda": "Sombrancelhas perfeitas 😍✨\n\n#karollashebeauty #sobrancelhasperfeitas #designdesobrancelhas #autoestimafeminina",
+   "quando": "2026-12-17T13:46:36+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhDUFVIOnNo/",
+   "legenda": "Atendimento a domicílio 🏠✨\n\nVocê não precisa sair de casa pra cuidar do seu olhar!\n\nAté 5 km, o deslocamento é GRÁTIS, sem nenhum acréscimo.\nAcima de 5 km, confira o valor do acréscimo na tabelinha, de acordo com a distâ",
+   "quando": "2026-12-17T13:45:45+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhDT7M9jNVT/",
+   "legenda": "Realçando com naturalidade o que já é bom. ✨\n\nBrow lamination para fios alinhados, volume na medida e um olhar valorizado. Pronta para transformar o seu? Agende pelo link da bio. 📍 Divinópolis\n\n#BrowLamination #DesignDeS",
+   "quando": "2026-12-17T13:42:37+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/reel/DhDT00stqeg/",
+   "legenda": "✨ O poder de um olhar bem cuidado! ✨\n\nUm antes e depois que valoriza ainda mais a beleza natural. 🤎\n\nSobrancelhas alinhadas, definidas e respeitando a harmonia de cada rosto. Porque cada detalhe faz toda a diferença!\n\nRe",
+   "quando": "2026-12-17T13:42:00+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhDTSPftlaR/",
+   "legenda": "✨ Tudo pronto por aqui pra deixar seu olhar ainda mais marcante.\nCada detalhe, cada traço e cada escolha são pensados com técnica e sensibilidade para realçar a sua beleza natural, respeitando a sua identidade e os seus ",
+   "quando": "2026-12-17T13:41:44+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
   },
   {
    "tag": "designdesobrancelhas",
