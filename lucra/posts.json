@@ -314,7 +314,15 @@
       "imagens": [
         "lucra/midia/2026-12-17_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17918273091588836",
+      "publicado_em": "2026-12-17T11:31:25+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4054105684812603720",
+      "facebook": {
+        "status": "publicado",
+        "id": "1101978759525012",
+        "publicado_em": "2026-12-17T11:31:33+00:00"
+      }
     },
     {
       "id": "2026-12-17_reels-lembrete",
