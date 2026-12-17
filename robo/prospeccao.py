@@ -38,13 +38,14 @@ def carregar(nome, padrao):
 
 
 def desempenho_tags():
-    """Pede ao painel (rodtech.com.br) o retorno de cada hashtag. Sem a chave NOTIFY_KEY, segue sem aprender."""
-    chave = os.environ.get("NOTIFY_KEY")
-    if not chave:
-        return {}
+    """Pede ao painel (rodtech.com.br) o retorno de cada hashtag. Fora do GitHub Actions, segue sem aprender."""
     import urllib.request
+    import avisar
+    jwt = avisar.identidade()
+    if not jwt:
+        return {}
     try:
-        req = urllib.request.Request("https://rodtech.com.br/api/prospeccao?desempenho=1", headers={"x-notificar-key": chave})
+        req = urllib.request.Request("https://rodtech.com.br/api/prospeccao?desempenho=1", headers={"Authorization": "Bearer " + jwt})
         with urllib.request.urlopen(req, timeout=20) as r:
             return json.loads(r.read()).get("tags", {})
     except Exception as e:  # noqa: BLE001

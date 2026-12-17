@@ -12,6 +12,7 @@ on:
         default: "nada"
 
 permissions:
+  id-token: write  # identidade do robô para o painel (avisos no celular), sem senha guardada
   contents: write
 
 concurrency:
@@ -27,14 +28,12 @@ jobs:
       - name: Buscar perfis
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
           IG_USER_ID: "17841450899685570"
         run: python3 robo/prospeccao.py
       - name: Iniciadores de conversa
         if: github.event.inputs.iniciadores == 'conferir' || github.event.inputs.iniciadores == 'aplicar'
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
           INICIADORES_APLICAR: ${{ github.event.inputs.iniciadores == 'aplicar' && '1' || '0' }}
         run: python3 robo/iniciadores.py
       - name: Salvar sugestões

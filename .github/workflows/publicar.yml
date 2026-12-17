@@ -12,6 +12,7 @@ on:
         default: true
 
 permissions:
+  id-token: write  # identidade do robô para o painel (avisos no celular), sem senha guardada
   contents: write
 
 concurrency:
@@ -65,7 +66,6 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: "17841456073441533"
-          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
         run: python3 robo/comentarios.py
 
       - name: Direct (boas-vindas automáticas)
@@ -91,7 +91,6 @@ jobs:
 
       - name: Avisar falha
         env:
-          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
         if: steps.rodtech.outcome == 'failure' || steps.gymflow.outcome == 'failure' || steps.lucra.outcome == 'failure'
         run: |
           echo "Rodtech: ${{ steps.rodtech.outcome }} | GymFlow: ${{ steps.gymflow.outcome }} | Lucra: ${{ steps.lucra.outcome }}"
