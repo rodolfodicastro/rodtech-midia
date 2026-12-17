@@ -84,7 +84,10 @@ def enviar(c, fb, recipient, texto):
 
 def palavra_chave(chave, texto):
     """Devolve a config da palavra-chave se o comentário a contém (palavra inteira)."""
-    pc = config().get("palavra_chave", {}).get(chave)
+    cfg = config()
+    if cfg.get("modo") == "desligado":
+        return None  # comentário segue o fluxo normal de respostas
+    pc = cfg.get("palavra_chave", {}).get(chave)
     if not pc:
         return None
     t = normal(texto)

@@ -1,5 +1,5 @@
 {
- "modo": "ativo",
+ "modo": "desligado",
  "max_por_execucao": 10,
  "palavra_chave": {
   "lucra": {
@@ -22,7 +22,7 @@
   "rodtech": "Oi! Obrigado por chamar a Rodtech 💻 A gente te responde em breve por aqui. Se for urgente, chama no WhatsApp (81) 99733-4571."
  },
  "iniciadores": {
-  "ativo": true,
+  "ativo": false,
   "contas": {
    "lucra": [
     {
@@ -43,5 +43,6 @@
     }
    ]
   }
- }
+ },
+ "_nota": "Desligado em 17/12/2026: o app Robo Rodtech está em desenvolvimento e a Meta só libera direct para terceiros com a empresa verificada (CNPJ previsto para jan/fev 2027). Enquanto isso, use as automações nativas do Meta Business Suite. Para religar: modo \"ativo\", iniciadores.ativo true e rodar o workflow Prospecção com iniciadores=aplicar."
 }
