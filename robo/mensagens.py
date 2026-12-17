@@ -179,6 +179,12 @@ def main():
             if respondeu_botao:
                 continue  # quem tocou num botão já recebeu a resposta certa: sem boas-vindas genéricas
             nossas = [m for m in msgs if (m.get("from") or {}).get("id") in (c["ig"], c["pagina"])]
+            recente = max(m["created_time"] for m in msgs)
+            if agora - quando(recente) < timedelta(hours=2):
+                # diagnóstico sem dados pessoais: quantas mensagens, de quem (nossa/dela) e idade
+                print(f"  {c['nome']} conversa recente: {len(msgs)} msg, nossas={len(nossas)}, "
+                      f"ids_conta={[ (m.get('from') or {}).get('id') == c['ig'] for m in msgs][:5]}, "
+                      f"ultima há {int((agora - quando(recente)).total_seconds() // 60)} min")
             delas = [m for m in msgs if m not in nossas]
             if nossas or not delas or len(msgs) >= 20:
                 continue  # a conta já falou nessa conversa (ou é longa demais para ter certeza)
