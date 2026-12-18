@@ -411,7 +411,15 @@
         "lucra/midia/2026-12-18_c30-story-a.jpg"
       ],
       "campanha": "teste-30-dias",
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18022974821993575",
+      "publicado_em": "2026-12-18T13:31:28+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4054890884315909782",
+      "facebook": {
+        "status": "publicado",
+        "id": "2279344832631865",
+        "publicado_em": "2026-12-18T13:31:37+00:00"
+      }
     },
     {
       "id": "2026-12-18_dezembro-lotado",
