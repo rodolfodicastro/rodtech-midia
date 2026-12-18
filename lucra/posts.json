@@ -451,7 +451,15 @@
       "imagens": [
         "lucra/midia/2026-12-18_story-novo.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18409548841207956",
+      "publicado_em": "2026-12-18T15:02:13+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4054936571810815597",
+      "facebook": {
+        "status": "publicado",
+        "id": "1494761748773326",
+        "publicado_em": "2026-12-18T15:02:19+00:00"
+      }
     },
     {
       "id": "2026-12-20_c30-lancamento",
