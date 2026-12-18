@@ -289,7 +289,15 @@
       "imagens": [
         "midia/2026-12-18_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18131383846908332",
+      "publicado_em": "2026-12-18T12:31:50+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4054860847092842726",
+      "facebook": {
+        "status": "publicado",
+        "id": "944943428610052",
+        "publicado_em": "2026-12-18T12:31:55+00:00"
+      }
     },
     {
       "id": "2026-12-18_catraca-para-quem-serve",
