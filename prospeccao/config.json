@@ -42,12 +42,13 @@
   "lucrastudio"
  ],
  "convites": [
-  "Oi, {nome}! Tudo bem? Vi seu trabalho e amei 💜 Sou do Lucra Studio, um app feito para profissionais da beleza: agenda com link na bio, lembrete de horário no WhatsApp e o lucro real do mês, já descontando custos e taxas da maquininha. Se quiser conhecer: lucrastudio.com.br",
-  "Oi, {nome}! Obrigada por seguir de volta 💜 Queria te apresentar o Lucra Studio: ele organiza sua agenda (com link para as clientes marcarem sozinhas), lembra a cliente no WhatsApp e mostra quanto sobra de verdade no fim do mês. Dá uma olhada: lucrastudio.com.br",
-  "Oi, {nome}! Que trabalho lindo o seu ✨ Criamos o Lucra Studio pensando em quem atende com hora marcada: agenda, ficha de anamnese por link e o lucro real do studio num app só, por R$ 29,90/mês. Se fizer sentido para você: lucrastudio.com.br"
+  "Oi, {nome}! Tudo bem? Vi seu trabalho e amei 💜 Sou do Lucra Studio, um app para profissionais da beleza: agenda com link na bio, lembrete de horário no WhatsApp e o lucro real do mês. Agora dá para testar 30 dias grátis, sem cartão e com tudo liberado. Se quiser conhecer: https://www.lucrastudio.com.br/?origem=dm",
+  "Oi, {nome}! Obrigada por seguir de volta 💜 Queria te apresentar o Lucra Studio: organiza sua agenda (com link para as clientes marcarem sozinhas), lembra a cliente no WhatsApp e mostra quanto sobra de verdade no fim do mês. Você testa 30 dias grátis, sem cartão: https://www.lucrastudio.com.br/?origem=dm",
+  "Oi, {nome}! Que trabalho lindo o seu ✨ Criamos o Lucra Studio pensando em quem atende com hora marcada: agenda, ficha de anamnese por link e o lucro real do studio num app só. São 30 dias grátis, sem cartão, e só assina se fizer sentido: https://www.lucrastudio.com.br/?origem=dm"
  ],
  "posts_por_dia": 60,
  "posts_por_tag": 8,
  "embeds_por_execucao": 0,
- "excluir_texto": "barb|barbeir|barber|navalhad|degrad[eê]|corte masculino"
+ "excluir_texto": "barb|barbeir|barber|navalhad|degrad[eê]|corte masculino",
+ "convite_generico": "Oi! Tudo bem? 💜 Sou do Lucra Studio, um app feito para profissionais da beleza organizarem o studio: agenda com link para as clientes marcarem sozinhas, lembrete de horário no WhatsApp, clientes que sumiram e o lucro real do mês, já descontando custos e taxas da maquininha. Agora você pode testar tudo por 30 dias grátis, sem cartão de crédito. Se gostar, assina; se não, nada é cobrado. Dá uma olhada: https://www.lucrastudio.com.br/?origem=dm"
 }
