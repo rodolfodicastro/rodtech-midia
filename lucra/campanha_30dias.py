@@ -55,7 +55,7 @@ def story_slide(s):
 
 # ---------- FEED (8) ----------
 FEED_POSTS = [
- {"id": "2026-12-20_c30-lancamento", "data": "2026-12-20T12:30", "slides": [
+ {"id": "2026-12-20_c30-lancamento", "data": "2026-12-18T13:30", "slides": [
    {"t": "gratis", "kick": "Novidade no Lucra", "h": "Teste o Lucra Studio *inteiro*, sem cartão.",
     "p": "Agenda, clientes e lucro real. Tudo liberado, por um mês."}],
   "legenda": "Novidade que a gente estava querendo te contar faz tempo: agora o Lucra Studio é grátis por 30 dias. 💜\n\nSem cartão de crédito, sem versão limitada, sem trava. Você usa o app completo no seu studio, com a sua agenda de verdade, e só assina se fizer sentido."},
@@ -115,7 +115,7 @@ FEED_POSTS = [
 
 # ---------- REELS (6) ----------
 REELS = [
- {"id": "2026-12-19_c30-reels-novidade", "data": "2026-12-19T18:30", "cenas": [
+ {"id": "2026-12-19_c30-reels-novidade", "data": "2026-12-18T20:30", "cenas": [
    {"dur": 3.0, "linhas": [("kick", "Novidade"), ("hm", "O Lucra ficou *grátis* por 30 dias.")]},
    {"dur": 2.6, "linhas": [("hm", "Sem *cartão* de crédito.")]},
    {"dur": 2.6, "linhas": [("hm", "E sem *trava* nenhuma.")]},
@@ -168,6 +168,8 @@ REELS = [
 
 # ---------- STORIES (20, à tarde: horário que estava livre) ----------
 STORIES = [
+ {"id": "2026-12-18_c30-story-a", "data": "2026-12-18T10:30", "t": "oferta", "h": "Novidade *grande* chegando hoje no Lucra.", "sz": "s", "p": "Fica de olho no feed às 13h30. 👀"},
+ {"id": "2026-12-18_c30-story-b", "data": "2026-12-18T16:00", "t": "gratis", "kick": "Post novo no feed", "h": "Agora você testa o Lucra *de graça*.", "p": "Corre lá no feed e toca no link da bio."},
  {"id": "2026-12-19_c30-story", "data": "2026-12-19T15:00", "t": "gratis", "tag": "Novidade", "h": "Lucra Studio *completo*, sem cartão.", "p": "Toca no link da bio."},
  {"id": "2026-12-20_c30-story", "data": "2026-12-20T16:30", "t": "pergunta", "kick": "Enquete", "h": "Você já *testou* um app de gestão antes?", "p": "Conta pra gente como foi. 💬"},
  {"id": "2026-12-21_c30-story", "data": "2026-12-21T15:30", "t": "oferta", "h": "Teste *antes*. Assine só se *fizer sentido*.", "sz": "s", "p": "30 dias grátis, sem cartão."},

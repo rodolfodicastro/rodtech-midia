@@ -396,6 +396,16 @@
    "status": "pendente"
   },
   {
+   "id": "2026-12-18_c30-story-a",
+   "tipo": "story",
+   "data_hora": "2026-12-18T10:30:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-18_c30-story-a.jpg"
+   ],
+   "campanha": "teste-30-dias",
+   "status": "pendente"
+  },
+  {
    "id": "2026-12-18_dezembro-lotado",
    "tipo": "feed",
    "data_hora": "2026-12-18T11:30:00-03:00",
@@ -420,6 +430,27 @@
    "status": "pendente"
   },
   {
+   "id": "2026-12-20_c30-lancamento",
+   "tipo": "feed",
+   "data_hora": "2026-12-18T13:30:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-20_c30-lancamento.jpg"
+   ],
+   "legenda": "Novidade que a gente estava querendo te contar faz tempo: agora o Lucra Studio é grátis por 30 dias. 💜\n\nSem cartão de crédito, sem versão limitada, sem trava. Você usa o app completo no seu studio, com a sua agenda de verdade, e só assina se fizer sentido.\n\n🎁 Lucra Studio grátis por 30 dias, sem cartão de crédito. Tudo liberado, sem trava.\nDepois, só assina se fizer sentido: R$ 29,90/mês, sem fidelidade.\n👉 Comenta LUCRA que eu te mando o link no direct 💜\nOu toca no link da bio.\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
+   "campanha": "teste-30-dias",
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-18_c30-story-b",
+   "tipo": "story",
+   "data_hora": "2026-12-18T16:00:00-03:00",
+   "imagens": [
+    "lucra/midia/2026-12-18_c30-story-b.jpg"
+   ],
+   "campanha": "teste-30-dias",
+   "status": "pendente"
+  },
+  {
    "id": "2026-12-18_reels-3-erros",
    "tipo": "reels",
    "data_hora": "2026-12-18T19:00:00-03:00",
@@ -436,6 +467,26 @@
     "volume": 60
    },
    "legenda": "Qual desses você já cometeu? Conta aqui. 👇\n\n💜 Lucra Studio: agenda, clientes e o lucro real do seu studio, no celular.\nTeste 30 dias grátis, sem cartão. Depois, R$ 29,90/mês, sem fidelidade.\n👉 Comenta LUCRA que eu te mando o link no direct 💜\nOu acessa: lucrastudio.com.br\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
+   "status": "pendente"
+  },
+  {
+   "id": "2026-12-19_c30-reels-novidade",
+   "tipo": "reels",
+   "data_hora": "2026-12-18T20:30:00-03:00",
+   "video": "lucra/midia/2026-12-19_c30-reels-novidade.mp4",
+   "capa": "lucra/midia/2026-12-19_c30-reels-novidade_capa.jpg",
+   "duracao_s": 15.2,
+   "musica": {
+    "buscas": [
+     "lofi",
+     "chill",
+     "aesthetic",
+     "calm piano"
+    ],
+    "volume": 60
+   },
+   "legenda": "Sim, é isso mesmo: 30 dias de Lucra Studio completo, sem cartão de crédito. 🎁\n\n🎁 Lucra Studio grátis por 30 dias, sem cartão de crédito. Tudo liberado, sem trava.\nDepois, só assina se fizer sentido: R$ 29,90/mês, sem fidelidade.\n👉 Comenta LUCRA que eu te mando o link no direct 💜\nOu toca no link da bio.\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
+   "campanha": "teste-30-dias",
    "status": "pendente"
   },
   {
@@ -491,26 +542,6 @@
    "status": "pendente"
   },
   {
-   "id": "2026-12-19_c30-reels-novidade",
-   "tipo": "reels",
-   "data_hora": "2026-12-19T18:30:00-03:00",
-   "video": "lucra/midia/2026-12-19_c30-reels-novidade.mp4",
-   "capa": "lucra/midia/2026-12-19_c30-reels-novidade_capa.jpg",
-   "duracao_s": 15.2,
-   "musica": {
-    "buscas": [
-     "lofi",
-     "chill",
-     "aesthetic",
-     "calm piano"
-    ],
-    "volume": 60
-   },
-   "legenda": "Sim, é isso mesmo: 30 dias de Lucra Studio completo, sem cartão de crédito. 🎁\n\n🎁 Lucra Studio grátis por 30 dias, sem cartão de crédito. Tudo liberado, sem trava.\nDepois, só assina se fizer sentido: R$ 29,90/mês, sem fidelidade.\n👉 Comenta LUCRA que eu te mando o link no direct 💜\nOu toca no link da bio.\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
-   "campanha": "teste-30-dias",
-   "status": "pendente"
-  },
-  {
    "id": "2026-12-19_story-noite",
    "tipo": "story",
    "data_hora": "2026-12-19T21:00:00-03:00",
@@ -526,17 +557,6 @@
    "imagens": [
     "lucra/midia/2026-12-20_story.jpg"
    ],
-   "status": "pendente"
-  },
-  {
-   "id": "2026-12-20_c30-lancamento",
-   "tipo": "feed",
-   "data_hora": "2026-12-20T12:30:00-03:00",
-   "imagens": [
-    "lucra/midia/2026-12-20_c30-lancamento.jpg"
-   ],
-   "legenda": "Novidade que a gente estava querendo te contar faz tempo: agora o Lucra Studio é grátis por 30 dias. 💜\n\nSem cartão de crédito, sem versão limitada, sem trava. Você usa o app completo no seu studio, com a sua agenda de verdade, e só assina se fizer sentido.\n\n🎁 Lucra Studio grátis por 30 dias, sem cartão de crédito. Tudo liberado, sem trava.\nDepois, só assina se fizer sentido: R$ 29,90/mês, sem fidelidade.\n👉 Comenta LUCRA que eu te mando o link no direct 💜\nOu toca no link da bio.\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas #NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino",
-   "campanha": "teste-30-dias",
    "status": "pendente"
   },
   {
