@@ -3,13 +3,13 @@
 # - Só afirmar o que o Lucra Studio entrega hoje (agenda, link de agendamento, lembrete no WhatsApp,
 #   radar de retorno, lucro real com taxas de maquininha, custos fixos e contas a vencer, meta do mês,
 #   ritual do novo mês, relatórios, ficha de anamnese por link).
-# - Preço: R$ 29,90/mês ou R$ 299/ano (2 meses grátis), sem fidelidade. Sem promessa de teste grátis.
+# - Preço: R$ 29,90/mês ou R$ 299/ano (2 meses grátis), sem fidelidade. Teste de 30 dias grátis, sem cartão (desde 12/2026).
 # - Serve para qualquer studio de beleza e bem-estar: não falar só de unhas.
 # - *texto* = destaque em lavanda; [texto] = destaque em menta (o que sobra / resultado bom).
 
 NOTA = "R$ 29,90/mês · sem fidelidade"
 RODAPE = ("\n\n💜 Lucra Studio: agenda, clientes e o lucro real do seu studio, no celular."
-          "\nR$ 29,90/mês, sem fidelidade.\n👉 Link na bio: lucrastudio.com.br")
+          "\nTeste 30 dias grátis, sem cartão. Depois, R$ 29,90/mês, sem fidelidade.\n👉 Link na bio: lucrastudio.com.br")
 TAGS = ("\n\n#LucraStudio #GestaoDeStudio #StudioDeBeleza #LashDesigner #DesignDeSobrancelhas "
         "#NailDesigner #Esteticista #Cabeleireira #EmpreendedorismoFeminino")
 MUSICA = {"buscas": ["lofi", "chill", "aesthetic", "calm piano"], "volume": 60}
