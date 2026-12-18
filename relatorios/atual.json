@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-10",
-  "fim": "2026-12-17"
+  "inicio": "2026-12-11",
+  "fim": "2026-12-18"
  },
- "gerado_em": "2026-12-17T22:46-03:00",
+ "gerado_em": "2026-12-18T13:30-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 114,
-    "posts_total": 32,
+    "posts_total": 34,
     "semana": {
-     "reach": 64,
-     "views": 350,
+     "reach": 68,
+     "views": 320,
      "accounts_engaged": 3,
-     "total_interactions": 17,
-     "likes": 12,
+     "total_interactions": 14,
+     "likes": 9,
      "comments": 0,
      "shares": 5,
      "saves": 0,
-     "profile_views": 15,
+     "profile_views": 13,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -35,8 +35,8 @@
       "link": "https://www.instagram.com/p/DhDj1r_H4lN/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 29,
-      "views": 51,
+      "reach": 38,
+      "views": 71,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -52,7 +52,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 13,
-      "views": 32,
+      "views": 34,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -60,20 +60,20 @@
       "total_interactions": 3
      },
      {
-      "id": "18173995840412395",
+      "id": "18148717387591229",
       "tipo": "FEED",
-      "data": "2026-12-11T13:11-03:00",
-      "titulo": "Planilha pra tudo, informação digitada duas vezes, processo que para quando alguém falta? ",
-      "link": "https://www.instagram.com/p/Dg0IMzlDGQQ/",
-      "curtidas": 1,
+      "data": "2026-12-15T13:02-03:00",
+      "titulo": "2027 começa com a Reforma Tributária valendo na prática 🧾",
+      "link": "https://www.instagram.com/p/Dg-aSuWD7Zx/",
+      "curtidas": 0,
       "comentarios": 0,
-      "reach": 10,
-      "views": 39,
-      "likes": 1,
+      "reach": 13,
+      "views": 33,
+      "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 1,
-      "total_interactions": 3
+      "total_interactions": 1
      },
      {
       "id": "18355511113280948",
@@ -84,28 +84,12 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 8,
-      "views": 26,
+      "views": 28,
       "likes": 1,
       "comments": 0,
       "saved": 0,
       "shares": 0,
       "total_interactions": 2
-     },
-     {
-      "id": "18148717387591229",
-      "tipo": "FEED",
-      "data": "2026-12-15T13:02-03:00",
-      "titulo": "2027 começa com a Reforma Tributária valendo na prática 🧾",
-      "link": "https://www.instagram.com/p/Dg-aSuWD7Zx/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 6,
-      "views": 14,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
      },
      {
       "id": "18031150406817830",
@@ -138,6 +122,22 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1
+     },
+     {
+      "id": "18137804753503858",
+      "tipo": "FEED",
+      "data": "2026-12-18T13:02-03:00",
+      "titulo": "Catraca não é só para portaria grande. Veja onde o controle de acesso Control iD faz difer",
+      "link": "https://www.instagram.com/p/DhGIqm6pDJ-/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 1,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
      }
     ],
     "seguidores_antes": 112,
@@ -172,6 +172,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-18_catraca-para-quem-serve",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1196572166653252",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -179,8 +187,8 @@
    "robo": {
     "feed": 7,
     "reels": 0,
-    "story": 7,
-    "facebook": 2,
+    "story": 8,
+    "facebook": 4,
     "erros": 0
    }
   },
@@ -190,17 +198,17 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 8,
-    "posts_total": 7,
+    "posts_total": 8,
     "semana": {
-     "reach": 35,
-     "views": 176,
+     "reach": 38,
+     "views": 178,
      "accounts_engaged": 6,
-     "total_interactions": 53,
-     "likes": 16,
+     "total_interactions": 13,
+     "likes": 11,
      "comments": 0,
-     "shares": 37,
+     "shares": 2,
      "saves": 0,
-     "profile_views": 11,
+     "profile_views": 10,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -254,6 +262,22 @@
       "total_interactions": 1
      },
      {
+      "id": "18110708714638116",
+      "tipo": "FEED",
+      "data": "2026-12-18T12:01-03:00",
+      "titulo": "Ninguém gosta de cobrar. Mas dá para cobrar sem constrangimento. 🤝",
+      "link": "https://www.instagram.com/p/DhGBycplJBp/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 6,
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 1
+     },
+     {
       "id": "17918039073592089",
       "tipo": "FEED",
       "data": "2026-12-16T12:01-03:00",
@@ -278,7 +302,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 6,
-      "views": 14,
+      "views": 15,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -294,7 +318,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 5,
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -309,8 +333,8 @@
       "link": "https://www.instagram.com/reel/DhEJmEJCDq5/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 2,
-      "views": 6,
+      "reach": 3,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -350,15 +374,23 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-18_cobrar-sem-constrangimento",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122110654521570485/posts/122111335221570485",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
    },
    "robo": {
-    "feed": 5,
+    "feed": 6,
     "reels": 2,
-    "story": 7,
-    "facebook": 2,
+    "story": 8,
+    "facebook": 4,
     "erros": 0
    }
   },
@@ -367,18 +399,18 @@
    "nome": "Lucra Studio",
    "instagram": {
     "usuario": "lucrastudio",
-    "seguidores": 22,
-    "posts_total": 8,
+    "seguidores": 38,
+    "posts_total": 9,
     "semana": {
-     "reach": 68,
-     "views": 176,
+     "reach": 102,
+     "views": 229,
      "accounts_engaged": 5,
-     "total_interactions": 13,
-     "likes": 10,
+     "total_interactions": 11,
+     "likes": 7,
      "comments": 2,
-     "shares": 1,
+     "shares": 2,
      "saves": 0,
-     "profile_views": 51,
+     "profile_views": 69,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -391,13 +423,29 @@
       "link": "https://www.instagram.com/p/DhA0vMZjm7E/",
       "curtidas": 0,
       "comentarios": 2,
-      "reach": 64,
-      "views": 76,
+      "reach": 88,
+      "views": 101,
       "likes": 0,
       "comments": 2,
       "saved": 0,
       "shares": 1,
       "total_interactions": 3
+     },
+     {
+      "id": "17975262545999107",
+      "tipo": "FEED",
+      "data": "2026-12-18T11:32-03:00",
+      "titulo": "Dezembro é o mês mais cheio para quase todo studio. E é também o mês em que mais dinheiro ",
+      "link": "https://www.instagram.com/p/DhF-ZLQvLfW/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 8,
+      "views": 25,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 1
      },
      {
       "id": "18164214643460764",
@@ -425,6 +473,22 @@
       "comentarios": 0,
       "reach": 4,
       "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18113810264250505",
+      "tipo": "REELS",
+      "data": "2026-12-17T20:32-03:00",
+      "titulo": "Lembrete na véspera, sem digitar mensagem por mensagem. 📲",
+      "link": "https://www.instagram.com/reel/DhEXcVhT3VE/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 3,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -494,22 +558,6 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1
-     },
-     {
-      "id": "18113810264250505",
-      "tipo": "REELS",
-      "data": "2026-12-17T20:32-03:00",
-      "titulo": "Lembrete na véspera, sem digitar mensagem por mensagem. 📲",
-      "link": "https://www.instagram.com/reel/DhEXcVhT3VE/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 1,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
      }
     ],
     "seguidores_antes": 3,
@@ -544,15 +592,23 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-18_dezembro-lotado",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122098879095587696/posts/122100620085587696",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
    },
    "robo": {
-    "feed": 5,
+    "feed": 6,
     "reels": 3,
-    "story": 18,
-    "facebook": 5,
+    "story": 21,
+    "facebook": 9,
     "erros": 0
    }
   }

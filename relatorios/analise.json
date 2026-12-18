@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-12-17T22:47-03:00",
+ "gerado_em": "2026-12-18T13:31-03:00",
  "contas": {
   "rodtech": {
-   "posts_com_numeros": 5,
-   "campeoes": [],
-   "fila_ate": "2027-03-31",
-   "fila_dias": 103
-  },
-  "gymflow": {
-   "posts_com_numeros": 5,
-   "campeoes": [],
-   "fila_ate": "2027-03-31",
-   "fila_dias": 103
-  },
-  "lucra": {
    "posts_com_numeros": 6,
    "campeoes": [],
    "fila_ate": "2027-03-31",
-   "fila_dias": 103
+   "fila_dias": 102
+  },
+  "gymflow": {
+   "posts_com_numeros": 6,
+   "campeoes": [],
+   "fila_ate": "2027-03-31",
+   "fila_dias": 102
+  },
+  "lucra": {
+   "posts_com_numeros": 7,
+   "campeoes": [],
+   "fila_ate": "2027-03-31",
+   "fila_dias": 102
   }
  },
  "avisos": {}
