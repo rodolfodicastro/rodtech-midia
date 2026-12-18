@@ -4,25 +4,25 @@
   "inicio": "2026-12-10",
   "fim": "2026-12-17"
  },
- "gerado_em": "2026-12-17T16:07-03:00",
+ "gerado_em": "2026-12-17T22:46-03:00",
  "contas": [
   {
    "chave": "rodtech",
    "nome": "Rodtech",
    "instagram": {
     "usuario": "rodtech.ti",
-    "seguidores": 113,
+    "seguidores": 114,
     "posts_total": 32,
     "semana": {
-     "reach": 51,
-     "views": 307,
+     "reach": 64,
+     "views": 350,
      "accounts_engaged": 3,
-     "total_interactions": 16,
-     "likes": 11,
+     "total_interactions": 17,
+     "likes": 12,
      "comments": 0,
      "shares": 5,
      "saves": 0,
-     "profile_views": 14,
+     "profile_views": 15,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -35,8 +35,8 @@
       "link": "https://www.instagram.com/p/DhDj1r_H4lN/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 13,
-      "views": 23,
+      "reach": 29,
+      "views": 51,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -51,8 +51,8 @@
       "link": "https://www.instagram.com/p/DhA_EitncWV/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 12,
-      "views": 29,
+      "reach": 13,
+      "views": 32,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -190,10 +190,10 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 8,
-    "posts_total": 6,
+    "posts_total": 7,
     "semana": {
      "reach": 35,
-     "views": 169,
+     "views": 176,
      "accounts_engaged": 6,
      "total_interactions": 53,
      "likes": 16,
@@ -300,6 +300,22 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
+     },
+     {
+      "id": "18366954832219727",
+      "tipo": "REELS",
+      "data": "2026-12-17T18:31-03:00",
+      "titulo": "Cobrança em 3 passos, sem escrever mensagem por mensagem. 📲",
+      "link": "https://www.instagram.com/reel/DhEJmEJCDq5/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
      }
     ],
     "seguidores_antes": 7,
@@ -326,14 +342,23 @@
      "page_daily_unfollows_unique": 0,
      "page_media_view": 0
     },
-    "posts": [],
+    "posts": [
+     {
+      "id": "2026-12-17_reels-cobranca",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
+     }
+    ],
     "seguidores_antes": 0
    },
    "robo": {
     "feed": 5,
-    "reels": 1,
+    "reels": 2,
     "story": 7,
-    "facebook": 1,
+    "facebook": 2,
     "erros": 0
    }
   },
@@ -342,18 +367,18 @@
    "nome": "Lucra Studio",
    "instagram": {
     "usuario": "lucrastudio",
-    "seguidores": 15,
-    "posts_total": 7,
+    "seguidores": 22,
+    "posts_total": 8,
     "semana": {
-     "reach": 34,
-     "views": 136,
+     "reach": 68,
+     "views": 176,
      "accounts_engaged": 5,
      "total_interactions": 13,
      "likes": 10,
      "comments": 2,
      "shares": 1,
      "saves": 0,
-     "profile_views": 41,
+     "profile_views": 51,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -366,8 +391,8 @@
       "link": "https://www.instagram.com/p/DhA0vMZjm7E/",
       "curtidas": 0,
       "comentarios": 2,
-      "reach": 31,
-      "views": 40,
+      "reach": 64,
+      "views": 76,
       "likes": 0,
       "comments": 2,
       "saved": 0,
@@ -469,6 +494,22 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1
+     },
+     {
+      "id": "18113810264250505",
+      "tipo": "REELS",
+      "data": "2026-12-17T20:32-03:00",
+      "titulo": "Lembrete na véspera, sem digitar mensagem por mensagem. 📲",
+      "link": "https://www.instagram.com/reel/DhEXcVhT3VE/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 1,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
      }
     ],
     "seguidores_antes": 3,
@@ -495,19 +536,31 @@
      "page_daily_unfollows_unique": 0,
      "page_media_view": 11
     },
-    "posts": [],
+    "posts": [
+     {
+      "id": "2026-12-17_reels-lembrete",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
+     }
+    ],
     "seguidores_antes": 0
    },
    "robo": {
     "feed": 5,
-    "reels": 2,
-    "story": 16,
-    "facebook": 2,
+    "reels": 3,
+    "story": 18,
+    "facebook": 5,
     "erros": 0
    }
   }
  ],
- "avisos": [],
+ "avisos": [
+  "GymFlow FB post 122111052819570485: Facebook 400 em 122111052819570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+  "Lucra Studio FB post 122100011283587696: Facebook 400 em 122100011283587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
+ ],
  "comparado_com": {
   "inicio": "2026-12-09",
   "fim": "2026-12-15"
