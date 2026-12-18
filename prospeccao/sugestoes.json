@@ -30,7 +30,7 @@
   "afya.org",
   "n07"
  ],
- "atualizado_em": "2026-12-17T20:46-03:00",
+ "atualizado_em": "2026-12-17T21:43-03:00",
  "ultima_execucao": {
   "hashtags": [
    "salaodebelezarecife",
@@ -43,9 +43,9 @@
   ],
   "fixas": [],
   "posts_por_tag": {
+   "massoterapiarecife": 4,
    "unhasrecife": 8,
-   "massoterapiarecife": 3,
-   "salaodebelezarecife": 4,
+   "salaodebelezarecife": 2,
    "sobrancelharecife": 3,
    "limpezadepelerecife": 3
   },
@@ -53,19 +53,29 @@
   "candidatos": 2,
   "consultados": 0,
   "novos": 0,
-  "posts": 143,
+  "posts": 144,
   "avisos": []
  },
  "posts": [
+  {
+   "tag": "massoterapiarecife",
+   "link": "https://www.instagram.com/reel/DhEaHvwN2mK/",
+   "legenda": "Trabalho com amor, dedicação e paixão pelo que faço! \n\nCuidar de pessoas é mais que minha profissão, é algo que me realiza.\n\nMas até quem ama cuidar também precisa ser cuidado!🤎\n\nHoje, me permiti esse momento de autocuid",
+   "quando": "2026-12-17T23:59:50+0000",
+   "curtidas": 7,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
   {
    "tag": "unhasrecife",
    "link": "https://www.instagram.com/p/DhEHHw8E9aV/",
    "legenda": "O encanto do Natal traduzido em cada detalhe! 🎄\n\nVermelho, dourado e uma decoração delicada que transforma as unhas em verdadeiras obras de arte.\n\nE você, usaria essa nail art nas festas de fim de ano? ❤️\n\n#unhasnatalina",
    "quando": "2026-12-17T21:09:53+0000",
-   "curtidas": 13,
-   "comentarios": 6,
+   "curtidas": 15,
+   "comentarios": 7,
    "tipo": "CAROUSEL_ALBUM",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "massoterapiarecife",
@@ -75,17 +85,17 @@
    "curtidas": 6,
    "comentarios": 4,
    "tipo": "CAROUSEL_ALBUM",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "salaodebelezarecife",
    "link": "https://www.instagram.com/reel/DhECnCyNW_K/",
    "legenda": "Recifense#recife #salaodebelezarecife #cabeleireiro #cabelos",
    "quando": "2026-12-17T20:31:52+0000",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 3,
    "tipo": "VIDEO",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
@@ -95,7 +105,7 @@
    "curtidas": 2,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
@@ -105,14 +115,14 @@
    "curtidas": 1,
    "comentarios": 0,
    "tipo": "VIDEO",
-   "novo": true
+   "novo": false
   },
   {
    "tag": "unhasrecife",
    "link": "https://www.instagram.com/p/DhD9k42j0W0/",
    "legenda": "Elegância nos detalhes ✨\n\nPedicure em tom nude com um ponto de luz, para um resultado delicado e sofisticado. 💅\n\nAgende seu horário pelo link da bio.\nStudio Diana Antônia — Recife\nManicure • Pedicure • Spa dos Pés\n\n#pedi",
    "quando": "2026-12-17T19:46:35+0000",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0,
    "tipo": "IMAGE",
    "novo": false
@@ -122,7 +132,7 @@
    "link": "https://www.instagram.com/reel/DhD8Xa3ypRo/",
    "legenda": "🎅🎄🧑‍🎄\n\nEstá chegando o Natal 🤩\n\n#recife #nails #unhasrecife #banhodegel",
    "quando": "2026-12-17T19:36:33+0000",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0,
    "tipo": "VIDEO",
    "novo": false
@@ -142,7 +152,7 @@
    "link": "https://www.instagram.com/p/DhD0beCkuyq/",
    "legenda": "Sobrancelhas em harmonia com o cabelo e os olhos ✨.\n.\n.\n.\n#sobrancelhas #henna #designdesobrancelhas #sobrancelharecife #hennaloira",
    "quando": "2026-12-17T18:26:33+0000",
-   "curtidas": 13,
+   "curtidas": 14,
    "comentarios": 0,
    "tipo": "CAROUSEL_ALBUM",
    "novo": false
@@ -162,7 +172,7 @@
    "link": "https://www.instagram.com/p/DhDkSkAj2fZ/",
    "legenda": "Verde com florzinha branca, um charme só 💅\nFeita com carinho, do jeitinho que a cliente pediu.\n✨ Até aqui me ajudou o Senhor\n#unhasdegel #unhasrecife #jiquia",
    "quando": "2026-12-17T16:05:39+0000",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
    "tipo": "IMAGE",
    "novo": false
