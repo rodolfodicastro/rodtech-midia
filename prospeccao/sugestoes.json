@@ -24,39 +24,607 @@
   "depilacaorecife": "17843631289057156",
   "salaodebelezarecife": "17842222012071433",
   "esteticistarecife": "17841559468080496",
-  "sobrancelharecife": "17842879612003423"
+  "sobrancelharecife": "17842879612003423",
+  "esteticista": "17841554611087607",
+  "maquiadora": "17843843305019945",
+  "cabeleireira": "17843450386011758",
+  "depilacao": "17843285695006826"
  },
  "descartados_auto": [
   "afya.org",
   "n07"
  ],
- "atualizado_em": "2026-12-17T21:43-03:00",
+ "atualizado_em": "2026-12-18T12:50-03:00",
  "ultima_execucao": {
   "hashtags": [
-   "salaodebelezarecife",
-   "esteticistarecife",
-   "sobrancelharecife",
-   "limpezadepelerecife",
-   "massoterapiarecife",
-   "trancasrecife",
+   "unhasrecife",
+   "esteticista",
+   "maquiadora",
+   "cabeleireira",
+   "podologia",
+   "depilacao",
+   "lashdesigner"
+  ],
+  "fixas": [
    "unhasrecife"
   ],
-  "fixas": [],
   "posts_por_tag": {
-   "massoterapiarecife": 4,
-   "unhasrecife": 8,
-   "salaodebelezarecife": 2,
-   "sobrancelharecife": 3,
-   "limpezadepelerecife": 3
+   "lashdesigner": 8,
+   "depilacao": 8,
+   "podologia": 8,
+   "cabeleireira": 8,
+   "esteticista": 8,
+   "maquiadora": 8,
+   "unhasrecife": 8
   },
   "autores": 0,
-  "candidatos": 2,
+  "candidatos": 0,
   "consultados": 0,
   "novos": 0,
-  "posts": 144,
+  "posts": 200,
   "avisos": []
  },
  "posts": [
+  {
+   "tag": "lashdesigner",
+   "link": "https://www.instagram.com/reel/DhGGxUWxQiQ/",
+   "legenda": "✨ NOVIDADE NO STUDIO! ✨\n\nTem efeito novo chegando por aqui! 🤍\n\nApresento a vocês o EFEITO BELA! Um estilo pensado para quem ama cílios delicados, leves e com aquele toque especial que realça a beleza do olhar. 🥰\n\nMais um",
+   "quando": "2026-12-18T15:49:48+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "lashdesigner",
+   "link": "https://www.instagram.com/p/DhGHQqaJcZL/",
+   "legenda": "✨ Volume Egípcio Mega ✨\n\nPara quem ama cílios bem preenchidos, marcantes e com aquele volumão de tirar o fôlego! 😍\n\nUm olhar poderoso, cheio de personalidade e beleza! 💖\n\n📲 Agende seu horário e venha realçar ainda mais s",
+   "quando": "2026-12-18T15:49:35+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "lashdesigner",
+   "link": "https://www.instagram.com/p/DhGHC0IAZEt/",
+   "legenda": "Cilios + design personalizado + hydra gloss❤️🤌🏻 \n\n.\n\n.\n\n.\n\n.\n#lashdesigner #sobracelhas #lagoajustinopolis #beleza #feed",
+   "quando": "2026-12-18T15:49:04+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "lashdesigner",
+   "link": "https://www.instagram.com/reel/DhGHF6RsIYV/",
+   "legenda": "Amo muito o que eu faço e sim é terapêutico 🌟💖🤩\n\n#lashdesigner #lash #volumebrasileiro #extensaodecilios #extensaodecilios",
+   "quando": "2026-12-18T15:48:38+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "depilacao",
+   "link": "https://www.instagram.com/p/DhGHJPvRR3C/",
+   "legenda": "​ \"Depilação regular faz toda a diferença!\" — Sua beleza, nosso cuidado!\n#marlenedepilacao #amigas #depilacao #pelelisinha #autocuidado humor estetica autoestima beleza fortaleza ceara",
+   "quando": "2026-12-18T15:48:37+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "podologia",
+   "link": "https://www.instagram.com/p/DhGHJHIET0R/",
+   "legenda": "Atención Podológica Domiciliaria.\nOnicocriptosis (uñas encarnadas). \nPaciente sin dolor. \nResultados a la vista. \n#turnosdisponibles #pies #cuidandotusalud #tuspiesenbuenasmanos  #podologia",
+   "quando": "2026-12-18T15:48:33+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "podologia",
+   "link": "https://www.instagram.com/p/DhGHIy1xTMe/",
+   "legenda": "Que neste Natal não faltem amor, saúde, paz e momentos especiais ao lado de quem você ama. Que o cuidado com seus pés faça parte do seu bem-estar e da sua qualidade de vida.\n\nFeliz Natal!\n\n#FelizNatal #Podologia #SaúdeDo",
+   "quando": "2026-12-18T15:48:33+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "lashdesigner",
+   "link": "https://www.instagram.com/p/DhGHDmaBeOt/",
+   "legenda": "💜⚡ EU VOU VIVER ESSA EXPERIÊNCIA!\n\nO futuro da extensão de cílios já começou, e eu escolhi fazer parte dessa evolução! 🚀\n\nConfirmada no MASTERCLASS POWER LED UV, em busca de mais conhecimento, inovação e crescimento prof",
+   "quando": "2026-12-18T15:48:23+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "podologia",
+   "link": "https://www.instagram.com/reel/DhGGyE6RglV/",
+   "legenda": "Você lixa os pés, passa hidratante, mas a calosidade sempre volta?\n\nO excesso de pele pode ser uma resposta do organismo à pressão e ao atrito constantes na região.\n\nPor isso, não basta remover a calosidade. É preciso en",
+   "quando": "2026-12-18T15:48:10+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "lashdesigner",
+   "link": "https://www.instagram.com/reel/DhGGilVNA9b/",
+   "legenda": "gorgeous girls deserve gorgeous lashes! my work is proof that dramatic lashes don’t need to take away from natural beauty. \n\nethnic women are often told it’s either full glam that hides our features, or completely natura",
+   "quando": "2026-12-18T15:48:03+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "lashdesigner",
+   "link": "https://www.instagram.com/reel/DhGG_71Ruxk/",
+   "legenda": "A gente fica como? 🤣\n\n#foryou #lashdesigner #extensãodecílios #riodejaneiro",
+   "quando": "2026-12-18T15:47:54+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireira",
+   "link": "https://www.instagram.com/reel/DhGG-cPO8uJ/",
+   "legenda": "🚨 CUIDADO! NÃO USE 5.3 PARA COBRIR CABELOS BRANCOS!\n\nVocê sabe por que a nuance 5.3 pode não ser a escolha correta para uma cobertura de cabelos brancos?\n\nNa colorimetria, precisamos entender a diferença entre cor base e",
+   "quando": "2026-12-18T15:47:51+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "lashdesigner",
+   "link": "https://www.instagram.com/reel/DhGGzGOTzdh/",
+   "legenda": "Minha cliente me pediu cílios que durassem mais de 30 dias… eu quase apelei pro Super Bonder 😂 Brincadeira!\n\nSalva essa mini aula pra revisar no próximo atendimento.\n\nMe segue pra mais bastidores e técnicas assim ✨\n\n#ext",
+   "quando": "2026-12-18T15:47:46+0000",
+   "curtidas": null,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireira",
+   "link": "https://www.instagram.com/reel/DhGGtCGCkXQ/",
+   "legenda": "Me diz aí se tu gosta de uma transformação?😍🤌🏾\n\n#transformação \n#cabeleireira",
+   "quando": "2026-12-18T15:45:36+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireira",
+   "link": "https://www.instagram.com/reel/DhGGGXkSj8z/",
+   "legenda": "“Não é só sobre alisar os fios. É sobre ter um cabelo alinhado, com brilho, maciez e aquele movimento que faz você se apaixonar pelo resultado! 💎”\n\n🚨as vagas já estão se esgotando, não deixe pra última hora, agende já! 2",
+   "quando": "2026-12-18T15:44:56+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "podologia",
+   "link": "https://www.instagram.com/reel/DhGGbbixWjV/",
+   "legenda": "COMUNIDADE PODOGESTÃO \nLink na bio \n#podologia #podologista #empreendedorismo #podologa",
+   "quando": "2026-12-18T15:44:02+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "podologia",
+   "link": "https://www.instagram.com/p/DhGGZWBuP6o/",
+   "legenda": "🎄✨ O Natal é tempo de agradecer, renovar a esperança e celebrar os presentes que a vida nos oferece! ❤️\n\nNeste ano, quero agradecer a cada cliente, amigo e seguidor que fez parte da minha caminhada e confiou no meu traba",
+   "quando": "2026-12-18T15:43:36+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireira",
+   "link": "https://www.instagram.com/p/DhGGYHURSsX/",
+   "legenda": "Mudança de cor vai muito além de escolher uma tinta e aplicar nos fios! \n\nPara alcançar um resultado bonito, uniforme e com aparência saudável, é fundamental avaliar o histórico do cabelo, a pigmentação e as condições do",
+   "quando": "2026-12-18T15:42:55+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "podologia",
+   "link": "https://www.instagram.com/reel/DhGGZOVOtEa/",
+   "legenda": "OLHA O PEDAÇO DE UNHA QUE SAIU DESSE CANTO QUE PARECIA NÃO TER NADA...\n#podologia #pes #unhaencravada #saudedospes #podologo",
+   "quando": "2026-12-18T15:42:52+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireira",
+   "link": "https://www.instagram.com/p/DhGGcZAmiHg/",
+   "legenda": "Reuni 5 inspirações para quem ama cabelos bem produzidos, com detalhes que encantam e estilos para diferentes ocasiões. Afinal, um penteado bonito faz toda a diferença na produção! ✨\n\nAgora quero saber: qual dos 5 é o se",
+   "quando": "2026-12-18T15:42:27+0000",
+   "curtidas": 2,
+   "comentarios": 2,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "podologia",
+   "link": "https://www.instagram.com/reel/DhGGLkeRdpr/",
+   "legenda": "Quem mais termina o dia assim? 😂 A coluna que lute! 🤭\n\n#Podologia #VidaDePodologa #HumorNaPodologia #RotinaDePodologa #PodologiaSuzano",
+   "quando": "2026-12-18T15:41:49+0000",
+   "curtidas": 5,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireira",
+   "link": "https://www.instagram.com/p/DhGGVzGIKYE/",
+   "legenda": "renataberaldosalon  Um cabelo longo, com movimento, brilho e uma franja que faz toda a diferença! ❤️\nEsse corte valoriza o olhar, emoldura o rosto e traz leveza ao visual sem perder o comprimento. A combinação da franja ",
+   "quando": "2026-12-18T15:41:33+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/p/DhGGPeWjo5s/",
+   "legenda": "\"Deve ser difícil de configurar.\" A gente ouve muito isso. E não é. 📱\n\nNo Agendaí você cria a conta, cadastra seus serviços e seus horários, e pronto: ganha um link para pôr na bio e mandar no WhatsApp. Dá para fazer tud",
+   "quando": "2026-12-18T15:40:46+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "podologia",
+   "link": "https://www.instagram.com/reel/DhGGKQSnlmD/",
+   "legenda": "¿Tus uñas se engrosan o se ponen amarillas? 👣\n\nUn cambio de color o de forma merece revisión. El grosor, el color o la forma pueden cambiar, y no todas las uñas así se deben a lo mismo.\n\nNo te automediques: una valoració",
+   "quando": "2026-12-18T15:40:12+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhGGErTI2U4/",
+   "legenda": "Retinol con ácidos, vitamina C con AHA… La tabla de qué activos van juntos y cuáles no, para consultar antes de cada sesión.\n\n📌 Guardalo para la cabina. La guía completa, con todas las láminas, está en el link de la bio.",
+   "quando": "2026-12-18T15:40:05+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "depilacao",
+   "link": "https://www.instagram.com/reel/DhGF-Y0RJJT/",
+   "legenda": "Esse serum retardador de pelos é babado amigas!\n\n#telocapil #pelos #depilacao",
+   "quando": "2026-12-18T15:39:54+0000",
+   "curtidas": 3,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhGF4zDiLPL/",
+   "legenda": "Prefira conteúdos que te posicionam e te tornam autoridade e não uma profissional mais da mesma ❤️‍🔥\n\n#esteticista #esteticistas #esteticaavancada #esteticistasempreendedoras #botoxfacial",
+   "quando": "2026-12-18T15:39:28+0000",
+   "curtidas": null,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "depilacao",
+   "link": "https://www.instagram.com/reel/DhGF_hjzjIC/",
+   "legenda": "Tem coisas que só quem faz depilação entende! 💖✨\n\nÉ sair daqui com a pele lisinha, macia e com aquela sensação de limpeza e bem-estar que não tem preço.\n\nMais que estética, depilação é autocuidado!\nÉ se olhar no espelho ",
+   "quando": "2026-12-18T15:39:26+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "maquiadora",
+   "link": "https://www.instagram.com/reel/DhGF_jDMTm6/",
+   "legenda": "Será que uma maquiagem profissional não muda ?😍😮‍💨\n\nModelo : thaislasantossouza \n\n#fypシ #fypシ゚viralシfypシ゚ #fy #estetica #maquiadora",
+   "quando": "2026-12-18T15:39:19+0000",
+   "curtidas": 12,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/p/DhGF752FvtX/",
+   "legenda": "Hoje é o último dia para entrar na nova turma do ProFórmula. 🚨\n\nSe você ainda monta suas fórmulas copiando receita pronta, ou fica insegura na hora de escolher cada ativo, eu criei o ProFórmula exatamente para isso.\n\nLá ",
+   "quando": "2026-12-18T15:38:10+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireira",
+   "link": "https://www.instagram.com/reel/DhGF2A0Pib5/",
+   "legenda": "Corte em camadas!✂️❤️✨ \n#cabeleireira #cabelos #explorar #reelsviralvideo",
+   "quando": "2026-12-18T15:38:07+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireira",
+   "link": "https://www.instagram.com/reel/DhGFy9DxKTk/",
+   "legenda": "Quem nunca teve uma cliente assim 😂😂😂😂😂🤭\n.\n\n.\n#reels #humor #memes #cabeleireira #clientes",
+   "quando": "2026-12-18T15:38:05+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhGFbLRq0Ky/",
+   "legenda": "A gente não promete milagre, entrega cuidado, técnica e resultado! 🤌🏻✨🩷\n\n#LimpezaDePele #EsteticaFacial #trendig #SkinCare #Esteticista",
+   "quando": "2026-12-18T15:37:40+0000",
+   "curtidas": null,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "depilacao",
+   "link": "https://www.instagram.com/reel/DhGE-G2RQQg/",
+   "legenda": "mostrando com mais detalhes para vocês já que pediram muito no direct 💖\n \n#innza #depiladordeled #depilacao #cuidados #girlsspaday",
+   "quando": "2026-12-18T15:36:56+0000",
+   "curtidas": 286,
+   "comentarios": 17,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "depilacao",
+   "link": "https://www.instagram.com/p/DhGFreVDPUU/",
+   "legenda": "#publi Depilação prática e sem dor, num aparelho só! ✨\n\nEsse depilador 4 em 1 tem cabeças trocáveis para rosto, axila, corpo, sobrancelha e nariz/orelhas. Recarregável via USB, sem fio e sem lâmina descartável.\n\nDepilado",
+   "quando": "2026-12-18T15:35:49+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "maquiadora",
+   "link": "https://www.instagram.com/reel/DhGFXu4g86K/",
+   "legenda": "Uma beleza leve, elegante e cheia de personalidade para um dia inesquecível. 🤍 Foi um prazer fazer parte desse momento tão especial! ✨\n\n#maquiadora #explorar #viral #campomaior #fy",
+   "quando": "2026-12-18T15:34:21+0000",
+   "curtidas": null,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhGD1knRjZE/",
+   "legenda": "Por favor, parem... 😂🎄\nOs elfos que lutem, porque eu fico aqui em Itaparica cuidando de vocês! ✨\n\nAgenda de Natal aberta  com poucos horários disponíveis \n Garante seu horário pelo link da bio.\n\n📍 Rod. do Sol, 980 – Loja",
+   "quando": "2026-12-18T15:34:20+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "maquiadora",
+   "link": "https://www.instagram.com/reel/DhGFT5NRLdn/",
+   "legenda": "Pra mim, a beleza da noiva começa bem antes da maquiagem.\nComeça em entender o que ela sonhou, o que deixa ela segura e o que faz ela se reconhecer no espelho. Depois disso, é só cuidar de cada detalhe com carinho, sem p",
+   "quando": "2026-12-18T15:34:17+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "maquiadora",
+   "link": "https://www.instagram.com/reel/DhGFR6NBlZ7/",
+   "legenda": "Mais coisinhas chegando e eu já tô ansiosa para arrumar tudo na maleta com vocês!! Se está gostando, me segue para não perder nenhum unboxing 💖\n\n#fypシ❤️💞❤️ #maquiagem #makeup #maquiadora #unboxing",
+   "quando": "2026-12-18T15:34:14+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "maquiadora",
+   "link": "https://www.instagram.com/reel/DhGFAKzAhUd/",
+   "legenda": "Antes e depois bem chique ✨💄\nAgora me conta nos comentários: vocês preferem make leve ou make marcada? 👇🤍\n\n#antesedepois #maquiagemchique #makeup #makeperfeita #maquiadora",
+   "quando": "2026-12-18T15:31:50+0000",
+   "curtidas": null,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "maquiadora",
+   "link": "https://www.instagram.com/reel/DhGE_UJtwmQ/",
+   "legenda": "EU AMOOOO🩷🦋🌷\n\n#itauna #produção #cilios #extensãodecílios #maquiadora",
+   "quando": "2026-12-18T15:31:13+0000",
+   "curtidas": null,
+   "comentarios": 3,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhGFEGmEWpm/",
+   "legenda": "Pacote de sessões sem perder a conta\n\nEm pacotes de sessões, anote quantas foram combinadas, marque cada uma que acontece e confira quantas restam. A cliente também agradece quando o controle é claro.\n\nVeja como o Luminy",
+   "quando": "2026-12-18T15:30:51+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhGE8Nli8zR/",
+   "legenda": "mrs.pattymonroy \nSkincare Instructor \n#skincareinstructor #esteticista #esthetics #jurupavalley #santaana",
+   "quando": "2026-12-18T15:30:39+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "depilacao",
+   "link": "https://www.instagram.com/reel/DhGEerxxabO/",
+   "legenda": "Entrei na trend, mas o pedido é sério 💐\nQuer ser minha cliente?\n> Depilação na cera, estética facial e corporal e drenagem linfática, aqui em Manaus-AM. Minha agenda de fim de ano está aberta, me chama no direct para gar",
+   "quando": "2026-12-18T15:27:46+0000",
+   "curtidas": 5,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "depilacao",
+   "link": "https://www.instagram.com/reel/DhGEVzQxM15/",
+   "legenda": "Para depois não dizer que eu não avisei 🤣🤣🤣\n21,23 e 24 tá tá tudo preenchido, mas a notícia boa é que tenho duas vagas dia 22, cuida 🤣🤣🙌🏽🙌🏽\n\n#correria #depilacao #studio #explorepage #autocuidado",
+   "quando": "2026-12-18T15:25:18+0000",
+   "curtidas": 8,
+   "comentarios": 3,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "depilacao",
+   "link": "https://www.instagram.com/p/DhGEKe0Mv7O/",
+   "legenda": "Depilação perna inteira feminina ✨\n\n📍Copacabana\n📍Paciência\n📲 21965430740\n\n#copacabana #riodejaneiro #depilação #estetica #depilacao",
+   "quando": "2026-12-18T15:23:56+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "maquiadora",
+   "link": "https://www.instagram.com/reel/DhGEDL1OzR8/",
+   "legenda": "O Natal fica ainda mais bonito quando vem acompanhado de gestos de carinho. Que nunca nos faltem pessoas que espalham amor por onde passam. 🎄❤ \n\nvídeo: __epmedia \n\n#maquiadoraprofissional #videonatal #feliznatal🎄 #maquia",
+   "quando": "2026-12-18T15:22:42+0000",
+   "curtidas": 6,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "maquiadora",
+   "link": "https://www.instagram.com/reel/DhGEEKsiQfz/",
+   "legenda": "Hoje faço com tanta naturalidade que quase esqueço que um dia precisei de coragem para começar. ❤️\n\nPor trás de cada conquista existe uma versão nossa que teve medo, mas decidiu tentar mesmo assim.\n\nNunca subestime o qua",
+   "quando": "2026-12-18T15:22:18+0000",
+   "curtidas": 18,
+   "comentarios": 3,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/reel/DhF6zacyVDh/",
+   "legenda": "Que nunca me falte fé, coragem e disposição para ir além. 🤍✨\n\n#reels \n#explore \n#ciliosrecife \n#unhasrecife \n#viralizarreels",
+   "quando": "2026-12-18T14:00:05+0000",
+   "curtidas": 33,
+   "comentarios": 8,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/reel/DhF3o9Mx6LT/",
+   "legenda": "✨ Ainda dá tempo de ficar linda para as festas, mas não deixe para depois!\n\nNa Maria Borboleta Torre, você resolve tudo em um só lugar: cabelo, unhas, sobrancelhas, depilação e massagens. É beleza, praticidade e aquele m",
+   "quando": "2026-12-18T13:35:49+0000",
+   "curtidas": 36,
+   "comentarios": 7,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhDuJM_j75y/",
+   "legenda": "Pedicure com higiene de verdade 💅✨\nAqui a bacia é protegida, o alicate é esterilizado e o palito e a lixa são descartáveis. Cuidado com você em cada detalhe.\nAgenda de dezembro aberta no Studio Elas.\nChama no WhatsApp pa",
+   "quando": "2026-12-18T13:00:04+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhFvSTNiB5A/",
+   "legenda": "Clássica, delicada e combina com tudo \n\nA francesinha é a escolha certa para quem quer unhas elegantes em qualquer ocasião, do dia a dia à ceia de Natal.\n\n📲 Agende pelo WhatsApp (81) 99831-0994\n📍 Rua Fernando César, 255,",
+   "quando": "2026-12-18T12:20:08+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/reel/DhFqrGxoZBL/",
+   "legenda": "Suas unhas já têm horário para o Natal? 🎄\n\nAlongamento, esmaltação em gel, manicure e pedicure: escolha o seu e garanta seu horário para as festas.\n\nAtendemos até 31 de dezembro, das 9h às 18h.\n\n📲 Agende pelo WhatsApp: (",
+   "quando": "2026-12-18T11:41:12+0000",
+   "curtidas": 4,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhFpvbsjhDn/",
+   "legenda": "Dourado rosado com um brilho que encanta ✨\nDelicada e elegante, feita com carinho.\n✨ Até aqui me ajudou o Senhor\n#unhasdegel #unhasrecife #jiquia",
+   "quando": "2026-12-18T11:31:45+0000",
+   "curtidas": 3,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhFpW0WjoK1/",
+   "legenda": "Preto e branco, um clássico que nunca sai de moda 🖤🤍\nFrancesinha e mármore preto, feita com carinho, do jeitinho que a cliente pediu.\n✨ Até aqui me ajudou o Senhor\n#unhasdegel #unhasrecife #jiquia",
+   "quando": "2026-12-18T11:28:23+0000",
+   "curtidas": 6,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhFg2ZMIIub/",
+   "legenda": "Algumas da semana 💅💓✨ #nailsdesigner #poramorapuebla \n\n#recife #unhasrecife #fimdeano",
+   "quando": "2026-12-18T10:13:57+0000",
+   "curtidas": 4,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
   {
    "tag": "massoterapiarecife",
    "link": "https://www.instagram.com/reel/DhEaHvwN2mK/",
@@ -1498,5 +2066,36 @@
    "novo": true
   }
  ],
- "desempenho_tags": {}
+ "desempenho_tags": {
+  "cabeleireirarecife": {
+   "seguidos": 1,
+   "voltaram": 0,
+   "taxa": 0.25,
+   "fixa": false
+  },
+  "sobrancelharecife": {
+   "seguidos": 1,
+   "voltaram": 0,
+   "taxa": 0.25,
+   "fixa": false
+  },
+  "limpezadepelerecife": {
+   "seguidos": 1,
+   "voltaram": 0,
+   "taxa": 0.25,
+   "fixa": false
+  },
+  "massoterapiarecife": {
+   "seguidos": 2,
+   "voltaram": 0,
+   "taxa": 0.2,
+   "fixa": false
+  },
+  "unhasrecife": {
+   "seguidos": 4,
+   "voltaram": 0,
+   "taxa": 0.143,
+   "fixa": true
+  }
+ }
 }
