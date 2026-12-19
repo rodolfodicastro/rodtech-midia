@@ -578,7 +578,15 @@
       "imagens": [
         "lucra/midia/2026-12-19_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18147118984721612",
+      "publicado_em": "2026-12-19T11:31:39+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4055555359765586060",
+      "facebook": {
+        "status": "publicado",
+        "id": "2378636676032096",
+        "publicado_em": "2026-12-19T11:31:44+00:00"
+      }
     },
     {
       "id": "2026-12-19_preco-servico",
