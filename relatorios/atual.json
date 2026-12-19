@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-11",
-  "fim": "2026-12-18"
+  "inicio": "2026-12-12",
+  "fim": "2026-12-19"
  },
- "gerado_em": "2026-12-18T22:41-03:00",
+ "gerado_em": "2026-12-19T12:36-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 115,
-    "posts_total": 34,
+    "posts_total": 36,
     "semana": {
-     "reach": 77,
-     "views": 405,
+     "reach": 81,
+     "views": 392,
      "accounts_engaged": 4,
-     "total_interactions": 18,
-     "likes": 12,
+     "total_interactions": 17,
+     "likes": 11,
      "comments": 0,
      "shares": 6,
      "saves": 0,
-     "profile_views": 15,
+     "profile_views": 16,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -51,8 +51,8 @@
       "link": "https://www.instagram.com/p/Dg-aSuWD7Zx/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 34,
-      "views": 60,
+      "reach": 38,
+      "views": 68,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -67,8 +67,8 @@
       "link": "https://www.instagram.com/p/DhGIqm6pDJ-/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 14,
-      "views": 31,
+      "reach": 15,
+      "views": 32,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -84,7 +84,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 14,
-      "views": 36,
+      "views": 39,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -124,20 +124,20 @@
       "total_interactions": 0
      },
      {
-      "id": "18092178239307755",
+      "id": "18119350733125163",
       "tipo": "FEED",
-      "data": "2026-12-12T11:01-03:00",
-      "titulo": "Muita empresa descobre que o backup não funcionava no dia em que precisa dele. 💾",
-      "link": "https://www.instagram.com/p/Dg2eGYhGrrQ/",
-      "curtidas": 1,
+      "data": "2026-12-19T11:01-03:00",
+      "titulo": "Antes de fechar para as festas, confira se as câmeras estão mesmo gravando. 📹",
+      "link": "https://www.instagram.com/p/DhIfqrrG3tC/",
+      "curtidas": 0,
       "comentarios": 0,
-      "reach": 6,
-      "views": 16,
-      "likes": 1,
+      "reach": 3,
+      "views": 7,
+      "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 1
+      "total_interactions": 0
      }
     ],
     "seguidores_antes": 112,
@@ -180,6 +180,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-19_cameras-recesso",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1197580419885760",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -188,7 +196,7 @@
     "feed": 7,
     "reels": 0,
     "story": 7,
-    "facebook": 4,
+    "facebook": 6,
     "erros": 0
    }
   },
@@ -198,17 +206,17 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 8,
-    "posts_total": 8,
+    "posts_total": 9,
     "semana": {
-     "reach": 58,
-     "views": 212,
-     "accounts_engaged": 6,
-     "total_interactions": 13,
-     "likes": 11,
+     "reach": 59,
+     "views": 184,
+     "accounts_engaged": 4,
+     "total_interactions": 10,
+     "likes": 7,
      "comments": 0,
-     "shares": 2,
+     "shares": 3,
      "saves": 0,
-     "profile_views": 11,
+     "profile_views": 10,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -221,29 +229,13 @@
       "link": "https://www.instagram.com/p/DhGBycplJBp/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 29,
-      "views": 43,
+      "reach": 33,
+      "views": 48,
       "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 1,
       "total_interactions": 1
-     },
-     {
-      "id": "18129188807024256",
-      "tipo": "FEED",
-      "data": "2026-12-12T12:01-03:00",
-      "titulo": "Cobrar aluno é a parte que quase todo dono de academia empurra para depois. 😬",
-      "link": "https://www.instagram.com/p/Dg2k-DVjEnq/",
-      "curtidas": 4,
-      "comentarios": 0,
-      "reach": 8,
-      "views": 21,
-      "likes": 4,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 5
      },
      {
       "id": "17897154297686527",
@@ -324,6 +316,22 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
+     },
+     {
+      "id": "18174873031475098",
+      "tipo": "FEED",
+      "data": "2026-12-19T12:01-03:00",
+      "titulo": "Cada mensalidade esquecida é dinheiro que sai do seu caixa sem você perceber. 💸",
+      "link": "https://www.instagram.com/p/DhImiGViSO5/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 6,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 3
      }
     ],
     "seguidores_antes": 7,
@@ -366,6 +374,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-19_esquecer-de-cobrar",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122110654521570485/posts/122111721027570485",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -374,7 +390,7 @@
     "feed": 5,
     "reels": 2,
     "story": 7,
-    "facebook": 4,
+    "facebook": 6,
     "erros": 0
    }
   },
@@ -383,18 +399,18 @@
    "nome": "Lucra Studio",
    "instagram": {
     "usuario": "lucrastudio",
-    "seguidores": 46,
-    "posts_total": 12,
+    "seguidores": 47,
+    "posts_total": 13,
     "semana": {
-     "reach": 130,
-     "views": 340,
+     "reach": 136,
+     "views": 348,
      "accounts_engaged": 5,
-     "total_interactions": 13,
-     "likes": 8,
+     "total_interactions": 12,
+     "likes": 7,
      "comments": 2,
      "shares": 3,
      "saves": 0,
-     "profile_views": 80,
+     "profile_views": 84,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -423,8 +439,8 @@
       "link": "https://www.instagram.com/p/DhF-ZLQvLfW/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 31,
-      "views": 50,
+      "reach": 35,
+      "views": 54,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -457,6 +473,22 @@
       "comentarios": 0,
       "reach": 5,
       "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18050044448833131",
+      "tipo": "REELS",
+      "data": "2026-12-18T19:06-03:00",
+      "titulo": "Qual desses você já cometeu? Conta aqui. 👇",
+      "link": "https://www.instagram.com/reel/DhGyUOxy14d/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 4,
+      "views": 9,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -528,38 +560,6 @@
       "total_interactions": 0
      },
      {
-      "id": "18050044448833131",
-      "tipo": "REELS",
-      "data": "2026-12-18T19:06-03:00",
-      "titulo": "Qual desses você já cometeu? Conta aqui. 👇",
-      "link": "https://www.instagram.com/reel/DhGyUOxy14d/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 3,
-      "views": 6,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
-      "id": "17916031782572165",
-      "tipo": "FEED",
-      "data": "2026-12-12T11:31-03:00",
-      "titulo": "Sábado é dia de agenda lotada. 💅",
-      "link": "https://www.instagram.com/p/Dg2hiPamg3A/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 3,
-      "views": 8,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
       "id": "18030151493947727",
       "tipo": "REELS",
       "data": "2026-12-18T20:31-03:00",
@@ -567,8 +567,24 @@
       "link": "https://www.instagram.com/reel/DhG8HEDKaBs/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 1,
-      "views": 1,
+      "reach": 3,
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "17933369004241532",
+      "tipo": "FEED",
+      "data": "2026-12-19T11:31-03:00",
+      "titulo": "Preço bom não é o mais barato da rua. É o que paga tudo e ainda deixa dinheiro para você. ",
+      "link": "https://www.instagram.com/p/DhIjIbENXDL/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 0,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -598,7 +614,7 @@
      "page_post_engagements": 0,
      "page_daily_follows_unique": 0,
      "page_daily_unfollows_unique": 0,
-     "page_media_view": 11
+     "page_media_view": 2
     },
     "posts": [
      {
@@ -640,6 +656,14 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-19_preco-servico",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122098879095587696/posts/122101730085587696",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -647,8 +671,8 @@
    "robo": {
     "feed": 6,
     "reels": 5,
-    "story": 21,
-    "facebook": 14,
+    "story": 22,
+    "facebook": 17,
     "erros": 0
    }
   }
