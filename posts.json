@@ -362,7 +362,15 @@
       "imagens": [
         "midia/2026-12-20_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17925631299305356",
+      "publicado_em": "2026-12-20T12:31:34+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4056310268883209604",
+      "facebook": {
+        "status": "publicado",
+        "id": "2192100261416597",
+        "publicado_em": "2026-12-20T12:31:40+00:00"
+      }
     },
     {
       "id": "2026-12-20_atualizacoes",
