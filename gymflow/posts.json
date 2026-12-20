@@ -298,7 +298,15 @@
       "imagens": [
         "gymflow/midia/2026-12-20_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18000597416849214",
+      "publicado_em": "2026-12-20T12:01:32+00:00",
+      "link": "https://www.instagram.com/stories/appgymflow/4056295141228339631",
+      "facebook": {
+        "status": "publicado",
+        "id": "29547470241538868",
+        "publicado_em": "2026-12-20T12:01:39+00:00"
+      }
     },
     {
       "id": "2026-12-20_checklist-fim-de-ano",
