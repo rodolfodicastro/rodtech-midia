@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-12",
-  "fim": "2026-12-19"
+  "inicio": "2026-12-13",
+  "fim": "2026-12-20"
  },
- "gerado_em": "2026-12-19T22:26-03:00",
+ "gerado_em": "2026-12-20T12:50-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 116,
-    "posts_total": 36,
+    "posts_total": 38,
     "semana": {
-     "reach": 82,
-     "views": 427,
+     "reach": 83,
+     "views": 422,
      "accounts_engaged": 4,
-     "total_interactions": 20,
-     "likes": 12,
+     "total_interactions": 21,
+     "likes": 13,
      "comments": 0,
      "shares": 7,
      "saves": 1,
-     "profile_views": 18,
+     "profile_views": 21,
      "profile_links_taps": 1,
      "follows_and_unfollows": null
     },
@@ -35,8 +35,8 @@
       "link": "https://www.instagram.com/p/DhDj1r_H4lN/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 40,
-      "views": 79,
+      "reach": 41,
+      "views": 80,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -51,8 +51,8 @@
       "link": "https://www.instagram.com/p/Dg-aSuWD7Zx/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 38,
-      "views": 74,
+      "reach": 39,
+      "views": 75,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -67,8 +67,8 @@
       "link": "https://www.instagram.com/p/DhIfqrrG3tC/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 15,
-      "views": 24,
+      "reach": 19,
+      "views": 30,
       "likes": 1,
       "comments": 0,
       "saved": 1,
@@ -83,8 +83,8 @@
       "link": "https://www.instagram.com/p/DhGIqm6pDJ-/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 15,
-      "views": 33,
+      "reach": 16,
+      "views": 35,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -99,8 +99,8 @@
       "link": "https://www.instagram.com/p/DhA_EitncWV/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 14,
-      "views": 39,
+      "reach": 15,
+      "views": 40,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -115,8 +115,8 @@
       "link": "https://www.instagram.com/p/Dg71eaPF2yf/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 9,
-      "views": 29,
+      "reach": 10,
+      "views": 30,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -124,15 +124,15 @@
       "total_interactions": 2
      },
      {
-      "id": "18031150406817830",
+      "id": "18104171966415325",
       "tipo": "FEED",
-      "data": "2026-12-13T11:01-03:00",
-      "titulo": "Seu computador está dando algum desses sinais? 🖥️",
-      "link": "https://www.instagram.com/p/Dg5C5KbDCNi/",
+      "data": "2026-12-20T11:01-03:00",
+      "titulo": "Aquele \"lembrar mais tarde\" do Windows tem um custo. 🔄",
+      "link": "https://www.instagram.com/p/DhLEgdGj58u/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 7,
-      "views": 14,
+      "reach": 3,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -188,6 +188,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-20_atualizacoes",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1198697039774098",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -196,7 +204,7 @@
     "feed": 7,
     "reels": 0,
     "story": 7,
-    "facebook": 6,
+    "facebook": 8,
     "erros": 0
    }
   },
@@ -206,17 +214,17 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 8,
-    "posts_total": 9,
+    "posts_total": 10,
     "semana": {
-     "reach": 68,
-     "views": 232,
-     "accounts_engaged": 4,
-     "total_interactions": 10,
-     "likes": 7,
+     "reach": 71,
+     "views": 223,
+     "accounts_engaged": 2,
+     "total_interactions": 8,
+     "likes": 6,
      "comments": 0,
-     "shares": 3,
+     "shares": 2,
      "saves": 0,
-     "profile_views": 10,
+     "profile_views": 8,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -229,8 +237,8 @@
       "link": "https://www.instagram.com/p/DhImiGViSO5/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 34,
-      "views": 48,
+      "reach": 43,
+      "views": 60,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -268,22 +276,6 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 2
-     },
-     {
-      "id": "18136330726690112",
-      "tipo": "FEED",
-      "data": "2026-12-13T12:01-03:00",
-      "titulo": "Responde aqui nos comentários: quantos alunos ativos você tem hoje? 👇",
-      "link": "https://www.instagram.com/p/Dg5Jw0VjoFT/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 7,
-      "views": 16,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 1
      },
      {
       "id": "17918039073592089",
@@ -327,6 +319,22 @@
       "comentarios": 0,
       "reach": 3,
       "views": 8,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18116023097238218",
+      "tipo": "FEED",
+      "data": "2026-12-20T12:01-03:00",
+      "titulo": "Domingo é um bom dia para olhar a academia com calma. ✅",
+      "link": "https://www.instagram.com/p/DhLLYPDmHj0/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -382,6 +390,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-20_checklist-fim-de-ano",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122110654521570485/posts/122112102783570485",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -390,7 +406,7 @@
     "feed": 5,
     "reels": 2,
     "story": 7,
-    "facebook": 6,
+    "facebook": 8,
     "erros": 0
    }
   },
@@ -402,15 +418,15 @@
     "seguidores": 48,
     "posts_total": 13,
     "semana": {
-     "reach": 140,
-     "views": 394,
+     "reach": 141,
+     "views": 401,
      "accounts_engaged": 5,
      "total_interactions": 12,
      "likes": 7,
      "comments": 2,
      "shares": 3,
      "saves": 0,
-     "profile_views": 92,
+     "profile_views": 99,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -520,7 +536,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 4,
-      "views": 10,
+      "views": 14,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -553,22 +569,6 @@
       "comentarios": 0,
       "reach": 4,
       "views": 11,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
-      "id": "18134042089907824",
-      "tipo": "FEED",
-      "data": "2026-12-13T11:31-03:00",
-      "titulo": "Trazer de volta quem já conhece o seu trabalho é bem mais fácil do que conquistar uma clie",
-      "link": "https://www.instagram.com/p/Dg5GVidDKKU/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 4,
-      "views": 8,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -669,10 +669,10 @@
     "seguidores_antes": 0
    },
    "robo": {
-    "feed": 6,
+    "feed": 5,
     "reels": 5,
     "story": 22,
-    "facebook": 18,
+    "facebook": 19,
     "erros": 1
    }
   }
