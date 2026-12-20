@@ -37,35 +37,184 @@
   "n07",
   "zawszepiekna.eu"
  ],
- "atualizado_em": "2026-12-20T12:18-03:00",
+ "atualizado_em": "2026-12-20T16:23-03:00",
  "ultima_execucao": {
   "hashtags": [
    "unhasrecife",
-   "esteticarecife",
-   "cabeleireirarecife",
-   "maquiadorarecife",
-   "micropigmentacaorecife",
-   "depilacaorecife",
-   "podologiarecife"
+   "extensaodeciliosrecife",
+   "salaodebelezarecife",
+   "esteticistarecife",
+   "sobrancelharecife",
+   "limpezadepelerecife",
+   "massoterapiarecife"
   ],
   "fixas": [
    "unhasrecife"
   ],
   "posts_por_tag": {
-   "esteticarecife": 2,
-   "maquiadorarecife": 8,
    "unhasrecife": 8,
-   "cabeleireirarecife": 7,
-   "micropigmentacaorecife": 1
+   "salaodebelezarecife": 3,
+   "massoterapiarecife": 3,
+   "limpezadepelerecife": 1
   },
   "autores": 0,
-  "candidatos": 0,
+  "candidatos": 2,
   "consultados": 0,
   "novos": 0,
   "posts": 200,
   "avisos": []
  },
  "posts": [
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhLfg2VDiFe/",
+   "legenda": "Rosa clarinho com ponta dourada e estrelinha ✨\nDelicada e com um brilho lindo, do jeitinho que a gente ama 💅\n#unhasdegel #unhasrecife #jiquia\n✨ Até aqui me ajudou o Senhor",
+   "quando": "2026-12-20T17:57:48+0000",
+   "curtidas": 3,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "salaodebelezarecife",
+   "link": "https://www.instagram.com/reel/DhLeBXMBsA2/",
+   "legenda": "Morena iluminada dos sonhos ✨ Pontos de luz dourados, movimento e aquele sorriso de quem se olhou no espelho e amou. É assim que a gente trabalha: naturalidade, saúde dos fios e você se sentindo linda. Agende seu horário",
+   "quando": "2026-12-20T17:45:05+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhLXyCVDumR/",
+   "legenda": "As suas unhas merecem um final de ano em dia! 🎄✅🥰\n\nNo espaço Vanessa Feitosa as suas unhas em gel ganham vida. Em diversos formatos e moldes, você encontra beleza em suas mãos! \n\nAgende já o seu horário no link da bio! \n",
+   "quando": "2026-12-20T16:50:09+0000",
+   "curtidas": 9,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhLV9sfJPCs/",
+   "legenda": "Prontas para brilhar nas festas de fim de ano! 🥂 \n\n📍Boa Vista – Av. Conde da Boa Vista, 1084\n📍Manoel Borba – Nº 694, Loja 0005\n\n📲 Agende seu horário:\n(81) 98822-2648 | (81) 98888-6226\n\n#unhasrecife #unhas #unhasdegel #un",
+   "quando": "2026-12-20T16:34:49+0000",
+   "curtidas": 43,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhLRCNiJgxs/",
+   "legenda": "​✨ Aquela dose de brilho sutil que faz toda a diferença! ✨\n​Tem unhas que a gente não consegue parar de admirar. Essa lindeza traz uma base nude translúcida com encapsulado de glitter e partículas furta-cor nas pontas: d",
+   "quando": "2026-12-20T15:51:15+0000",
+   "curtidas": 6,
+   "comentarios": 3,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhLCXv7yWxF/",
+   "legenda": "✨\n.\n.\n.\n.\n.\n.\n #unhadegel  #moldef1  #unhasrecife #aguafria #recife",
+   "quando": "2026-12-20T13:43:26+0000",
+   "curtidas": 9,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": false
+  },
+  {
+   "tag": "massoterapiarecife",
+   "link": "https://www.instagram.com/reel/DhLAV9xpSoi/",
+   "legenda": "Você acha que a ventosa sozinha resolve o problema? Você está enganada!\nO resultado de um tratamento não depende apenas da ferramenta utilizada, mas da avaliação, da técnica e do método aplicado.\nColocar ventosas é uma c",
+   "quando": "2026-12-20T13:25:05+0000",
+   "curtidas": 13,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/reel/DhK8l-GsZQZ/",
+   "legenda": "Para entrar no clima natalino com muito charme! ❤️\n\nUnhasDeNatal #UnhasVermelhas #UnhasEmGel #NailDesignerRecife #UnhasRecife #EsmalteriaRecife ManicureRecife NailArtBrasil UnhasDecoradas RecifePE BelezaRecife AgendaDeDe",
+   "quando": "2026-12-20T12:54:10+0000",
+   "curtidas": 4,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": false
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/reel/DhK6vlNvKuw/",
+   "legenda": "Um clássico que nunca perde seu encanto. 🤍✨\n#Francesinha #NailDesigner #UnhasDelicadas #UnhasRecife",
+   "quando": "2026-12-20T12:36:46+0000",
+   "curtidas": 8,
+   "comentarios": 3,
+   "tipo": "VIDEO",
+   "novo": false
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/reel/DhDqTNOJZWu/",
+   "legenda": "Ainda não escolheu a unha do Natal e do Ano Novo? Anota essas 3 cores para arrasar nas festas ✨\n1. Vermelho cereja ou borgonha — o clássico elegante, que combina com tudo.\n2. Branco leitoso ou perolado — leve, sofisticad",
+   "quando": "2026-12-20T12:00:04+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": false
+  },
+  {
+   "tag": "limpezadepelerecife",
+   "link": "https://www.instagram.com/p/DhKwnIACcFA/",
+   "legenda": "Pele sensível também pode fazer limpeza de pele? ✨ Pode, com avaliação antes, toque leve, produtos suaves e respeitando os limites da sua pele. Depois, hidratação e protetor solar.\n\nMe conta: sua pele é sensível? 👇\n\nRese",
+   "quando": "2026-12-20T11:07:57+0000",
+   "curtidas": 6,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "salaodebelezarecife",
+   "link": "https://www.instagram.com/reel/DhJhsquiMb-/",
+   "legenda": "3 anos de Ana Cláudia Studio, BRINDA AÊ!! 🎉 🥂🩷✨\n\n#salaodebelezarecife #momentosincríveis #aniversariodosalao #candeias #beleza",
+   "quando": "2026-12-19T23:42:10+0000",
+   "curtidas": 89,
+   "comentarios": 28,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "massoterapiarecife",
+   "link": "https://www.instagram.com/reel/DhJV7YkttlC/",
+   "legenda": "Ame-se. Priorize-se. Permita-se viver o cuidado que você merece!\n\nNo Espaço Rogéria Araujo, oferecemos duas experiências exclusivas de autocuidado:\n\nNo nosso espaço: um ambiente acolhedor, pensado para proporcionar relax",
+   "quando": "2026-12-19T21:56:57+0000",
+   "curtidas": 6,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "salaodebelezarecife",
+   "link": "https://www.instagram.com/reel/DhJQFhiMZxw/",
+   "legenda": "Nossa morena iluminada ✨\n.\n.\n.\n.\n.\n#salaodebelezarecife #cabeleireirarecife #mechasrecife #ipsep #salaodebeleza",
+   "quando": "2026-12-19T21:05:47+0000",
+   "curtidas": null,
+   "comentarios": 2,
+   "tipo": "VIDEO",
+   "novo": false
+  },
+  {
+   "tag": "massoterapiarecife",
+   "link": "https://www.instagram.com/reel/DhJE0q-ognM/",
+   "legenda": "✨ Reserve um momento para cuidar de você!\n\nA correria do dia a dia também merece uma pausa. Uma sessão de massagem pode proporcionar relaxamento, conforto e uma experiência especial de autocuidado.\n\n📍 Atendimento em Reci",
+   "quando": "2026-12-19T19:28:03+0000",
+   "curtidas": 4,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
   {
    "tag": "esteticarecife",
    "link": "https://www.instagram.com/reel/DhLLR7DtRg2/",
@@ -87,32 +236,12 @@
    "novo": true
   },
   {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhLCXv7yWxF/",
-   "legenda": "✨\n.\n.\n.\n.\n.\n.\n #unhadegel  #moldef1  #unhasrecife #aguafria #recife",
-   "quando": "2026-12-20T13:43:26+0000",
-   "curtidas": 5,
-   "comentarios": 0,
-   "tipo": "IMAGE",
-   "novo": true
-  },
-  {
    "tag": "cabeleireirarecife",
    "link": "https://www.instagram.com/reel/DhK9gxKh0O_/",
    "legenda": "Saiu um loirão daqueles por aqui! \n\nUma iluminação marcante, cheia de brilho e personalidade. Cada detalhe pensado para valorizar ainda mais a beleza da cliente.\n\nE aí, quem também é apaixonada por um loiro assim? 😍\n\nAge",
    "quando": "2026-12-20T13:00:04+0000",
    "curtidas": 30,
    "comentarios": 7,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/reel/DhK8l-GsZQZ/",
-   "legenda": "Para entrar no clima natalino com muito charme! ❤️\n\nUnhasDeNatal #UnhasVermelhas #UnhasEmGel #NailDesignerRecife #UnhasRecife #EsmalteriaRecife ManicureRecife NailArtBrasil UnhasDecoradas RecifePE BelezaRecife AgendaDeDe",
-   "quando": "2026-12-20T12:54:10+0000",
-   "curtidas": 4,
-   "comentarios": 0,
    "tipo": "VIDEO",
    "novo": true
   },
@@ -127,16 +256,6 @@
    "novo": true
   },
   {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/reel/DhK6vlNvKuw/",
-   "legenda": "Um clássico que nunca perde seu encanto. 🤍✨\n#Francesinha #NailDesigner #UnhasDelicadas #UnhasRecife",
-   "quando": "2026-12-20T12:36:46+0000",
-   "curtidas": 7,
-   "comentarios": 2,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
    "tag": "maquiadorarecife",
    "link": "https://www.instagram.com/p/DhK5QHVIFNd/",
    "legenda": "Tatiana, para seu jantar de noivado 🤍\ntatiana_adelino\n.\n.\n.\n#maquiadoraprofissinal #beauty #noivasrecife #maquiadorarecife",
@@ -144,16 +263,6 @@
    "curtidas": null,
    "comentarios": 0,
    "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/reel/DhDqTNOJZWu/",
-   "legenda": "Ainda não escolheu a unha do Natal e do Ano Novo? Anota essas 3 cores para arrasar nas festas ✨\n1. Vermelho cereja ou borgonha — o clássico elegante, que combina com tudo.\n2. Branco leitoso ou perolado — leve, sofisticad",
-   "quando": "2026-12-20T12:00:04+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "VIDEO",
    "novo": true
   },
   {
@@ -283,16 +392,6 @@
    "quando": "2026-12-19T21:10:24+0000",
    "curtidas": 3,
    "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "cabeleireirarecife",
-   "link": "https://www.instagram.com/reel/DhJQFhiMZxw/",
-   "legenda": "Nossa morena iluminada ✨\n.\n.\n.\n.\n.\n#salaodebelezarecife #cabeleireirarecife #mechasrecife #ipsep #salaodebeleza",
-   "quando": "2026-12-19T21:05:47+0000",
-   "curtidas": null,
-   "comentarios": 2,
    "tipo": "VIDEO",
    "novo": true
   },
@@ -1965,106 +2064,6 @@
    "comentarios": 0,
    "tipo": "VIDEO",
    "novo": true
-  },
-  {
-   "tag": "esteticista",
-   "link": "https://www.instagram.com/reel/DhGFbLRq0Ky/",
-   "legenda": "A gente não promete milagre, entrega cuidado, técnica e resultado! 🤌🏻✨🩷\n\n#LimpezaDePele #EsteticaFacial #trendig #SkinCare #Esteticista",
-   "quando": "2026-12-18T15:37:40+0000",
-   "curtidas": null,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "depilacao",
-   "link": "https://www.instagram.com/reel/DhGE-G2RQQg/",
-   "legenda": "mostrando com mais detalhes para vocês já que pediram muito no direct 💖\n \n#innza #depiladordeled #depilacao #cuidados #girlsspaday",
-   "quando": "2026-12-18T15:36:56+0000",
-   "curtidas": 286,
-   "comentarios": 17,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "depilacao",
-   "link": "https://www.instagram.com/p/DhGFreVDPUU/",
-   "legenda": "#publi Depilação prática e sem dor, num aparelho só! ✨\n\nEsse depilador 4 em 1 tem cabeças trocáveis para rosto, axila, corpo, sobrancelha e nariz/orelhas. Recarregável via USB, sem fio e sem lâmina descartável.\n\nDepilado",
-   "quando": "2026-12-18T15:35:49+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "maquiadora",
-   "link": "https://www.instagram.com/reel/DhGFXu4g86K/",
-   "legenda": "Uma beleza leve, elegante e cheia de personalidade para um dia inesquecível. 🤍 Foi um prazer fazer parte desse momento tão especial! ✨\n\n#maquiadora #explorar #viral #campomaior #fy",
-   "quando": "2026-12-18T15:34:21+0000",
-   "curtidas": null,
-   "comentarios": 1,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "esteticista",
-   "link": "https://www.instagram.com/reel/DhGD1knRjZE/",
-   "legenda": "Por favor, parem... 😂🎄\nOs elfos que lutem, porque eu fico aqui em Itaparica cuidando de vocês! ✨\n\nAgenda de Natal aberta  com poucos horários disponíveis \n Garante seu horário pelo link da bio.\n\n📍 Rod. do Sol, 980 – Loja",
-   "quando": "2026-12-18T15:34:20+0000",
-   "curtidas": 2,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "maquiadora",
-   "link": "https://www.instagram.com/reel/DhGFT5NRLdn/",
-   "legenda": "Pra mim, a beleza da noiva começa bem antes da maquiagem.\nComeça em entender o que ela sonhou, o que deixa ela segura e o que faz ela se reconhecer no espelho. Depois disso, é só cuidar de cada detalhe com carinho, sem p",
-   "quando": "2026-12-18T15:34:17+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "maquiadora",
-   "link": "https://www.instagram.com/reel/DhGFR6NBlZ7/",
-   "legenda": "Mais coisinhas chegando e eu já tô ansiosa para arrumar tudo na maleta com vocês!! Se está gostando, me segue para não perder nenhum unboxing 💖\n\n#fypシ❤️💞❤️ #maquiagem #makeup #maquiadora #unboxing",
-   "quando": "2026-12-18T15:34:14+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "maquiadora",
-   "link": "https://www.instagram.com/reel/DhGFAKzAhUd/",
-   "legenda": "Antes e depois bem chique ✨💄\nAgora me conta nos comentários: vocês preferem make leve ou make marcada? 👇🤍\n\n#antesedepois #maquiagemchique #makeup #makeperfeita #maquiadora",
-   "quando": "2026-12-18T15:31:50+0000",
-   "curtidas": null,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "maquiadora",
-   "link": "https://www.instagram.com/reel/DhGE_UJtwmQ/",
-   "legenda": "EU AMOOOO🩷🦋🌷\n\n#itauna #produção #cilios #extensãodecílios #maquiadora",
-   "quando": "2026-12-18T15:31:13+0000",
-   "curtidas": null,
-   "comentarios": 3,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "esteticista",
-   "link": "https://www.instagram.com/reel/DhGFEGmEWpm/",
-   "legenda": "Pacote de sessões sem perder a conta\n\nEm pacotes de sessões, anote quantas foram combinadas, marque cada uma que acontece e confira quantas restam. A cliente também agradece quando o controle é claro.\n\nVeja como o Luminy",
-   "quando": "2026-12-18T15:30:51+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
   }
  ],
  "desempenho_tags": {
@@ -2092,6 +2091,12 @@
    "taxa": 0.2,
    "fixa": false
   },
+  "maquiadorarecife": {
+   "seguidos": 1,
+   "voltaram": 0,
+   "taxa": 0.25,
+   "fixa": false
+  },
   "sobrancelharecife": {
    "seguidos": 1,
    "voltaram": 0,
@@ -2117,9 +2122,9 @@
    "fixa": false
   },
   "unhasrecife": {
-   "seguidos": 16,
+   "seguidos": 18,
    "voltaram": 0,
-   "taxa": 0.053,
+   "taxa": 0.048,
    "fixa": true
   }
  }
