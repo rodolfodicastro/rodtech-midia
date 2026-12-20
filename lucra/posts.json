@@ -653,7 +653,8 @@
       "imagens": [
         "lucra/midia/2026-12-19_story-noite.jpg"
       ],
-      "status": "pendente"
+      "status": "erro",
+      "erro": "Graph API 400 em 17841450899685570/media_publish: Não foi possível encontrar a mídia com 18.035.594.348.696.657."
     },
     {
       "id": "2026-12-20_story",
