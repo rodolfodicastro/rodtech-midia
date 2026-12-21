@@ -334,7 +334,15 @@
       "imagens": [
         "gymflow/midia/2026-12-21_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18094828373271989",
+      "publicado_em": "2026-12-21T12:01:26+00:00",
+      "link": "https://www.instagram.com/stories/appgymflow/4057019886550453767",
+      "facebook": {
+        "status": "publicado",
+        "id": "1526185332693082",
+        "publicado_em": "2026-12-21T12:01:32+00:00"
+      }
     },
     {
       "id": "2026-12-21_planilha-x-gymflow",
