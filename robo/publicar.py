@@ -87,6 +87,30 @@ def esperar_container(cid, limite=600):
     raise RuntimeError(f"Tempo esgotado processando a mídia {cid}")
 
 
+PASSAGEIROS = ("encontrar a mídia", "not found", "could not be found", "unexpected error", "please retry",
+               "tente novamente", "try again", "temporarily", "timed out", "timeout", "processingfailed",
+               "graph api 500", "graph api 502", "graph api 503", "connection", "2207027", "2207001")
+MAX_TENTATIVAS = 3
+CONTA = os.path.basename(os.path.dirname(os.path.abspath(POSTS_JSON))) or "conta"
+NOMES = {"lucra": "Lucra", "gymflow": "GymFlow", "rodtech": "Rodtech"}
+AVISOS = os.environ.get("AVISOS_ARQUIVO", "/tmp/avisos_robo.jsonl")
+
+
+def erro_passageiro(msg):
+    m = msg.lower()
+    return any(p in m for p in PASSAGEIROS)
+
+
+def anotar_aviso(**dados):
+    """Guarda o que aconteceu para o passo "Avisos" do workflow mandar um aviso claro no celular."""
+    dados["conta"] = NOMES.get(CONTA, CONTA)
+    try:
+        with open(AVISOS, "a", encoding="utf-8") as f:
+            f.write(json.dumps(dados, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+
+
 def url_imagem(nome):
     return nome if nome.startswith("http") else BASE_IMG + urllib.parse.quote(nome)
 
@@ -208,8 +232,17 @@ def publicar(post):
             )
             esperar_container(c["id"])
             criacao = c["id"]
-    pub = api("POST", f"{IG_USER}/media_publish", {"creation_id": criacao})
-    return pub["id"]
+    # A Meta às vezes responde "não foi possível encontrar a mídia" logo após o container ficar pronto:
+    # espera e tenta de novo antes de desistir.
+    for tentativa in range(1, 4):
+        try:
+            pub = api("POST", f"{IG_USER}/media_publish", {"creation_id": criacao})
+            return pub["id"]
+        except RuntimeError as e:
+            if tentativa == 3 or not erro_passageiro(str(e)):
+                raise
+            log(f"  publicação recusada ({e}); nova tentativa em 30 s")
+            time.sleep(30)
 
 
 def buscar_link(media_id):
@@ -278,6 +311,7 @@ def main():
         log(f"Token OK. Conta: @{conta.get('username')}")
     except Exception as e:  # noqa: BLE001
         log(f"TOKEN COM PROBLEMA, nada publicado: {e}")
+        anotar_aviso(evento="token", erro=str(e)[:160])
         return 1
 
     # Completa o link dos posts já publicados que ainda não têm (poucos por execução).
@@ -299,6 +333,7 @@ def main():
             p["status"] = "atrasado"
             p["erro"] = f"Hora passou há mais de {ATRASO_MAXIMO}; não publicado automaticamente."
             log(f"ATRASADO  {p['id']}")
+            anotar_aviso(evento="atrasado", id=p["id"], tipo=p.get("tipo", "feed"), hora=p["data_hora"])
             salvar(dados)
             falhas += 1
             continue
@@ -306,11 +341,23 @@ def main():
         try:
             media_id = publicar(p)
         except Exception as e:  # noqa: BLE001
-            p["status"] = "erro"
+            p["tentativas"] = p.get("tentativas", 0) + 1
             p["erro"] = str(e)
-            log(f"ERRO  {p['id']}: {e}")
-            falhas += 1
+            tenta_de_novo = erro_passageiro(str(e)) and p["tentativas"] < MAX_TENTATIVAS
+            if tenta_de_novo:
+                p["status"] = "pendente"  # a próxima rodada (15 min) tenta de novo sozinha
+                log(f"FALHOU (tentativa {p['tentativas']}), tento de novo na próxima rodada: {p['id']}: {e}")
+            else:
+                p["status"] = "erro"
+                log(f"ERRO  {p['id']}: {e}")
+                falhas += 1
+            anotar_aviso(evento="falha", id=p["id"], tipo=p.get("tipo", "feed"), hora=p["data_hora"],
+                         erro=str(e)[:160], tentativa=p["tentativas"], vai_tentar=tenta_de_novo)
         else:
+            if p.get("tentativas"):
+                anotar_aviso(evento="resolvido", id=p["id"], tipo=p.get("tipo", "feed"), hora=p["data_hora"],
+                             tentativa=p["tentativas"] + 1)
+                p.pop("tentativas", None)
             p["status"] = "publicado"
             p["media_id"] = media_id
             p["publicado_em"] = datetime.now(timezone.utc).isoformat(timespec="seconds")

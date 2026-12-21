@@ -24,7 +24,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # o GitHub às vezes cai por alguns segundos no download do repositório: tenta de novo antes de desistir
       - uses: actions/checkout@v5
+        id: baixar
+        continue-on-error: true
+      - name: Esperar o GitHub voltar
+        if: steps.baixar.outcome == 'failure'
+        run: sleep 45
+      - uses: actions/checkout@v5
+        if: steps.baixar.outcome == 'failure'
 
       - name: Robô Rodtech (@rodtech.ti)
         id: rodtech
@@ -89,9 +97,6 @@ jobs:
             for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
           fi
 
-      - name: Avisar falha
-        if: steps.rodtech.outcome == 'failure' || steps.gymflow.outcome == 'failure' || steps.lucra.outcome == 'failure'
-        run: |
-          echo "Rodtech: ${{ steps.rodtech.outcome }} | GymFlow: ${{ steps.gymflow.outcome }} | Lucra: ${{ steps.lucra.outcome }}"
-          python3 robo/avisar.py "Robô com problema" "Rodtech: ${{ steps.rodtech.outcome }} · GymFlow: ${{ steps.gymflow.outcome }} · Lucra: ${{ steps.lucra.outcome }}. Toque para ver." "/calendario"
-          exit 1
+      - name: Avisos
+        if: always() && steps.rodtech.outcome != 'skipped'
+        run: python3 robo/avisos_resumo.py "${{ steps.rodtech.outcome }}" "${{ steps.gymflow.outcome }}" "${{ steps.lucra.outcome }}"
