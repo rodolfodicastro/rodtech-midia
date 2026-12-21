@@ -760,7 +760,15 @@
       "imagens": [
         "lucra/midia/2026-12-21_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18139738699802372",
+      "publicado_em": "2026-12-21T11:31:24+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4057004787529530360",
+      "facebook": {
+        "status": "publicado",
+        "id": "1622926514236022",
+        "publicado_em": "2026-12-21T11:31:30+00:00"
+      }
     },
     {
       "id": "2026-12-21_link-na-bio",
