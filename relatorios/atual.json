@@ -4,7 +4,7 @@
   "inicio": "2026-12-13",
   "fim": "2026-12-20"
  },
- "gerado_em": "2026-12-20T12:50-03:00",
+ "gerado_em": "2026-12-20T22:33-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 116,
-    "posts_total": 38,
+    "posts_total": 39,
     "semana": {
-     "reach": 83,
-     "views": 422,
-     "accounts_engaged": 4,
-     "total_interactions": 21,
-     "likes": 13,
+     "reach": 88,
+     "views": 719,
+     "accounts_engaged": 19,
+     "total_interactions": 38,
+     "likes": 29,
      "comments": 0,
-     "shares": 7,
+     "shares": 8,
      "saves": 1,
-     "profile_views": 21,
+     "profile_views": 30,
      "profile_links_taps": 1,
      "follows_and_unfollows": null
     },
@@ -67,7 +67,7 @@
       "link": "https://www.instagram.com/p/DhIfqrrG3tC/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 19,
+      "reach": 20,
       "views": 30,
       "likes": 1,
       "comments": 0,
@@ -131,8 +131,8 @@
       "link": "https://www.instagram.com/p/DhLEgdGj58u/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 3,
-      "views": 7,
+      "reach": 8,
+      "views": 17,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -217,14 +217,14 @@
     "posts_total": 10,
     "semana": {
      "reach": 71,
-     "views": 223,
+     "views": 227,
      "accounts_engaged": 2,
      "total_interactions": 8,
      "likes": 6,
      "comments": 0,
      "shares": 2,
      "saves": 0,
-     "profile_views": 8,
+     "profile_views": 10,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -237,8 +237,8 @@
       "link": "https://www.instagram.com/p/DhImiGViSO5/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 43,
-      "views": 60,
+      "reach": 44,
+      "views": 61,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -333,8 +333,8 @@
       "link": "https://www.instagram.com/p/DhLLYPDmHj0/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 1,
-      "views": 2,
+      "reach": 2,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -416,17 +416,17 @@
    "instagram": {
     "usuario": "lucrastudio",
     "seguidores": 48,
-    "posts_total": 13,
+    "posts_total": 15,
     "semana": {
-     "reach": 141,
-     "views": 401,
+     "reach": 143,
+     "views": 427,
      "accounts_engaged": 5,
      "total_interactions": 12,
      "likes": 7,
      "comments": 2,
      "shares": 3,
      "saves": 0,
-     "profile_views": 99,
+     "profile_views": 102,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -496,6 +496,22 @@
       "total_interactions": 0
      },
      {
+      "id": "18028234490716307",
+      "tipo": "FEED",
+      "data": "2026-12-18T13:31-03:00",
+      "titulo": "Novidade que a gente estava querendo te contar faz tempo: agora o Lucra Studio é grátis po",
+      "link": "https://www.instagram.com/p/DhGMGufhCqx/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 5,
+      "views": 14,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2
+     },
+     {
       "id": "18113810264250505",
       "tipo": "REELS",
       "data": "2026-12-17T20:32-03:00",
@@ -504,6 +520,22 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 5,
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "17919214647481903",
+      "tipo": "REELS",
+      "data": "2026-12-20T19:03-03:00",
+      "titulo": "Cinco minutos no domingo evitam o susto no fim do mês. ☕",
+      "link": "https://www.instagram.com/reel/DhL7jAaBjRI/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 4,
       "views": 5,
       "likes": 0,
       "comments": 0,
@@ -526,22 +558,6 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
-     },
-     {
-      "id": "18028234490716307",
-      "tipo": "FEED",
-      "data": "2026-12-18T13:31-03:00",
-      "titulo": "Novidade que a gente estava querendo te contar faz tempo: agora o Lucra Studio é grátis po",
-      "link": "https://www.instagram.com/p/DhGMGufhCqx/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 4,
-      "views": 14,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 2
      },
      {
       "id": "17934506028426375",
@@ -574,6 +590,22 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
+     },
+     {
+      "id": "17960277219035702",
+      "tipo": "REELS",
+      "data": "2026-12-20T19:06-03:00",
+      "titulo": "Cinco minutos no domingo evitam o susto no fim do mês. ☕",
+      "link": "https://www.instagram.com/reel/DhL77CPlIOI/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 9,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1
      },
      {
       "id": "17933369004241532",
@@ -664,15 +696,23 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-20_reels-domingo",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
      }
     ],
     "seguidores_antes": 0
    },
    "robo": {
     "feed": 5,
-    "reels": 5,
-    "story": 22,
-    "facebook": 19,
+    "reels": 6,
+    "story": 24,
+    "facebook": 23,
     "erros": 1
    }
   }
@@ -681,7 +721,8 @@
   "GymFlow FB post 122111052819570485: Facebook 400 em 122111052819570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122100011283587696: Facebook 400 em 122100011283587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122100990555587696: Facebook 400 em 122100990555587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122101045929587696: Facebook 400 em 122101045929587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
+  "Lucra Studio FB post 122101045929587696: Facebook 400 em 122101045929587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+  "Lucra Studio FB post 122103146865587696: Facebook 400 em 122103146865587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
  ],
  "comparado_com": {
   "inicio": "2026-12-09",
