@@ -1,28 +1,28 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-14",
-  "fim": "2026-12-21"
+  "inicio": "2026-12-15",
+  "fim": "2026-12-22"
  },
- "gerado_em": "2026-12-21T17:21-03:00",
+ "gerado_em": "2026-12-22T00:30-03:00",
  "contas": [
   {
    "chave": "rodtech",
    "nome": "Rodtech",
    "instagram": {
     "usuario": "rodtech.ti",
-    "seguidores": 116,
+    "seguidores": 117,
     "posts_total": 41,
     "semana": {
-     "reach": 88,
-     "views": 834,
-     "accounts_engaged": 26,
-     "total_interactions": 44,
-     "likes": 34,
+     "reach": 92,
+     "views": 894,
+     "accounts_engaged": 27,
+     "total_interactions": 45,
+     "likes": 35,
      "comments": 0,
      "shares": 9,
      "saves": 1,
-     "profile_views": 29,
+     "profile_views": 33,
      "profile_links_taps": 1,
      "follows_and_unfollows": null
     },
@@ -115,8 +115,8 @@
       "link": "https://www.instagram.com/p/DhLEgdGj58u/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 9,
-      "views": 18,
+      "reach": 10,
+      "views": 21,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -131,8 +131,8 @@
       "link": "https://www.instagram.com/p/DhN2_ReD5DQ/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 4,
-      "views": 8,
+      "reach": 6,
+      "views": 10,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -225,7 +225,7 @@
     "posts_total": 11,
     "semana": {
      "reach": 57,
-     "views": 207,
+     "views": 209,
      "accounts_engaged": 2,
      "total_interactions": 7,
      "likes": 5,
@@ -326,7 +326,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 2,
-      "views": 18,
+      "views": 19,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -431,11 +431,11 @@
    "nome": "Lucra Studio",
    "instagram": {
     "usuario": "lucrastudio",
-    "seguidores": 48,
-    "posts_total": 16,
+    "seguidores": 50,
+    "posts_total": 17,
     "semana": {
-     "reach": 161,
-     "views": 464,
+     "reach": 175,
+     "views": 493,
      "accounts_engaged": 6,
      "total_interactions": 9,
      "likes": 4,
@@ -487,8 +487,8 @@
       "link": "https://www.instagram.com/reel/DhL77CPlIOI/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 15,
-      "views": 23,
+      "reach": 22,
+      "views": 30,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -503,8 +503,8 @@
       "link": "https://www.instagram.com/reel/DhL7jAaBjRI/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 8,
-      "views": 10,
+      "reach": 15,
+      "views": 18,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -592,15 +592,15 @@
       "total_interactions": 0
      },
      {
-      "id": "17934506028426375",
+      "id": "18456460567135510",
       "tipo": "REELS",
-      "data": "2026-12-14T19:01-03:00",
-      "titulo": "Cobrar bem é o primeiro passo. Saber quanto sobra é o segundo. 💜",
-      "link": "https://www.instagram.com/reel/Dg8eoOmAlL8/",
+      "data": "2026-12-21T20:02-03:00",
+      "titulo": "Testar antes de pagar. Do jeito que deveria ser. 💜",
+      "link": "https://www.instagram.com/reel/DhOnFpNPMRw/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 4,
-      "views": 6,
+      "reach": 2,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -632,7 +632,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 1,
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -728,6 +728,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-21_c30-reels-pov",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
      }
     ],
     "seguidores_antes": 0
@@ -736,7 +744,7 @@
     "feed": 5,
     "reels": 6,
     "story": 25,
-    "facebook": 27,
+    "facebook": 29,
     "erros": 0
    }
   }
@@ -746,7 +754,8 @@
   "Lucra Studio FB post 122100011283587696: Facebook 400 em 122100011283587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122100990555587696: Facebook 400 em 122100990555587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122101045929587696: Facebook 400 em 122101045929587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122103146865587696: Facebook 400 em 122103146865587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
+  "Lucra Studio FB post 122103146865587696: Facebook 400 em 122103146865587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+  "Lucra Studio FB post 122104130973587696: Facebook 400 em 122104130973587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
  ],
  "comparado_com": {
   "inicio": "2026-12-14",
