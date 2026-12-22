@@ -1,33 +1,33 @@
 {
- "gerado_em": "2026-12-22T00:31-03:00",
+ "gerado_em": "2026-12-22T14:42-03:00",
  "contas": {
   "rodtech": {
-   "posts_com_numeros": 9,
+   "posts_com_numeros": 10,
    "horario": {
     "turno": "tarde",
-    "turno_ganho": 20,
+    "turno_ganho": 25,
     "dia": "sexta",
-    "dia_ganho": -29,
+    "dia_ganho": -25,
     "pior_turno": "manhã",
-    "media_alcance": 18
+    "media_alcance": 17
    },
    "campeoes": [],
    "fila_ate": "2027-03-31",
-   "fila_dias": 99
+   "fila_dias": 98
   },
   "gymflow": {
-   "posts_com_numeros": 9,
+   "posts_com_numeros": 10,
    "horario": {
     "turno": "tarde",
-    "turno_ganho": 22,
+    "turno_ganho": 16,
     "dia": "sábado",
-    "dia_ganho": 84,
+    "dia_ganho": 100,
     "pior_turno": "noite",
-    "media_alcance": 14
+    "media_alcance": 13
    },
    "campeoes": [],
    "fila_ate": "2027-03-31",
-   "fila_dias": 99
+   "fila_dias": 98
   },
   "lucra": {
    "posts_com_numeros": 13,
@@ -41,7 +41,7 @@
    },
    "campeoes": [],
    "fila_ate": "2027-03-31",
-   "fila_dias": 99
+   "fila_dias": 98
   }
  },
  "avisos": {

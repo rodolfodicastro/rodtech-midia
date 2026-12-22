@@ -4,7 +4,7 @@
   "inicio": "2026-12-15",
   "fim": "2026-12-22"
  },
- "gerado_em": "2026-12-22T00:30-03:00",
+ "gerado_em": "2026-12-22T14:41-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 117,
-    "posts_total": 41,
+    "posts_total": 42,
     "semana": {
      "reach": 92,
-     "views": 894,
-     "accounts_engaged": 27,
+     "views": 939,
+     "accounts_engaged": 28,
      "total_interactions": 45,
      "likes": 35,
      "comments": 0,
      "shares": 9,
      "saves": 1,
-     "profile_views": 33,
+     "profile_views": 31,
      "profile_links_taps": 1,
      "follows_and_unfollows": null
     },
@@ -42,22 +42,6 @@
       "saved": 0,
       "shares": 1,
       "total_interactions": 2
-     },
-     {
-      "id": "18148717387591229",
-      "tipo": "FEED",
-      "data": "2026-12-15T13:02-03:00",
-      "titulo": "2027 começa com a Reforma Tributária valendo na prática 🧾",
-      "link": "https://www.instagram.com/p/Dg-aSuWD7Zx/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 39,
-      "views": 75,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 1
      },
      {
       "id": "18119350733125163",
@@ -131,8 +115,24 @@
       "link": "https://www.instagram.com/p/DhN2_ReD5DQ/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 6,
-      "views": 10,
+      "reach": 7,
+      "views": 11,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18111284225201648",
+      "tipo": "FEED",
+      "data": "2026-12-22T13:01-03:00",
+      "titulo": "Computador lento nem sempre precisa ser trocado. Veja as 4 causas mais comuns 👉",
+      "link": "https://www.instagram.com/p/DhQb1oAGoo7/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 5,
+      "views": 23,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -204,6 +204,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-22_computador-lento",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1200998399543962",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -212,7 +220,7 @@
     "feed": 7,
     "reels": 0,
     "story": 7,
-    "facebook": 10,
+    "facebook": 12,
     "erros": 0
    }
   },
@@ -225,14 +233,14 @@
     "posts_total": 11,
     "semana": {
      "reach": 57,
-     "views": 209,
-     "accounts_engaged": 2,
+     "views": 211,
+     "accounts_engaged": 3,
      "total_interactions": 7,
-     "likes": 5,
+     "likes": 4,
      "comments": 0,
-     "shares": 2,
+     "shares": 3,
      "saves": 0,
-     "profile_views": 9,
+     "profile_views": 8,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -246,7 +254,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 44,
-      "views": 62,
+      "views": 63,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -286,6 +294,22 @@
       "total_interactions": 2
      },
      {
+      "id": "18122755730101886",
+      "tipo": "FEED",
+      "data": "2026-12-21T12:01-03:00",
+      "titulo": "A planilha te trouxe até aqui. 👏 Mas tem coisa que ela não faz sozinha.",
+      "link": "https://www.instagram.com/p/DhNwKETHspT/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 6,
+      "views": 27,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 1
+     },
+     {
       "id": "17918039073592089",
       "tipo": "FEED",
       "data": "2026-12-16T12:01-03:00",
@@ -302,6 +326,22 @@
       "total_interactions": 2
      },
      {
+      "id": "18116023097238218",
+      "tipo": "FEED",
+      "data": "2026-12-20T12:01-03:00",
+      "titulo": "Domingo é um bom dia para olhar a academia com calma. ✅",
+      "link": "https://www.instagram.com/p/DhLLYPDmHj0/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 3,
+      "views": 9,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
       "id": "18366954832219727",
       "tipo": "REELS",
       "data": "2026-12-17T18:31-03:00",
@@ -311,38 +351,6 @@
       "comentarios": 0,
       "reach": 3,
       "views": 8,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
-      "id": "18122755730101886",
-      "tipo": "FEED",
-      "data": "2026-12-21T12:01-03:00",
-      "titulo": "A planilha te trouxe até aqui. 👏 Mas tem coisa que ela não faz sozinha.",
-      "link": "https://www.instagram.com/p/DhNwKETHspT/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 2,
-      "views": 19,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
-      "id": "18116023097238218",
-      "tipo": "FEED",
-      "data": "2026-12-20T12:01-03:00",
-      "titulo": "Domingo é um bom dia para olhar a academia com calma. ✅",
-      "link": "https://www.instagram.com/p/DhLLYPDmHj0/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 2,
-      "views": 7,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -422,7 +430,7 @@
     "feed": 5,
     "reels": 2,
     "story": 7,
-    "facebook": 10,
+    "facebook": 11,
     "erros": 0
    }
   },
@@ -431,16 +439,16 @@
    "nome": "Lucra Studio",
    "instagram": {
     "usuario": "lucrastudio",
-    "seguidores": 50,
-    "posts_total": 17,
+    "seguidores": 51,
+    "posts_total": 18,
     "semana": {
-     "reach": 175,
-     "views": 493,
-     "accounts_engaged": 6,
+     "reach": 179,
+     "views": 512,
+     "accounts_engaged": 5,
      "total_interactions": 9,
-     "likes": 4,
+     "likes": 3,
      "comments": 2,
-     "shares": 3,
+     "shares": 4,
      "saves": 0,
      "profile_views": 109,
      "profile_links_taps": 0,
@@ -487,8 +495,8 @@
       "link": "https://www.instagram.com/reel/DhL77CPlIOI/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 22,
-      "views": 30,
+      "reach": 23,
+      "views": 31,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -510,6 +518,22 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
+     },
+     {
+      "id": "18365154172223077",
+      "tipo": "FEED",
+      "data": "2026-12-22T11:31-03:00",
+      "titulo": "Muita gente perguntou como funciona o teste grátis do Lucra. Então aqui vai, sem letra miú",
+      "link": "https://www.instagram.com/p/DhQRhBUBk3y/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 6,
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 1
      },
      {
       "id": "18030151493947727",
@@ -599,7 +623,7 @@
       "link": "https://www.instagram.com/reel/DhOnFpNPMRw/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 2,
+      "reach": 3,
       "views": 7,
       "likes": 0,
       "comments": 0,
@@ -736,15 +760,23 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-22_c30-como-funciona",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122098879095587696/posts/122104747893587696",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
    },
    "robo": {
-    "feed": 5,
+    "feed": 6,
     "reels": 6,
     "story": 25,
-    "facebook": 29,
+    "facebook": 31,
     "erros": 0
    }
   }
