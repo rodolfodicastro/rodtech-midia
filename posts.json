@@ -469,7 +469,15 @@
       "imagens": [
         "midia/2026-12-23_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18180363856495646",
+      "publicado_em": "2026-12-23T12:31:30+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4058484577437312699",
+      "facebook": {
+        "status": "publicado",
+        "id": "1675041814370282",
+        "publicado_em": "2026-12-23T12:31:35+00:00"
+      }
     },
     {
       "id": "2026-12-23_boas-festas",
