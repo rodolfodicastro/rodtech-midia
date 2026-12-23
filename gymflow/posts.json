@@ -416,7 +416,15 @@
       "imagens": [
         "gymflow/midia/2026-12-23_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18025841390969373",
+      "publicado_em": "2026-12-23T12:01:27+00:00",
+      "link": "https://www.instagram.com/stories/appgymflow/4058469461006889543",
+      "facebook": {
+        "status": "publicado",
+        "id": "1915503063203176",
+        "publicado_em": "2026-12-23T12:01:32+00:00"
+      }
     },
     {
       "id": "2026-12-23_pagamento-direto",
