@@ -1010,7 +1010,15 @@
       "imagens": [
         "lucra/midia/2026-12-23_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18143592412734590",
+      "publicado_em": "2026-12-23T11:31:25+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4058454350744306913",
+      "facebook": {
+        "status": "publicado",
+        "id": "1152645190944261",
+        "publicado_em": "2026-12-23T11:31:29+00:00"
+      }
     },
     {
       "id": "2026-12-23_taxa-maquininha",
