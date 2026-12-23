@@ -1045,7 +1045,15 @@
       "imagens": [
         "lucra/midia/2026-12-23_story-novo.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18121577738011137",
+      "publicado_em": "2026-12-23T15:01:35+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4058560136602549950",
+      "facebook": {
+        "status": "publicado",
+        "id": "1532302275417905",
+        "publicado_em": "2026-12-23T15:01:40+00:00"
+      }
     },
     {
       "id": "2026-12-23_c30-story",
