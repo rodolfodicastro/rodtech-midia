@@ -1125,7 +1125,15 @@
       "imagens": [
         "lucra/midia/2026-12-24_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18040445999911645",
+      "publicado_em": "2026-12-24T11:31:23+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4059179111917398018",
+      "facebook": {
+        "status": "publicado",
+        "id": "1725237905972030",
+        "publicado_em": "2026-12-24T11:31:29+00:00"
+      }
     },
     {
       "id": "2026-12-24_reels-vespera",
