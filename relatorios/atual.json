@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-16",
-  "fim": "2026-12-23"
+  "inicio": "2026-12-17",
+  "fim": "2026-12-24"
  },
- "gerado_em": "2026-12-23T23:55-03:00",
+ "gerado_em": "2026-12-24T14:27-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,37 +12,21 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 118,
-    "posts_total": 43,
+    "posts_total": 44,
     "semana": {
-     "reach": 106,
-     "views": 1189,
-     "accounts_engaged": 32,
-     "total_interactions": 51,
-     "likes": 42,
+     "reach": 96,
+     "views": 1139,
+     "accounts_engaged": 31,
+     "total_interactions": 47,
+     "likes": 40,
      "comments": 0,
-     "shares": 8,
+     "shares": 6,
      "saves": 1,
-     "profile_views": 33,
+     "profile_views": 27,
      "profile_links_taps": 1,
      "follows_and_unfollows": null
     },
     "posts": [
-     {
-      "id": "17929935918448578",
-      "tipo": "FEED",
-      "data": "2026-12-17T13:01-03:00",
-      "titulo": "Case Rodtech: cotação de frete integrada ao ERP 🚚",
-      "link": "https://www.instagram.com/p/DhDj1r_H4lN/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 41,
-      "views": 81,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 2
-     },
      {
       "id": "18394934092239064",
       "tipo": "FEED",
@@ -51,8 +35,8 @@
       "link": "https://www.instagram.com/p/DhTAlYzFiPB/",
       "curtidas": 2,
       "comentarios": 0,
-      "reach": 37,
-      "views": 77,
+      "reach": 40,
+      "views": 83,
       "likes": 2,
       "comments": 0,
       "saved": 0,
@@ -132,12 +116,28 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 14,
-      "views": 65,
+      "views": 67,
       "likes": 1,
       "comments": 0,
       "saved": 0,
       "shares": 0,
       "total_interactions": 1
+     },
+     {
+      "id": "18069763757794839",
+      "tipo": "FEED",
+      "data": "2026-12-24T10:01-03:00",
+      "titulo": "Último dia antes do Natal? Antes de sair, confira as tomadas. ⚡",
+      "link": "https://www.instagram.com/p/DhVQxp_EZj9/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 10,
+      "views": 25,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
      }
     ],
     "seguidores_antes": 116,
@@ -165,14 +165,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-17_case-cotacao-frete-erp",
-      "tipo": null,
-      "link": "https://www.facebook.com/1194722176838251/posts/1195467483430387",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-18_catraca-para-quem-serve",
       "tipo": null,
@@ -220,6 +212,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-24_tomadas-feriado",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1203043702672765",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -238,13 +238,13 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 9,
-    "posts_total": 13,
+    "posts_total": 14,
     "semana": {
      "reach": 63,
      "views": 248,
-     "accounts_engaged": 3,
-     "total_interactions": 8,
-     "likes": 5,
+     "accounts_engaged": 4,
+     "total_interactions": 9,
+     "likes": 6,
      "comments": 0,
      "shares": 3,
      "saves": 0,
@@ -327,6 +327,22 @@
       "comentarios": 0,
       "reach": 5,
       "views": 9,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1
+     },
+     {
+      "id": "18114483730945994",
+      "tipo": "FEED",
+      "data": "2026-12-24T10:01-03:00",
+      "titulo": "Dica rápida de véspera: manda hoje para os alunos o horário de funcionamento do Natal e do",
+      "link": "https://www.instagram.com/p/DhVQz8ZANqt/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 4,
+      "views": 13,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -446,15 +462,23 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-24_horario-feriado",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122110654521570485/posts/122113486407570485",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
    },
    "robo": {
-    "feed": 5,
+    "feed": 6,
     "reels": 2,
     "story": 7,
-    "facebook": 14,
+    "facebook": 15,
     "erros": 0
    }
   },
@@ -464,17 +488,17 @@
    "instagram": {
     "usuario": "lucrastudio",
     "seguidores": 52,
-    "posts_total": 21,
+    "posts_total": 22,
     "semana": {
-     "reach": 189,
-     "views": 549,
-     "accounts_engaged": 5,
-     "total_interactions": 9,
+     "reach": 121,
+     "views": 442,
+     "accounts_engaged": 3,
+     "total_interactions": 6,
      "likes": 3,
-     "comments": 1,
-     "shares": 4,
+     "comments": 0,
+     "shares": 3,
      "saves": 0,
-     "profile_views": 111,
+     "profile_views": 64,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -608,6 +632,22 @@
       "total_interactions": 0
      },
      {
+      "id": "17956727145083837",
+      "tipo": "REELS",
+      "data": "2026-12-23T19:04-03:00",
+      "titulo": "Conferir a maquininha e o banco fica bem mais rápido assim. 🧾",
+      "link": "https://www.instagram.com/reel/DhTqHJkpbPr/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 4,
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
       "id": "18050044448833131",
       "tipo": "REELS",
       "data": "2026-12-18T19:06-03:00",
@@ -624,15 +664,15 @@
       "total_interactions": 0
      },
      {
-      "id": "17956727145083837",
+      "id": "17974520046248301",
       "tipo": "REELS",
-      "data": "2026-12-23T19:04-03:00",
-      "titulo": "Conferir a maquininha e o banco fica bem mais rápido assim. 🧾",
-      "link": "https://www.instagram.com/reel/DhTqHJkpbPr/",
+      "data": "2026-12-24T10:02-03:00",
+      "titulo": "Bom trabalho hoje. E depois, bom descanso. 🎄",
+      "link": "https://www.instagram.com/reel/DhVQ2AwKflA/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 3,
-      "views": 4,
+      "reach": 2,
+      "views": 5,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -726,7 +766,7 @@
      "page_post_engagements": 0,
      "page_daily_follows_unique": 0,
      "page_daily_unfollows_unique": 0,
-     "page_media_view": 2
+     "page_media_view": 0
     },
     "posts": [
      {
@@ -832,15 +872,23 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-24_reels-vespera",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
      }
     ],
     "seguidores_antes": 0
    },
    "robo": {
     "feed": 6,
-    "reels": 7,
-    "story": 28,
-    "facebook": 41,
+    "reels": 8,
+    "story": 29,
+    "facebook": 43,
     "erros": 0
    }
   }
@@ -854,7 +902,8 @@
   "Lucra Studio FB post 122103146865587696: Facebook 400 em 122103146865587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122104130973587696: Facebook 400 em 122104130973587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122105139633587696: Facebook 400 em 122105139633587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122106279375587696: Facebook 400 em 122106279375587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
+  "Lucra Studio FB post 122106279375587696: Facebook 400 em 122106279375587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+  "Lucra Studio FB post 122106864207587696: Facebook 400 em 122106864207587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
  ],
  "comparado_com": {
   "inicio": "2026-12-14",
