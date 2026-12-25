@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-17",
-  "fim": "2026-12-24"
+  "inicio": "2026-12-18",
+  "fim": "2026-12-25"
  },
- "gerado_em": "2026-12-24T23:46-03:00",
+ "gerado_em": "2026-12-25T14:23-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 119,
-    "posts_total": 44,
+    "posts_total": 45,
     "semana": {
-     "reach": 99,
-     "views": 1157,
-     "accounts_engaged": 31,
-     "total_interactions": 47,
+     "reach": 83,
+     "views": 1082,
+     "accounts_engaged": 30,
+     "total_interactions": 46,
      "likes": 40,
      "comments": 0,
-     "shares": 6,
+     "shares": 5,
      "saves": 1,
-     "profile_views": 27,
+     "profile_views": 24,
      "profile_links_taps": 1,
      "follows_and_unfollows": null
     },
@@ -51,29 +51,13 @@
       "link": "https://www.instagram.com/p/DhIfqrrG3tC/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 25,
-      "views": 38,
+      "reach": 26,
+      "views": 43,
       "likes": 1,
       "comments": 0,
       "saved": 1,
       "shares": 1,
       "total_interactions": 4
-     },
-     {
-      "id": "18137804753503858",
-      "tipo": "FEED",
-      "data": "2026-12-18T13:02-03:00",
-      "titulo": "Catraca não é só para portaria grande. Veja onde o controle de acesso Control iD faz difer",
-      "link": "https://www.instagram.com/p/DhGIqm6pDJ-/",
-      "curtidas": 3,
-      "comentarios": 0,
-      "reach": 23,
-      "views": 50,
-      "likes": 3,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 5
      },
      {
       "id": "18104171966415325",
@@ -131,13 +115,29 @@
       "link": "https://www.instagram.com/p/DhVQxp_EZj9/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 13,
-      "views": 30,
+      "reach": 14,
+      "views": 34,
       "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
+     },
+     {
+      "id": "18176139400482399",
+      "tipo": "FEED",
+      "data": "2026-12-25T10:01-03:00",
+      "titulo": "Feliz Natal! 🎄",
+      "link": "https://www.instagram.com/p/DhX1k1tJWob/",
+      "curtidas": 2,
+      "comentarios": 0,
+      "reach": 11,
+      "views": 40,
+      "likes": 2,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 5
      }
     ],
     "seguidores_antes": 116,
@@ -165,14 +165,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-18_catraca-para-quem-serve",
-      "tipo": null,
-      "link": "https://www.facebook.com/1194722176838251/posts/1196572166653252",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-19_cameras-recesso",
       "tipo": null,
@@ -220,6 +212,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-25_natal",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1204203359223466",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -227,8 +227,8 @@
    "robo": {
     "feed": 7,
     "reels": 0,
-    "story": 7,
-    "facebook": 14,
+    "story": 6,
+    "facebook": 13,
     "erros": 0
    }
   },
@@ -238,17 +238,17 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 9,
-    "posts_total": 14,
+    "posts_total": 15,
     "semana": {
-     "reach": 67,
-     "views": 283,
+     "reach": 69,
+     "views": 257,
      "accounts_engaged": 4,
-     "total_interactions": 10,
-     "likes": 6,
+     "total_interactions": 11,
+     "likes": 7,
      "comments": 0,
      "shares": 4,
      "saves": 0,
-     "profile_views": 9,
+     "profile_views": 6,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -270,22 +270,6 @@
       "total_interactions": 3
      },
      {
-      "id": "18110708714638116",
-      "tipo": "FEED",
-      "data": "2026-12-18T12:01-03:00",
-      "titulo": "Ninguém gosta de cobrar. Mas dá para cobrar sem constrangimento. 🤝",
-      "link": "https://www.instagram.com/p/DhGBycplJBp/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 34,
-      "views": 49,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 1
-     },
-     {
       "id": "18122755730101886",
       "tipo": "FEED",
       "data": "2026-12-21T12:01-03:00",
@@ -295,6 +279,22 @@
       "comentarios": 0,
       "reach": 19,
       "views": 42,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 3
+     },
+     {
+      "id": "17971255913983388",
+      "tipo": "FEED",
+      "data": "2026-12-25T10:01-03:00",
+      "titulo": "Feliz Natal a todos os donos, professores e equipes de academias, studios e boxes. 🎄💚",
+      "link": "https://www.instagram.com/p/DhX1mRcGIZM/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 7,
+      "views": 25,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -392,14 +392,6 @@
     },
     "posts": [
      {
-      "id": "2026-12-18_cobrar-sem-constrangimento",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122110654521570485/posts/122111335221570485",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
-     {
       "id": "2026-12-19_esquecer-de-cobrar",
       "tipo": "feed",
       "link": "https://www.facebook.com/122110654521570485/posts/122111721027570485",
@@ -446,6 +438,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-25_natal",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122110654521570485/posts/122113807893570485",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -464,37 +464,21 @@
    "instagram": {
     "usuario": "lucrastudio",
     "seguidores": 52,
-    "posts_total": 22,
+    "posts_total": 23,
     "semana": {
-     "reach": 122,
-     "views": 448,
+     "reach": 84,
+     "views": 285,
      "accounts_engaged": 3,
-     "total_interactions": 6,
+     "total_interactions": 5,
      "likes": 3,
      "comments": 0,
-     "shares": 3,
+     "shares": 2,
      "saves": 0,
-     "profile_views": 64,
+     "profile_views": 32,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
     "posts": [
-     {
-      "id": "17975262545999107",
-      "tipo": "FEED",
-      "data": "2026-12-18T11:32-03:00",
-      "titulo": "Dezembro é o mês mais cheio para quase todo studio. E é também o mês em que mais dinheiro ",
-      "link": "https://www.instagram.com/p/DhF-ZLQvLfW/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 35,
-      "views": 54,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 1
-     },
      {
       "id": "17960277219035702",
       "tipo": "REELS",
@@ -544,6 +528,22 @@
       "total_interactions": 0
      },
      {
+      "id": "18095425556248741",
+      "tipo": "FEED",
+      "data": "2026-12-25T10:02-03:00",
+      "titulo": "Feliz Natal a todas as profissionais da beleza e do bem-estar. 🎄💜",
+      "link": "https://www.instagram.com/p/DhX1npdlwTc/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 9,
+      "views": 23,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 3
+     },
+     {
       "id": "17956727145083837",
       "tipo": "REELS",
       "data": "2026-12-23T19:04-03:00",
@@ -590,22 +590,6 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
-     },
-     {
-      "id": "18028234490716307",
-      "tipo": "FEED",
-      "data": "2026-12-18T13:31-03:00",
-      "titulo": "Novidade que a gente estava querendo te contar faz tempo: agora o Lucra Studio é grátis po",
-      "link": "https://www.instagram.com/p/DhGMGufhCqx/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 5,
-      "views": 14,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 2
      },
      {
       "id": "18050044448833131",
@@ -730,22 +714,6 @@
     },
     "posts": [
      {
-      "id": "2026-12-18_dezembro-lotado",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122098879095587696/posts/122100620085587696",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
-     {
-      "id": "2026-12-20_c30-lancamento",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122098879095587696/posts/122100724293587696",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
-     {
       "id": "2026-12-18_reels-3-erros",
       "tipo": "reels",
       "link": null,
@@ -832,15 +800,23 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-25_natal",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122098879095587696/posts/122107753707587696",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
    },
    "robo": {
-    "feed": 6,
+    "feed": 5,
     "reels": 7,
-    "story": 28,
-    "facebook": 41,
+    "story": 27,
+    "facebook": 39,
     "erros": 0
    }
   }
