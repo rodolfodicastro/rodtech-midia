@@ -1304,7 +1304,7 @@
       "facebook": {
         "status": "erro",
         "erro": "Facebook 400 em 1525355367322199/photos: Verifique se seu post da Página inclui uma imagem que pode ser usada em um anúncio.",
-        "tentativas": 1
+        "tentativas": 2
       }
     },
     {
