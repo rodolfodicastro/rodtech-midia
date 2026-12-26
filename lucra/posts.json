@@ -1273,7 +1273,15 @@
       "imagens": [
         "lucra/midia/2026-12-26_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17978027061187315",
+      "publicado_em": "2026-12-26T11:31:39+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4060628774461760801",
+      "facebook": {
+        "status": "publicado",
+        "id": "1392739899502684",
+        "publicado_em": "2026-12-26T11:31:47+00:00"
+      }
     },
     {
       "id": "2026-12-26_c30-duvidas",
