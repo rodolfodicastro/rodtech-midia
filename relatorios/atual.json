@@ -4,7 +4,7 @@
   "inicio": "2026-12-18",
   "fim": "2026-12-25"
  },
- "gerado_em": "2026-12-25T14:23-03:00",
+ "gerado_em": "2026-12-25T23:39-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -14,8 +14,8 @@
     "seguidores": 119,
     "posts_total": 45,
     "semana": {
-     "reach": 83,
-     "views": 1082,
+     "reach": 94,
+     "views": 1135,
      "accounts_engaged": 30,
      "total_interactions": 46,
      "likes": 40,
@@ -37,6 +37,22 @@
       "comentarios": 0,
       "reach": 42,
       "views": 86,
+      "likes": 2,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 5
+     },
+     {
+      "id": "18176139400482399",
+      "tipo": "FEED",
+      "data": "2026-12-25T10:01-03:00",
+      "titulo": "Feliz Natal! 🎄",
+      "link": "https://www.instagram.com/p/DhX1k1tJWob/",
+      "curtidas": 2,
+      "comentarios": 0,
+      "reach": 41,
+      "views": 71,
       "likes": 2,
       "comments": 0,
       "saved": 0,
@@ -100,7 +116,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 15,
-      "views": 69,
+      "views": 70,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -122,22 +138,6 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
-     },
-     {
-      "id": "18176139400482399",
-      "tipo": "FEED",
-      "data": "2026-12-25T10:01-03:00",
-      "titulo": "Feliz Natal! 🎄",
-      "link": "https://www.instagram.com/p/DhX1k1tJWob/",
-      "curtidas": 2,
-      "comentarios": 0,
-      "reach": 11,
-      "views": 40,
-      "likes": 2,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 5
      }
     ],
     "seguidores_antes": 116,
@@ -240,11 +240,11 @@
     "seguidores": 9,
     "posts_total": 15,
     "semana": {
-     "reach": 69,
-     "views": 257,
+     "reach": 74,
+     "views": 301,
      "accounts_engaged": 4,
-     "total_interactions": 11,
-     "likes": 7,
+     "total_interactions": 13,
+     "likes": 9,
      "comments": 0,
      "shares": 4,
      "saves": 0,
@@ -270,6 +270,22 @@
       "total_interactions": 3
      },
      {
+      "id": "17971255913983388",
+      "tipo": "FEED",
+      "data": "2026-12-25T10:01-03:00",
+      "titulo": "Feliz Natal a todos os donos, professores e equipes de academias, studios e boxes. 🎄💚",
+      "link": "https://www.instagram.com/p/DhX1mRcGIZM/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 34,
+      "views": 52,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 3
+     },
+     {
       "id": "18122755730101886",
       "tipo": "FEED",
       "data": "2026-12-21T12:01-03:00",
@@ -279,22 +295,6 @@
       "comentarios": 0,
       "reach": 19,
       "views": 42,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 3
-     },
-     {
-      "id": "17971255913983388",
-      "tipo": "FEED",
-      "data": "2026-12-25T10:01-03:00",
-      "titulo": "Feliz Natal a todos os donos, professores e equipes de academias, studios e boxes. 🎄💚",
-      "link": "https://www.instagram.com/p/DhX1mRcGIZM/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 7,
-      "views": 25,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -466,8 +466,8 @@
     "seguidores": 52,
     "posts_total": 23,
     "semana": {
-     "reach": 84,
-     "views": 285,
+     "reach": 103,
+     "views": 323,
      "accounts_engaged": 3,
      "total_interactions": 5,
      "likes": 3,
@@ -479,6 +479,22 @@
      "follows_and_unfollows": null
     },
     "posts": [
+     {
+      "id": "18095425556248741",
+      "tipo": "FEED",
+      "data": "2026-12-25T10:02-03:00",
+      "titulo": "Feliz Natal a todas as profissionais da beleza e do bem-estar. 🎄💜",
+      "link": "https://www.instagram.com/p/DhX1npdlwTc/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 36,
+      "views": 48,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 1,
+      "total_interactions": 3
+     },
      {
       "id": "17960277219035702",
       "tipo": "REELS",
@@ -528,22 +544,6 @@
       "total_interactions": 0
      },
      {
-      "id": "18095425556248741",
-      "tipo": "FEED",
-      "data": "2026-12-25T10:02-03:00",
-      "titulo": "Feliz Natal a todas as profissionais da beleza e do bem-estar. 🎄💜",
-      "link": "https://www.instagram.com/p/DhX1npdlwTc/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 9,
-      "views": 23,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 3
-     },
-     {
       "id": "17956727145083837",
       "tipo": "REELS",
       "data": "2026-12-23T19:04-03:00",
@@ -560,22 +560,6 @@
       "total_interactions": 0
      },
      {
-      "id": "18030151493947727",
-      "tipo": "REELS",
-      "data": "2026-12-18T20:31-03:00",
-      "titulo": "Sim, é isso mesmo: 30 dias de Lucra Studio completo, sem cartão de crédito. 🎁",
-      "link": "https://www.instagram.com/reel/DhG8HEDKaBs/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 6,
-      "views": 6,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
       "id": "18456460567135510",
       "tipo": "REELS",
       "data": "2026-12-21T20:02-03:00",
@@ -584,22 +568,6 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 5,
-      "views": 9,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
-      "id": "18050044448833131",
-      "tipo": "REELS",
-      "data": "2026-12-18T19:06-03:00",
-      "titulo": "Qual desses você já cometeu? Conta aqui. 👇",
-      "link": "https://www.instagram.com/reel/DhGyUOxy14d/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 4,
       "views": 9,
       "likes": 0,
       "comments": 0,
@@ -714,22 +682,6 @@
     },
     "posts": [
      {
-      "id": "2026-12-18_reels-3-erros",
-      "tipo": "reels",
-      "link": null,
-      "reacoes": null,
-      "comentarios": null,
-      "compartilhamentos": null
-     },
-     {
-      "id": "2026-12-19_c30-reels-novidade",
-      "tipo": "reels",
-      "link": null,
-      "reacoes": null,
-      "comentarios": null,
-      "compartilhamentos": null
-     },
-     {
       "id": "2026-12-19_preco-servico",
       "tipo": "feed",
       "link": "https://www.facebook.com/122098879095587696/posts/122101730085587696",
@@ -814,17 +766,15 @@
    },
    "robo": {
     "feed": 5,
-    "reels": 7,
-    "story": 27,
-    "facebook": 39,
+    "reels": 5,
+    "story": 26,
+    "facebook": 36,
     "erros": 0
    }
   }
  ],
  "avisos": [
   "GymFlow FB post 122112932331570485: Facebook 400 em 122112932331570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122100990555587696: Facebook 400 em 122100990555587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122101045929587696: Facebook 400 em 122101045929587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122103146865587696: Facebook 400 em 122103146865587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122104130973587696: Facebook 400 em 122104130973587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122105139633587696: Facebook 400 em 122105139633587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
