@@ -1315,7 +1315,15 @@
         "lucra/midia/2026-12-26_c30-story.jpg"
       ],
       "campanha": "teste-30-dias",
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18123913652097471",
+      "publicado_em": "2026-12-26T20:01:28+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4060885372981541970",
+      "facebook": {
+        "status": "publicado",
+        "id": "1863651918120783",
+        "publicado_em": "2026-12-26T20:01:33+00:00"
+      }
     },
     {
       "id": "2026-12-26_reels-cliente-sumida",
