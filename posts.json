@@ -605,7 +605,15 @@
         "midia/2026-12-27_retrospectiva-ti.jpg"
       ],
       "legenda": "Fim de ano é a hora de olhar a TI com calma. ✅\nSalve a lista e confira item por item.\n📲 (81) 99733-4571\n👉 Comenta RODTECH que eu te mando o link no direct 💻\n\n#TIparaEmpresas #Planejamento #Recife",
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18225898522350680",
+      "publicado_em": "2026-12-27T14:01:52+00:00",
+      "link": "https://www.instagram.com/p/DhdGEG1j4Sd/",
+      "facebook": {
+        "status": "erro",
+        "erro": "Facebook 400 em 101654386148662/photos: Verifique se seu post da Página inclui uma imagem que pode ser usada em um anúncio.",
+        "tentativas": 1
+      }
     },
     {
       "id": "2026-12-28_story",
