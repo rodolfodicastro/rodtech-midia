@@ -610,9 +610,9 @@
       "publicado_em": "2026-12-27T14:01:52+00:00",
       "link": "https://www.instagram.com/p/DhdGEG1j4Sd/",
       "facebook": {
-        "status": "erro",
-        "erro": "Facebook 400 em 101654386148662/photos: Verifique se seu post da Página inclui uma imagem que pode ser usada em um anúncio.",
-        "tentativas": 1
+        "status": "publicado",
+        "id": "101654386148662_1206542332322902",
+        "publicado_em": "2026-12-27T14:16:25+00:00"
       }
     },
     {
