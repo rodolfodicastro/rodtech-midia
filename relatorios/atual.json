@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-19",
-  "fim": "2026-12-26"
+  "inicio": "2026-12-20",
+  "fim": "2026-12-27"
  },
- "gerado_em": "2026-12-26T22:54-03:00",
+ "gerado_em": "2026-12-27T14:06-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 119,
-    "posts_total": 46,
+    "posts_total": 47,
     "semana": {
-     "reach": 92,
-     "views": 1156,
-     "accounts_engaged": 30,
-     "total_interactions": 44,
-     "likes": 40,
+     "reach": 87,
+     "views": 829,
+     "accounts_engaged": 14,
+     "total_interactions": 26,
+     "likes": 23,
      "comments": 0,
-     "shares": 4,
+     "shares": 3,
      "saves": 0,
-     "profile_views": 22,
+     "profile_views": 10,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -60,15 +60,15 @@
       "total_interactions": 5
      },
      {
-      "id": "18104171966415325",
+      "id": "18146780041617554",
       "tipo": "FEED",
-      "data": "2026-12-20T11:01-03:00",
-      "titulo": "Aquele \"lembrar mais tarde\" do Windows tem um custo. 🔄",
-      "link": "https://www.instagram.com/p/DhLEgdGj58u/",
+      "data": "2026-12-26T11:01-03:00",
+      "titulo": "Nas festas, celular some com mais facilidade. 📱",
+      "link": "https://www.instagram.com/p/DhahO0yCf0f/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 17,
-      "views": 31,
+      "reach": 16,
+      "views": 35,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -124,20 +124,20 @@
       "total_interactions": 0
      },
      {
-      "id": "18146780041617554",
+      "id": "18225898522350680",
       "tipo": "FEED",
-      "data": "2026-12-26T11:01-03:00",
-      "titulo": "Nas festas, celular some com mais facilidade. 📱",
-      "link": "https://www.instagram.com/p/DhahO0yCf0f/",
+      "data": "2026-12-27T11:01-03:00",
+      "titulo": "Fim de ano é a hora de olhar a TI com calma. ✅",
+      "link": "https://www.instagram.com/p/DhdGEG1j4Sd/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 15,
-      "views": 28,
+      "reach": 9,
+      "views": 22,
       "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 1
      }
     ],
     "seguidores_antes": 116,
@@ -165,14 +165,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-20_atualizacoes",
-      "tipo": null,
-      "link": "https://www.facebook.com/1194722176838251/posts/1198697039774098",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-21_atendimento-fim-de-ano",
       "tipo": null,
@@ -220,6 +212,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-27_retrospectiva-ti",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1206542332322902",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -238,17 +238,17 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 9,
-    "posts_total": 16,
+    "posts_total": 17,
     "semana": {
-     "reach": 71,
-     "views": 251,
+     "reach": 67,
+     "views": 245,
      "accounts_engaged": 4,
-     "total_interactions": 12,
-     "likes": 9,
+     "total_interactions": 11,
+     "likes": 8,
      "comments": 0,
      "shares": 3,
      "saves": 0,
-     "profile_views": 8,
+     "profile_views": 6,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -262,7 +262,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 37,
-      "views": 55,
+      "views": 56,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -302,6 +302,22 @@
       "total_interactions": 2
      },
      {
+      "id": "17903264097407123",
+      "tipo": "REELS",
+      "data": "2026-12-26T10:01-03:00",
+      "titulo": "A onda de matrículas de janeiro está chegando. Bora deixar a casa arrumada? 🏋️",
+      "link": "https://www.instagram.com/reel/DhaaXzqoe9j/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 5,
+      "views": 6,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1
+     },
+     {
       "id": "18620600425067204",
       "tipo": "FEED",
       "data": "2026-12-23T12:01-03:00",
@@ -311,22 +327,6 @@
       "comentarios": 0,
       "reach": 5,
       "views": 9,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 1
-     },
-     {
-      "id": "17903264097407123",
-      "tipo": "REELS",
-      "data": "2026-12-26T10:01-03:00",
-      "titulo": "A onda de matrículas de janeiro está chegando. Bora deixar a casa arrumada? 🏋️",
-      "link": "https://www.instagram.com/reel/DhaaXzqoe9j/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 4,
-      "views": 6,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -350,15 +350,15 @@
       "total_interactions": 1
      },
      {
-      "id": "18116023097238218",
+      "id": "18004557824823669",
       "tipo": "FEED",
-      "data": "2026-12-20T12:01-03:00",
-      "titulo": "Domingo é um bom dia para olhar a academia com calma. ✅",
-      "link": "https://www.instagram.com/p/DhLLYPDmHj0/",
+      "data": "2026-12-27T12:01-03:00",
+      "titulo": "Janeiro é o mês com mais matrículas do ano. ⏳",
+      "link": "https://www.instagram.com/p/DhdM44tG9_g/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 4,
-      "views": 14,
+      "reach": 2,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -391,14 +391,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-20_checklist-fim-de-ano",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122110654521570485/posts/122112102783570485",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-21_planilha-x-gymflow",
       "tipo": "feed",
@@ -446,6 +438,14 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-27_janeiro-em-5-dias",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122110654521570485/posts/122114500791570485",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -464,17 +464,17 @@
    "instagram": {
     "usuario": "lucrastudio",
     "seguidores": 52,
-    "posts_total": 25,
+    "posts_total": 26,
     "semana": {
-     "reach": 99,
-     "views": 271,
-     "accounts_engaged": 3,
-     "total_interactions": 5,
-     "likes": 3,
+     "reach": 87,
+     "views": 214,
+     "accounts_engaged": 2,
+     "total_interactions": 3,
+     "likes": 1,
      "comments": 0,
      "shares": 2,
      "saves": 0,
-     "profile_views": 21,
+     "profile_views": 15,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -488,7 +488,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 39,
-      "views": 51,
+      "views": 53,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -576,6 +576,22 @@
       "total_interactions": 0
      },
      {
+      "id": "18078827801604396",
+      "tipo": "FEED",
+      "data": "2026-12-27T11:31-03:00",
+      "titulo": "Conferir a maquininha no fim do mês não precisa virar uma tarde inteira. 🧾",
+      "link": "https://www.instagram.com/p/DhdJd7Vl7S6/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
       "id": "17974520046248301",
       "tipo": "REELS",
       "data": "2026-12-24T10:02-03:00",
@@ -648,7 +664,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 1,
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -784,15 +800,23 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-27_meios-pagamento",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122098879095587696/posts/122108650293587696",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
    },
    "robo": {
-    "feed": 5,
+    "feed": 6,
     "reels": 6,
-    "story": 27,
-    "facebook": 38,
+    "story": 28,
+    "facebook": 40,
     "erros": 0
    }
   }
