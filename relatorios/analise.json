@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T13:40-03:00",
+ "gerado_em": "2026-12-26T22:56-03:00",
  "contas": {
   "rodtech": {
    "posts_com_numeros": 14,
@@ -7,7 +7,7 @@
     "turno": "tarde",
     "turno_ganho": 17,
     "dia": "quarta",
-    "dia_ganho": 44,
+    "dia_ganho": 46,
     "pior_turno": "manhã",
     "media_alcance": 20
    },
