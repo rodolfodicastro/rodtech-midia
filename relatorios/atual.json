@@ -4,7 +4,7 @@
   "inicio": "2026-12-21",
   "fim": "2026-12-28"
  },
- "gerado_em": "2026-12-28T18:10-03:00",
+ "gerado_em": "2026-12-28T18:36-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -15,7 +15,7 @@
     "posts_total": 48,
     "semana": {
      "reach": 84,
-     "views": 742,
+     "views": 745,
      "accounts_engaged": 7,
      "total_interactions": 18,
      "likes": 16,
@@ -131,7 +131,7 @@
       "link": "https://www.instagram.com/p/Dhf4mZSH-h5/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 12,
+      "reach": 13,
       "views": 49,
       "likes": 0,
       "comments": 0,
@@ -140,18 +140,18 @@
       "total_interactions": 0
      }
     ],
-    "seguidores_antes": 116,
+    "seguidores_antes": 118,
     "semana_antes": {
-     "reach": 88,
-     "views": 775,
-     "accounts_engaged": 20,
-     "total_interactions": 39,
-     "likes": 30,
+     "reach": 89,
+     "views": 843,
+     "accounts_engaged": 14,
+     "total_interactions": 26,
+     "likes": 23,
      "comments": 0,
-     "shares": 8,
-     "saves": 1,
-     "profile_views": 30,
-     "profile_links_taps": 1,
+     "shares": 3,
+     "saves": 0,
+     "profile_views": 11,
+     "profile_links_taps": 0,
      "follows_and_unfollows": null
     }
    },
@@ -241,7 +241,7 @@
     "posts_total": 18,
     "semana": {
      "reach": 68,
-     "views": 237,
+     "views": 238,
      "accounts_engaged": 4,
      "total_interactions": 13,
      "likes": 10,
@@ -368,15 +368,15 @@
     ],
     "seguidores_antes": 8,
     "semana_antes": {
-     "reach": 71,
-     "views": 228,
-     "accounts_engaged": 2,
-     "total_interactions": 8,
-     "likes": 6,
+     "reach": 67,
+     "views": 251,
+     "accounts_engaged": 4,
+     "total_interactions": 12,
+     "likes": 9,
      "comments": 0,
-     "shares": 2,
+     "shares": 3,
      "saves": 0,
-     "profile_views": 10,
+     "profile_views": 6,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     }
@@ -467,7 +467,7 @@
     "posts_total": 28,
     "semana": {
      "reach": 62,
-     "views": 159,
+     "views": 162,
      "accounts_engaged": 2,
      "total_interactions": 4,
      "likes": 2,
@@ -544,6 +544,22 @@
       "total_interactions": 0
      },
      {
+      "id": "18140676016584162",
+      "tipo": "FEED",
+      "data": "2026-12-28T11:31-03:00",
+      "titulo": "Cliente que some quase nunca foi embora porque não gostou. Muitas vezes, só esqueceu. 💭",
+      "link": "https://www.instagram.com/p/DhfuSOYlJON/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
       "id": "18078827801604396",
       "tipo": "FEED",
       "data": "2026-12-27T11:31-03:00",
@@ -608,22 +624,6 @@
       "total_interactions": 0
      },
      {
-      "id": "18140676016584162",
-      "tipo": "FEED",
-      "data": "2026-12-28T11:31-03:00",
-      "titulo": "Cliente que some quase nunca foi embora porque não gostou. Muitas vezes, só esqueceu. 💭",
-      "link": "https://www.instagram.com/p/DhfuSOYlJON/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 1,
-      "views": 4,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
       "id": "18161521159524595",
       "tipo": "REELS",
       "data": "2026-12-27T18:34-03:00",
@@ -672,17 +672,17 @@
       "total_interactions": 0
      }
     ],
-    "seguidores_antes": 48,
+    "seguidores_antes": 52,
     "semana_antes": {
-     "reach": 152,
-     "views": 448,
-     "accounts_engaged": 6,
-     "total_interactions": 13,
-     "likes": 8,
-     "comments": 2,
-     "shares": 3,
+     "reach": 87,
+     "views": 219,
+     "accounts_engaged": 2,
+     "total_interactions": 3,
+     "likes": 1,
+     "comments": 0,
+     "shares": 2,
      "saves": 0,
-     "profile_views": 103,
+     "profile_views": 15,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     }
@@ -816,7 +816,7 @@
   "Lucra Studio FB post 122108767857587696: Facebook 400 em 122108767857587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
  ],
  "comparado_com": {
-  "inicio": "2026-12-14",
-  "fim": "2026-12-20"
+  "inicio": "2026-12-21",
+  "fim": "2026-12-27"
  }
 }
