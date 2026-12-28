@@ -1510,7 +1510,15 @@
       "imagens": [
         "lucra/midia/2026-12-28_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18156678466646685",
+      "publicado_em": "2026-12-28T11:31:40+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4062078349390816251",
+      "facebook": {
+        "status": "publicado",
+        "id": "1062372066905985",
+        "publicado_em": "2026-12-28T11:31:48+00:00"
+      }
     },
     {
       "id": "2026-12-28_radar-retorno",
