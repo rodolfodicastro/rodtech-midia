@@ -601,7 +601,15 @@
       "imagens": [
         "gymflow/midia/2026-12-28_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18103979978224599",
+      "publicado_em": "2026-12-28T12:01:26+00:00",
+      "link": "https://www.instagram.com/stories/appgymflow/4062093320746171039",
+      "facebook": {
+        "status": "publicado",
+        "id": "1188636424141185",
+        "publicado_em": "2026-12-28T12:01:32+00:00"
+      }
     },
     {
       "id": "2026-12-28_fevereiro",
