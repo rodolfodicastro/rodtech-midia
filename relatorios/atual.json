@@ -4,7 +4,7 @@
   "inicio": "2026-12-22",
   "fim": "2026-12-29"
  },
- "gerado_em": "2026-12-29T01:25-03:00",
+ "gerado_em": "2026-12-29T15:18-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 118,
-    "posts_total": 48,
+    "posts_total": 49,
     "semana": {
-     "reach": 85,
-     "views": 765,
-     "accounts_engaged": 7,
-     "total_interactions": 18,
-     "likes": 16,
+     "reach": 83,
+     "views": 591,
+     "accounts_engaged": 4,
+     "total_interactions": 15,
+     "likes": 12,
      "comments": 0,
-     "shares": 2,
+     "shares": 3,
      "saves": 0,
-     "profile_views": 9,
+     "profile_views": 7,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -60,6 +60,22 @@
       "total_interactions": 5
      },
      {
+      "id": "18146780041617554",
+      "tipo": "FEED",
+      "data": "2026-12-26T11:01-03:00",
+      "titulo": "Nas festas, celular some com mais facilidade. 📱",
+      "link": "https://www.instagram.com/p/DhahO0yCf0f/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 18,
+      "views": 38,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
       "id": "18069763757794839",
       "tipo": "FEED",
       "data": "2026-12-24T10:01-03:00",
@@ -74,38 +90,6 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
-     },
-     {
-      "id": "18146780041617554",
-      "tipo": "FEED",
-      "data": "2026-12-26T11:01-03:00",
-      "titulo": "Nas festas, celular some com mais facilidade. 📱",
-      "link": "https://www.instagram.com/p/DhahO0yCf0f/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 17,
-      "views": 36,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
-      "id": "18111284225201648",
-      "tipo": "FEED",
-      "data": "2026-12-22T13:01-03:00",
-      "titulo": "Computador lento nem sempre precisa ser trocado. Veja as 4 causas mais comuns 👉",
-      "link": "https://www.instagram.com/p/DhQb1oAGoo7/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 16,
-      "views": 71,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 1
      },
      {
       "id": "18225898522350680",
@@ -131,8 +115,24 @@
       "link": "https://www.instagram.com/p/Dhf4mZSH-h5/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 13,
-      "views": 50,
+      "reach": 14,
+      "views": 52,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18125321252066305",
+      "tipo": "FEED",
+      "data": "2026-12-29T13:01-03:00",
+      "titulo": "Internet caindo toda hora? O problema pode estar dentro da empresa 👉",
+      "link": "https://www.instagram.com/p/DhidZK_ESLA/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 6,
+      "views": 10,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -165,14 +165,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-22_computador-lento",
-      "tipo": null,
-      "link": "https://www.facebook.com/1194722176838251/posts/1200998399543962",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-23_boas-festas",
       "tipo": null,
@@ -220,6 +212,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-29_rede-cai",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1208834602093675",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -240,15 +240,15 @@
     "seguidores": 8,
     "posts_total": 18,
     "semana": {
-     "reach": 68,
-     "views": 238,
-     "accounts_engaged": 4,
-     "total_interactions": 13,
-     "likes": 10,
+     "reach": 62,
+     "views": 193,
+     "accounts_engaged": 3,
+     "total_interactions": 10,
+     "likes": 8,
      "comments": 0,
-     "shares": 3,
+     "shares": 2,
      "saves": 0,
-     "profile_views": 8,
+     "profile_views": 5,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -463,18 +463,18 @@
    "nome": "Lucra Studio",
    "instagram": {
     "usuario": "lucrastudio",
-    "seguidores": 52,
-    "posts_total": 29,
+    "seguidores": 53,
+    "posts_total": 30,
     "semana": {
-     "reach": 62,
-     "views": 165,
-     "accounts_engaged": 2,
-     "total_interactions": 4,
+     "reach": 49,
+     "views": 113,
+     "accounts_engaged": 1,
+     "total_interactions": 3,
      "likes": 2,
      "comments": 0,
-     "shares": 2,
+     "shares": 1,
      "saves": 0,
-     "profile_views": 8,
+     "profile_views": 5,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -494,22 +494,6 @@
       "saved": 0,
       "shares": 1,
       "total_interactions": 3
-     },
-     {
-      "id": "18365154172223077",
-      "tipo": "FEED",
-      "data": "2026-12-22T11:31-03:00",
-      "titulo": "Muita gente perguntou como funciona o teste grátis do Lucra. Então aqui vai, sem letra miú",
-      "link": "https://www.instagram.com/p/DhQRhBUBk3y/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 22,
-      "views": 30,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 1
      },
      {
       "id": "17956727145083837",
@@ -624,6 +608,22 @@
       "total_interactions": 0
      },
      {
+      "id": "18451234972179084",
+      "tipo": "FEED",
+      "data": "2026-12-29T11:01-03:00",
+      "titulo": "Teste grátis que só libera metade do app não dá para chamar de teste. 🙅‍♀️",
+      "link": "https://www.instagram.com/p/DhiPoQYFTAO/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 1,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
       "id": "18161521159524595",
       "tipo": "REELS",
       "data": "2026-12-27T18:34-03:00",
@@ -697,14 +697,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-22_c30-como-funciona",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122098879095587696/posts/122104747893587696",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-22_reels-3-sinais",
       "tipo": "reels",
@@ -792,6 +784,14 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-29_c30-sem-trava",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122098879095587696/posts/122109387585587696",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -799,8 +799,8 @@
    "robo": {
     "feed": 6,
     "reels": 6,
-    "story": 27,
-    "facebook": 39,
+    "story": 28,
+    "facebook": 40,
     "erros": 0
    }
   }
