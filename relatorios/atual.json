@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-21",
-  "fim": "2026-12-28"
+  "inicio": "2026-12-22",
+  "fim": "2026-12-29"
  },
- "gerado_em": "2026-12-28T18:36-03:00",
+ "gerado_em": "2026-12-29T01:25-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -14,15 +14,15 @@
     "seguidores": 118,
     "posts_total": 48,
     "semana": {
-     "reach": 84,
-     "views": 745,
+     "reach": 85,
+     "views": 765,
      "accounts_engaged": 7,
      "total_interactions": 18,
      "likes": 16,
      "comments": 0,
      "shares": 2,
      "saves": 0,
-     "profile_views": 7,
+     "profile_views": 9,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -35,8 +35,8 @@
       "link": "https://www.instagram.com/p/DhX1k1tJWob/",
       "curtidas": 2,
       "comentarios": 0,
-      "reach": 50,
-      "views": 83,
+      "reach": 51,
+      "views": 84,
       "likes": 2,
       "comments": 0,
       "saved": 0,
@@ -115,8 +115,8 @@
       "link": "https://www.instagram.com/p/DhdGEG1j4Sd/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 14,
-      "views": 28,
+      "reach": 15,
+      "views": 30,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -132,7 +132,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 13,
-      "views": 49,
+      "views": 50,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -248,7 +248,7 @@
      "comments": 0,
      "shares": 3,
      "saves": 0,
-     "profile_views": 6,
+     "profile_views": 8,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -464,10 +464,10 @@
    "instagram": {
     "usuario": "lucrastudio",
     "seguidores": 52,
-    "posts_total": 28,
+    "posts_total": 29,
     "semana": {
      "reach": 62,
-     "views": 162,
+     "views": 165,
      "accounts_engaged": 2,
      "total_interactions": 4,
      "likes": 2,
@@ -528,15 +528,15 @@
       "total_interactions": 0
      },
      {
-      "id": "18456460567135510",
+      "id": "17957029761358213",
       "tipo": "REELS",
-      "data": "2026-12-21T20:02-03:00",
-      "titulo": "Testar antes de pagar. Do jeito que deveria ser. 💜",
-      "link": "https://www.instagram.com/reel/DhOnFpNPMRw/",
+      "data": "2026-12-28T19:02-03:00",
+      "titulo": "Alergias, cuidados e observações: tudo à mão antes do atendimento. 📋",
+      "link": "https://www.instagram.com/reel/Dhgh6Nrutz7/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 5,
-      "views": 9,
+      "reach": 2,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -698,14 +698,6 @@
     },
     "posts": [
      {
-      "id": "2026-12-21_c30-reels-pov",
-      "tipo": "reels",
-      "link": null,
-      "reacoes": null,
-      "comentarios": null,
-      "compartilhamentos": null
-     },
-     {
       "id": "2026-12-22_c30-como-funciona",
       "tipo": "feed",
       "link": "https://www.facebook.com/122098879095587696/posts/122104747893587696",
@@ -792,6 +784,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-28_reels-anamnese",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
      }
     ],
     "seguidores_antes": 0
@@ -808,12 +808,12 @@
  "avisos": [
   "GymFlow FB post 122112932331570485: Facebook 400 em 122112932331570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "GymFlow FB post 122114116587570485: Facebook 400 em 122114116587570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122104130973587696: Facebook 400 em 122104130973587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122105139633587696: Facebook 400 em 122105139633587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122106279375587696: Facebook 400 em 122106279375587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122106864207587696: Facebook 400 em 122106864207587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122108361015587696: Facebook 400 em 122108361015587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122108767857587696: Facebook 400 em 122108767857587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
+  "Lucra Studio FB post 122108767857587696: Facebook 400 em 122108767857587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+  "Lucra Studio FB post 122109163623587696: Facebook 400 em 122109163623587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
  ],
  "comparado_com": {
   "inicio": "2026-12-21",
