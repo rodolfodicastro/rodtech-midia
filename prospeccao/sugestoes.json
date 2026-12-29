@@ -37,37 +37,437 @@
   "n07",
   "zawszepiekna.eu"
  ],
- "atualizado_em": "2026-12-29T00:45-03:00",
+ "atualizado_em": "2026-12-29T14:22-03:00",
  "ultima_execucao": {
   "hashtags": [
    "cabeleireirarecife",
    "unhasrecife",
-   "salaodebelezarecife",
-   "esteticistarecife",
-   "sobrancelharecife",
-   "limpezadepelerecife",
-   "massoterapiarecife"
+   "trancasrecife",
+   "esteticaboaviagem",
+   "designdesobrancelhas",
+   "micropigmentacao",
+   "esteticista"
   ],
   "fixas": [
    "cabeleireirarecife",
    "unhasrecife"
   ],
   "posts_por_tag": {
-   "salaodebelezarecife": 7,
-   "limpezadepelerecife": 5,
+   "designdesobrancelhas": 8,
+   "esteticista": 8,
    "unhasrecife": 8,
-   "sobrancelharecife": 1,
-   "cabeleireirarecife": 6,
-   "massoterapiarecife": 1
+   "micropigmentacao": 8,
+   "cabeleireirarecife": 7,
+   "trancasrecife": 1
   },
   "autores": 0,
-  "candidatos": 2,
+  "candidatos": 0,
   "consultados": 0,
   "novos": 0,
-  "posts": 192,
+  "posts": 200,
   "avisos": []
  },
  "posts": [
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhimI_LpgVE/",
+   "legenda": "Um olhar renovado faz toda a diferença! 🤎 \n\nSobrancelhas bem desenhadas valorizam a beleza natural, realçam o olhar e destacam ainda mais a sua expressão.\n\nCada detalhe é pensado com carinho, cuidado e dedicação, respeit",
+   "quando": "2026-12-29T17:19:04+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhimJy-poEY/",
+   "legenda": "🤎Sobrancelhas naturais, alinhadas e valorizadas na medida certa. Porque a verdadeira beleza está em realçar o que já é lindo!\n\n#DesignDeSobrancelhas #HennaNatural #EfeitoOmbré #SobrancelhasPerfeitas #AteliêLaraFernandes",
+   "quando": "2026-12-29T17:18:31+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/Dhil9LFxTY_/",
+   "legenda": "#esteticista",
+   "quando": "2026-12-29T17:16:46+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/Dhil601vzuI/",
+   "legenda": "*De olho fechado e já tá um escândalo! 😍✨*\n\nOlha esse volume, esse pretinho intenso e essa curvatura da Extensão de Cílios. Sobrancelha desenhada + cílios poderosos = combinação perfeita!\n\nAcordar assim todos os dias não",
+   "quando": "2026-12-29T17:16:17+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/reel/Dhilwuyp5fP/",
+   "legenda": "✨ O segredo de uma sobrancelha perfeita está em cada detalhe! 🤎\nVem acompanhar o passo a passo dessa transformação com henna: do início à finalização, valorizando o olhar e realçando a beleza natural de cada cliente! 😍\nP",
+   "quando": "2026-12-29T17:16:00+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/p/Dhil1p4FnYo/",
+   "legenda": "Unas cejas bien diseñadas pueden transformar tu mirada sin perder tu esencia. ✨\n\nCon nuestro Brow Lamination conseguimos mayor definición, estructura y armonía, respetando la forma natural de tus cejas.\n\nReserva tu cita ",
+   "quando": "2026-12-29T17:15:31+0000",
+   "curtidas": null,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/Dhilnk1PS98/",
+   "legenda": "40 horas semanais? Na área da beleza, isso é praticamente meio expediente! 😂\n\nQuem trabalha com estética no final do ano sabe: o café esfria, o almoço vira lanche, a agenda não tem espaço e sempre aparece aquela cliente ",
+   "quando": "2026-12-29T17:15:25+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhilhViAjPz/",
+   "legenda": "✨Uma sobrancelha bonita vai muito além do design: os cuidados diários fazem toda a diferença para manter os fios saudáveis, alinhados e naturais. 🤎\n\nSeparei algumas dicas simples para você cuidar das suas sobrancelhas e ",
+   "quando": "2026-12-29T17:14:56+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhilwOnTzk5/",
+   "legenda": "✨🌸 Realce sua beleza com nossos cuidados especiais! Oferecemos tratamentos faciais para cuidar da pele, melhorar a aparência dos poros e valorizar sua beleza natural. Também trabalhamos com design de sobrancelhas para de",
+   "quando": "2026-12-29T17:14:49+0000",
+   "curtidas": 0,
+   "comentarios": 1,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhilXBwTvlm/",
+   "legenda": "✨ Um olhar marcante começa com sobrancelhas bem definidas!\n\nA henna realça o desenho, valoriza o olhar e traz aquele toque de beleza e sofisticação que faz toda a diferença. 🤎\n\nSua beleza merece esse cuidado!\n\n📲 Agende s",
+   "quando": "2026-12-29T17:13:19+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "designdesobrancelhas",
+   "link": "https://www.instagram.com/p/DhilcVXFhUy/",
+   "legenda": "Feliz Natal da equipe Suzy.\n\nE uma ideia para o ano que vem: guarde o desconto para quem volta.\n\n#designdesobrancelhas #extensaodecilios #esteticista",
+   "quando": "2026-12-29T17:12:10+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhikIYBtdVV/",
+   "legenda": "Clínica de estética sem site em 2027 perde cliente pro Google. Site profissional por R$ 199,99. Você vê a prévia antes de pagar.\r\n\r\nLink na bio.\r\n\r\n#clinicadeestetica #esteticista #estetica #sitesprofissionais #negociolo",
+   "quando": "2026-12-29T17:05:09+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhikJRtBk3f/",
+   "legenda": "Piel fina, opaca y sin brillo a los 45... no lo normalices. ✨\n\nA esta edad la piel no solo necesita crema, necesita estrategia: recuperar hidratación, reforzar la barrera cutánea y estimular el colágeno de forma progresi",
+   "quando": "2026-12-29T17:03:35+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhikHpVurzb/",
+   "legenda": "Si tu centro no está en la mejor calle y crees que por eso te faltan clientas… lee esto. 👇\n\nUn pueblo de poco más de 1.000 habitantes.\nCarretera secundaria, llena de curvas.\nNinguna gran ciudad cerca.\n\nY aun así… miles d",
+   "quando": "2026-12-29T17:03:33+0000",
+   "curtidas": 7,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhikPYrh8H6/",
+   "legenda": "Investimento com retorno garantido no espelho 💸🪞\n\n#estetica #esteticista #memesdeestetica #humordeestetica #vidadeesteticista",
+   "quando": "2026-12-29T17:02:02+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "esteticista",
+   "link": "https://www.instagram.com/reel/DhikFdUJHGQ/",
+   "legenda": "22:47, la pasta en la mesa y… «Perdona, mañana no puedo ir, me ha surgido algo» 🍝🕯️\n\nY ahí se va la noche: ¿le cobro?, ¿le digo algo?, ¿a quién llamo para las nueve?\n\nCon Meetra, tu política de cancelación está clara des",
+   "quando": "2026-12-29T17:00:41+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhiZyTpFiRf/",
+   "legenda": "Muita gente confunde, mas unha em gel e esmaltação em gel não são a mesma coisa. 💅✨\n\nUma alonga e constrói estrutura. A outra mantém tua unha natural com brilho e durabilidade.\n\nAqui na RR, nas duas a gente mantém nosso ",
+   "quando": "2026-12-29T17:00:01+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "micropigmentacao",
+   "link": "https://www.instagram.com/p/Dhii-MTJpvR/",
+   "legenda": "Reconstruir também é uma forma de transformar. ✨\n\nApós seis sessões de remoção a laser da micropigmentação antiga, realizamos a reconstrução das sobrancelhas com a técnica Nanoblading, devolvendo leveza, harmonia e natur",
+   "quando": "2026-12-29T16:51:37+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "micropigmentacao",
+   "link": "https://www.instagram.com/reel/Dhihn3Isxp0/",
+   "legenda": "Comenta VENDER que eu te mando o kit para vender nanofios no direct. 💌\n\nNinguém diz que é pigmentado. 🤍\n\nNanofios é fio a fio com agulha nano: o desenho segue o formato do rosto, o pigmento fica na camada certa e preench",
+   "quando": "2026-12-29T16:50:19+0000",
+   "curtidas": 3,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "micropigmentacao",
+   "link": "https://www.instagram.com/p/DhiikpMjFMg/",
+   "legenda": "O detalhe que muda tudo 🤎\n\nBold Brows é traço a traço, respeitando a tua sobrancelha natural.\n\nEscreve NATURAL por mensagem para a tua avaliação digital gratuita.\n\n#boldbrows #sobrancelhas #micropigmentacao #loule #algar",
+   "quando": "2026-12-29T16:47:05+0000",
+   "curtidas": 2,
+   "comentarios": 2,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireirarecife",
+   "link": "https://www.instagram.com/reel/DhieEdQIAVB/",
+   "legenda": "2026 não mudou só a minha vida, mudou o meu jeito de ver a vida ✨ Gratidão a Deus por cada aprendizado desse ano. E pra você, o que 2026 mudou? Me conta aqui nos comentários 💛\n\n#reflexaodefimdeano #gratidaoadeus #reflexa",
+   "quando": "2026-12-29T16:09:15+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "micropigmentacao",
+   "link": "https://www.instagram.com/reel/Dhicoljya7m/",
+   "legenda": "A cliente da sobrancelha que nunca mais voltou ✨\n\nCom cartão fidelidade digital, ela lembra de você e volta. Chama no direct 📲\n\n#designdesobrancelhas #sobrancelhas #extensaodecilios #lashdesigner #micropigmentacao #henna",
+   "quando": "2026-12-29T16:00:15+0000",
+   "curtidas": 3,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "micropigmentacao",
+   "link": "https://www.instagram.com/reel/DhicuyvhZUk/",
+   "legenda": "A cliente da sobrancelha que nunca mais voltou ✨\n\nCom cartão fidelidade digital, ela lembra de você e volta. Chama no direct 📲\n\n#designdesobrancelhas #sobrancelhas #extensaodecilios #lashdesigner #micropigmentacao #henna",
+   "quando": "2026-12-29T16:00:12+0000",
+   "curtidas": 0,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "micropigmentacao",
+   "link": "https://www.instagram.com/reel/DhicpfDBOfl/",
+   "legenda": "A cliente da sobrancelha que nunca mais voltou ✨\n\nCom cartão fidelidade digital, ela lembra de você e volta. Chama no direct 📲\n\n#designdesobrancelhas #sobrancelhas #extensaodecilios #lashdesigner #micropigmentacao #henna",
+   "quando": "2026-12-29T16:00:09+0000",
+   "curtidas": 1,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "micropigmentacao",
+   "link": "https://www.instagram.com/reel/DhicpINKmgz/",
+   "legenda": "A cliente da sobrancelha que nunca mais voltou ✨\n\nCom cartão fidelidade digital, ela lembra de você e volta. Chama no direct 📲\n\n#designdesobrancelhas #sobrancelhas #extensaodecilios #lashdesigner #micropigmentacao #henna",
+   "quando": "2026-12-29T16:00:08+0000",
+   "curtidas": 1,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "micropigmentacao",
+   "link": "https://www.instagram.com/p/DhicTIOP-3F/",
+   "legenda": "O resultado de uma micropigmentação Shadow após a cicatrização: sobrancelhas mais definidas, preenchidas e harmoniosas, sem perder a naturalidade.\n\nA técnica proporciona:\n✨ Mais definição e simetria visual.\n✨ Preenchimen",
+   "quando": "2026-12-29T15:53:04+0000",
+   "curtidas": null,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireirarecife",
+   "link": "https://www.instagram.com/reel/DhiZ5AlMIYS/",
+   "legenda": "Uma iluminada saindo 😍✨\n.\n.\n.\n.\n.\n.\n#salaodebelezarecife #ipsep #salaodebeleza #cabeleireirarecife #mechasrecife",
+   "quando": "2026-12-29T15:32:18+0000",
+   "curtidas": null,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhiSe3QjvYI/",
+   "legenda": "Você já deu um check para o final de ano? ✨\n\nSobrancelhas ✅\nUnhas ✅\nCabelo ✅\n\nSe você ainda não fez algum deles, calma: ainda dá tempo de agendar e começar o ano renovada, cuidada e brilhando! 🤎\n\nDia 31 a gente atende da",
+   "quando": "2026-12-29T15:30:07+0000",
+   "curtidas": 6,
+   "comentarios": 1,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/reel/DhiXfA0pkU8/",
+   "legenda": "Vamos fazer uma pausa rapidinha para começar 2027 com energia renovada! ✨\n\n💅 Até 31/12: atendimento normal\n🤍 De 1 a 5/1: recesso\n📅 6/1, quarta-feira: estamos de volta\n\nJá deixe seu horário de janeiro marcado pelo WhatsAp",
+   "quando": "2026-12-29T15:10:05+0000",
+   "curtidas": 5,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/reel/Dhi_kKQR4rb/",
+   "legenda": "Últimas vagas de 2026! \n\nMande mensagem no nosso WhatsApp e garanta seu horário! \n\n📲(81) 99777-1099\n\n📍Rua José Bonifácio, 1099 - Galeria vitrine da Torre \n\n#mariaborboletatorre #cabelorecife #salaorecife #unhasrecife #co",
+   "quando": "2026-12-29T15:00:04+0000",
+   "curtidas": 6,
+   "comentarios": 6,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhfqODqE2Vh/",
+   "legenda": "Nude com florzinha branca e detalhe dourado na ponta 🌸\nUm encanto em cada detalhe, feita com carinho 💅\n✨ Até aqui me ajudou o Senhor\n#unhasdegel #unhasrecife #jiquia",
+   "quando": "2026-12-29T15:00:03+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/reel/DhiPhPUBqXy/",
+   "legenda": "Tua unha em gel já tá pedindo manutenção? 👀💅\n\nFica de olho nesses 3 sinais:\n\n1. Cresceu e apareceu aquele espaço perto da cutícula\n2. Começou a prender no cabelo ou na roupa\n3. Perdeu o brilho e o formato\n\nSe tu percebeu",
+   "quando": "2026-12-29T14:00:10+0000",
+   "curtidas": 17,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireirarecife",
+   "link": "https://www.instagram.com/reel/DhiMwspu_Md/",
+   "legenda": "Cabelo pronto para o Réveillon ✨\n\nA virada do ano pede um visual à altura: mechas, corte e unhas com aquele brilho que a gente ama. 🤎\n\nQuer virar o ano com o cabelo dos sonhos? Chama no WhatsApp e agenda seu horário!\n📲 A",
+   "quando": "2026-12-29T13:36:44+0000",
+   "curtidas": 0,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/DhiE__2IPK4/",
+   "legenda": "O vermelho perfeito existe e eu posso provar nessa foto! ❤️✨\nAlongamento em gel no formato stiletto com acabamento impecável e brilho na medida certa.\n#unhasrecife #unhasperfeitas #alongamentodeunhas #nailsbrasil #unhasc",
+   "quando": "2026-12-29T12:28:34+0000",
+   "curtidas": 7,
+   "comentarios": 0,
+   "tipo": "CAROUSEL_ALBUM",
+   "novo": true
+  },
+  {
+   "tag": "unhasrecife",
+   "link": "https://www.instagram.com/p/Dhh__OLPii7/",
+   "legenda": "#unhasrecife #unhasreveillon #unhasdelicadas💅 #unhasdouradas #unhasclaras",
+   "quando": "2026-12-29T11:44:49+0000",
+   "curtidas": 2,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "novo": true
+  },
+  {
+   "tag": "trancasrecife",
+   "link": "https://www.instagram.com/reel/DhhzSXuiKld/",
+   "legenda": "Box Braids ✨ comprimento, definição e aquele acabamento impecável!\nUm clássico que nunca sai de moda e combina com tudo 😍\nAgenda de janeiro aberta — chama no direct e garante seu horário 📩\n📍 Recife\n#boxbraids #trancasrec",
+   "quando": "2026-12-29T09:54:27+0000",
+   "curtidas": 19,
+   "comentarios": 2,
+   "tipo": "VIDEO",
+   "novo": true
+  },
+  {
+   "tag": "cabeleireirarecife",
+   "link": "https://www.instagram.com/reel/DhgZEynTkXk/",
+   "legenda": "#designdecorte #cortefeminino #cabeleireirarecife #recife #camadas",
+   "quando": "2026-12-28T20:46:05+0000",
+   "curtidas": 89,
+   "comentarios": 2,
+   "tipo": "VIDEO",
+   "novo": false
+  },
+  {
+   "tag": "cabeleireirarecife",
+   "link": "https://www.instagram.com/reel/DhgXeBUv1hj/",
+   "legenda": "Seu cabelo está caindo muito e não cresce como antes? 🤎\n\nNo capítulo 11 do meu livro \"A Bíblia do Lavatório\", eu trago um caso ilustrativo: uma cliente relatava queda acentuada nos últimos meses e desejava iniciar tratam",
+   "quando": "2026-12-28T20:31:50+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": false
+  },
+  {
+   "tag": "cabeleireirarecife",
+   "link": "https://www.instagram.com/reel/DhgIYNdTG10/",
+   "legenda": "#designdecorte #cortefeminino #cabeleireirarecife #recife",
+   "quando": "2026-12-28T18:20:30+0000",
+   "curtidas": 56,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "novo": false
+  },
+  {
+   "tag": "cabeleireirarecife",
+   "link": "https://www.instagram.com/reel/DhgFxqLRN3g/",
+   "legenda": "Como explico isso kkkkkkkk\n#viral #cabelo #progressiva #cabeloliso #cabeleireirarecife",
+   "quando": "2026-12-28T17:58:16+0000",
+   "curtidas": 19,
+   "comentarios": 1,
+   "tipo": "VIDEO",
+   "novo": false
+  },
   {
    "tag": "salaodebelezarecife",
    "link": "https://www.instagram.com/p/Dhg8_h4Dq4N/",
@@ -139,16 +539,6 @@
    "novo": true
   },
   {
-   "tag": "cabeleireirarecife",
-   "link": "https://www.instagram.com/reel/DhgZEynTkXk/",
-   "legenda": "#designdecorte #cortefeminino #cabeleireirarecife #recife #camadas",
-   "quando": "2026-12-28T20:46:05+0000",
-   "curtidas": 71,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
    "tag": "unhasrecife",
    "link": "https://www.instagram.com/p/DhgZIWllgVE/",
    "legenda": "O branco continua bonito na virada, só deixou de ser obrigatório. A unha acompanha você na festa, nas fotos e nas primeiras semanas de janeiro, então merece uma escolha com a sua cara, e não com a da maioria. \n\nVale pens",
@@ -156,16 +546,6 @@
    "curtidas": 17,
    "comentarios": 12,
    "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "cabeleireirarecife",
-   "link": "https://www.instagram.com/reel/DhgXeBUv1hj/",
-   "legenda": "Seu cabelo está caindo muito e não cresce como antes? 🤎\n\nNo capítulo 11 do meu livro \"A Bíblia do Lavatório\", eu trago um caso ilustrativo: uma cliente relatava queda acentuada nos últimos meses e desejava iniciar tratam",
-   "quando": "2026-12-28T20:31:50+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "VIDEO",
    "novo": true
   },
   {
@@ -189,32 +569,12 @@
    "novo": true
   },
   {
-   "tag": "cabeleireirarecife",
-   "link": "https://www.instagram.com/reel/DhgIYNdTG10/",
-   "legenda": "#designdecorte #cortefeminino #cabeleireirarecife #recife",
-   "quando": "2026-12-28T18:20:30+0000",
-   "curtidas": 55,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": false
-  },
-  {
    "tag": "unhasrecife",
    "link": "https://www.instagram.com/reel/DhgGE45hIu0/",
    "legenda": "A todas as clientes que sentaram em minha cadeira em 2026, gratidão! 🥹🤍\n\n#fyp #foryou #unhasrecife",
    "quando": "2026-12-28T17:59:47+0000",
    "curtidas": 11,
    "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": false
-  },
-  {
-   "tag": "cabeleireirarecife",
-   "link": "https://www.instagram.com/reel/DhgFxqLRN3g/",
-   "legenda": "Como explico isso kkkkkkkk\n#viral #cabelo #progressiva #cabeloliso #cabeleireirarecife",
-   "quando": "2026-12-28T17:58:16+0000",
-   "curtidas": 12,
-   "comentarios": 1,
    "tipo": "VIDEO",
    "novo": false
   },
@@ -1706,286 +2066,6 @@
    "curtidas": 0,
    "comentarios": 0,
    "tipo": "IMAGE",
-   "novo": true
-  },
-  {
-   "tag": "podologia",
-   "link": "https://www.instagram.com/reel/DharCOKCorn/",
-   "legenda": "Primeira etapa do tratamento  quase concluída ✨\n\nUnha saudável não nasce da noite pro dia. É cuidado, constância e acompanhamento profissional em cada etapa.\n\nAqui você vê o início do tratamento das unhas, a primeira eta",
-   "quando": "2026-12-26T15:27:55+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "podologia",
-   "link": "https://www.instagram.com/p/Dhaq_fYlt71/",
-   "legenda": "Sua agenda de 2027 pode começar a ser resolvida agora.\n\nEncher a agenda não é sorte nem \"sair mais nas redes\". São 5 passos simples — e os cinco já estão no carrossel. Arraste para o lado 👉\n\n1️⃣ Técnica que fideliza — o ",
-   "quando": "2026-12-26T15:26:37+0000",
-   "curtidas": 2,
-   "comentarios": 1,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "podologia",
-   "link": "https://www.instagram.com/p/Dhaq8WfExgJ/",
-   "legenda": "Pele saudável no verão. ☀️✨\n\nProtetor solar todos os dias, hidratação e limpeza suave fazem diferença na saúde da pele — principalmente nos dias de sol forte.\n\nDermatologia clínica/funcional, saúde estética e podologia c",
-   "quando": "2026-12-26T15:26:18+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "IMAGE",
-   "novo": true
-  },
-  {
-   "tag": "podologia",
-   "link": "https://www.instagram.com/reel/DhaqqOBtbRh/",
-   "legenda": "Ellos también tienen su espacio en Coco Nails 🌿\r\n\r\nPedicuría, podología y podología láser.\r\n¿Uña dañada? Te ayudamos a recuperarla.\r\n\r\n📍 Downtown Greenville\r\n📩 Consultanos y reservá tu turno . #CocoNailsSpa #Podologia #P",
-   "quando": "2026-12-26T15:24:29+0000",
-   "curtidas": 3,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "maquiadora",
-   "link": "https://www.instagram.com/reel/DhaqDgWT1tV/",
-   "legenda": "Gostei dela porque ela é muito macia e tem o formato perfeito! #esponjademaquiagem #maquiadoraprofissional #maquiagem #maquiadora #makeuptutorials",
-   "quando": "2026-12-26T15:19:28+0000",
-   "curtidas": 92,
-   "comentarios": 60,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "maquiadora",
-   "link": "https://www.instagram.com/reel/DhapprIAeQq/",
-   "legenda": "Eu juro que tem lógica… ele só não entende 😂🤍\n\nQual parte fez menos sentido pra você?\n\n#GRWM #Maquiadora #Lifestyle #RotinaReal #Humor",
-   "quando": "2026-12-26T15:16:25+0000",
-   "curtidas": 38,
-   "comentarios": 22,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "maquiadora",
-   "link": "https://www.instagram.com/p/Dhapsj3Fru3/",
-   "legenda": "Amo todas! 💗\n\n#maquiadora #riachaododantassergipe #maquiagem #ᴇxᴘʟᴏʀᴀʀ #explorar",
-   "quando": "2026-12-26T15:15:18+0000",
-   "curtidas": 17,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "depilacao",
-   "link": "https://www.instagram.com/p/Dhapifgjpkb/",
-   "legenda": "Cansada de sofrer pra se depilar? 😩\nEsse creme depilatório da Botica Brasil com Aloe Vera é só passar, esperar 15 minutinhos e tirar — sem lâmina e sem cera. E o pote de 250g rende várias aplicações e ajuda a deixar a pe",
-   "quando": "2026-12-26T15:13:59+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "depilacao",
-   "link": "https://www.instagram.com/reel/DhapAqhMii7/",
-   "legenda": "Se você odeia lâmina e pelo encravado... 👀\n\nComenta QUERO que te mando o link no direct 👇\nLink geral dos achadinhos: https://collshp.com/descobriu.achadinhos\nClicável também na vitrine da bio.\n\n#publi #achadinhos #autocu",
-   "quando": "2026-12-26T15:09:53+0000",
-   "curtidas": 5,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "depilacao",
-   "link": "https://www.instagram.com/p/DhaocFGjiV4/",
-   "legenda": "Já temos a data da nossa depilação Day 7 de janeiro.\n#fotodepilacaoaracaju #depilacao #aracaju",
-   "quando": "2026-12-26T15:04:19+0000",
-   "curtidas": 2,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "depilacao",
-   "link": "https://www.instagram.com/reel/DhaoEaVOWoy/",
-   "legenda": "Depiladora, quem é a sua cliente mais fiel? Sem chutar. 💛\n\nQuem volta sempre não dá trabalho, e acaba esquecida.\n\nCom as clientes mais fiéis no app:\n1. O Financeiro mostra as mais fiéis do mês\n2. O filtro VIP separa quem",
-   "quando": "2026-12-26T15:02:01+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "depilacao",
-   "link": "https://www.instagram.com/reel/DhaoGKIg4wI/",
-   "legenda": "Combos não contam no limite de serviços do plano.\n\nTeste 30 dias grátis, sem cartão: link na bio 👆 reserva360.com.br\n\n#reserva360 #agendamentoonline #agendaonline #linknabio #gestaodenegocios #empreendedorismo #pix #what",
-   "quando": "2026-12-26T15:01:52+0000",
-   "curtidas": 2,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/reel/DhaoCoLhs_p/",
-   "legenda": "Num momento tão especial, cuidar das suas unhas será o meu maior prazer! 🤍✨\n\n#noiva #casamento #nails #unhasrecife #almondnails",
-   "quando": "2026-12-26T15:00:05+0000",
-   "curtidas": 13,
-   "comentarios": 14,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "depilacao",
-   "link": "https://www.instagram.com/reel/Dhan7U7BXq2/",
-   "legenda": "A cera no ponto certo faz toda a diferença! ✨\n\nFoi assim na nossa aula de Epilação Profissional de terça à noite: técnica, temperatura e segurança na prática.\n\n💚 Epilação Profissional — R$ 299,99\n\nQuem fecha matrícula em",
-   "quando": "2026-12-26T15:00:05+0000",
-   "curtidas": 2,
-   "comentarios": 1,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhYFhysjopo/",
-   "legenda": "Nude longa com francesinha branca e detalhe dourado ✨\nElegante, delicada e feita com muito carinho 💅\n#unhasdegel #unhasrecife #jiquia\n✨ Até aqui me ajudou o Senhor",
-   "quando": "2026-12-26T15:00:02+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "IMAGE",
-   "novo": true
-  },
-  {
-   "tag": "depilacao",
-   "link": "https://www.instagram.com/p/DhanxJ2k7-o/",
-   "legenda": "Prática supervisionada de verdade! ✨\n\nNa aula de Epilação de terça à noite, a aluna aprende fazendo, com supervisão e correção a cada etapa.\n\n💚 Epilação Profissional — R$ 299,99\n\nQuem fecha matrícula em dezembro garante ",
-   "quando": "2026-12-26T14:58:31+0000",
-   "curtidas": 2,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "cabeleireirarecife",
-   "link": "https://www.instagram.com/reel/DhaR5XApsoY/",
-   "legenda": "Progressiva de luxo ✨\n\nTratamento profundo cuidando dos fios antes da química, pra devolver o brilho e deixar 100% liso, sem formol 😍\n\nE o feedback da cliente foi: perfeito e super lisinho ainda secando 💖\n\nQuer entrar o ",
-   "quando": "2026-12-26T12:00:05+0000",
-   "curtidas": 12,
-   "comentarios": 6,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "cabeleireirarecife",
-   "link": "https://www.instagram.com/reel/DhDqaGcwUTe/",
-   "legenda": "Seu loiro amarelou rápido? Talvez o erro esteja aqui ✨\n1. Água muito quente e antirresíduo toda hora — ressecam o fio e desbotam o tom.\n2. Sol e piscina sem proteção — cloro e sol amarelam e podem até esverdear o loiro.\n",
-   "quando": "2026-12-26T12:00:02+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhaOlT-DwiC/",
-   "legenda": "Nude com francesinha branca e dourada e estrelinha ✨\nQuadradinha e delicada, feita com carinho 💅\n✨ Até aqui me ajudou o Senhor\n#unhasdegel #unhasrecife #jiquia",
-   "quando": "2026-12-26T11:18:30+0000",
-   "curtidas": 2,
-   "comentarios": 0,
-   "tipo": "IMAGE",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/reel/DhaGabXvjU3/",
-   "legenda": "Unhas impecáveis em Olinda – PE ✨\nEsmaltação em gel, Nail Art e Alongamentos com durabilidade de verdade.\nQuer a sua assim? Toca no link da bio e agenda pelo WhatsApp 👇\n📍 Olinda – PE | Recife – Pernambuco\n#unhasolinda #u",
-   "quando": "2026-12-26T10:07:16+0000",
-   "curtidas": 2,
-   "comentarios": 0,
-   "tipo": "VIDEO",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhZJUqBG7DV/",
-   "legenda": "Você sonha em viver de unhas? Então esse post é pra você 💅✨\n\nEu dou três consultorias aqui no meu espaço.\n\n🌟 Consultoria Iniciante — pra quem tá começando do zero no mundo das nails\n🌟 Consultoria Nail Art — pra quem quer",
-   "quando": "2026-12-26T01:13:11+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhZJFBwlkzc/",
-   "legenda": "O perolado que ficou lindo demais\n\n#unhademilhões #unhasbaixadacolina #unhadecoradas #unhasdegel💅\n#unhasrecife",
-   "quando": "2026-12-26T01:11:03+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhZIKesFlyV/",
-   "legenda": "O rosinha magnético 🧲 mais fofo 🩷 \n\n#unhademilhões #unhasbaixadacolina #unhadecoradas #unhasdegel💅\n#unhasrecife",
-   "quando": "2026-12-26T01:03:03+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhZHguHFoWL/",
-   "legenda": "Perfeita 😍\n\n#unhademilhões #unhasbaixadacolina #unhadecoradas #unhasdegel💅\n#unhasrecife",
-   "quando": "2026-12-26T00:57:21+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhZHLQCFlub/",
-   "legenda": "Curtinhas com estilo🤎✨\n\n#unhademilhões #unhasbaixadacolina #unhadecoradas #unhasdegel💅\n#unhasrecife",
-   "quando": "2026-12-26T00:54:25+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhZGtbwlvrr/",
-   "legenda": "Apenas ela que ama nude\n\n#unhademilhões #unhasbaixadacolina #unhadecoradas #unhasdegel💅\n#unhasrecife",
-   "quando": "2026-12-26T00:50:21+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/p/DhZGLq3llqp/",
-   "legenda": "Essa por incrível que pareça deu muito trabalho.\nUnha roída, côncava, com bifes e arrancadas....foi guerra...as vencemos 🙏🏽\n\n#unhademilhões #unhasbaixadacolina #unhadecoradas #unhasdegel💅\n#unhasrecife",
-   "quando": "2026-12-26T00:45:44+0000",
-   "curtidas": 0,
-   "comentarios": 0,
-   "tipo": "CAROUSEL_ALBUM",
-   "novo": true
-  },
-  {
-   "tag": "unhasrecife",
-   "link": "https://www.instagram.com/reel/DhZEgAhzpCk/",
-   "legenda": "Essa por incrível que pareça deu muito trabalho.\nUnha roída, côncava, com bifes e arrancadas....foi guerra...as vencemos 🙏🏽\n\n#unhademilhões #unhasbaixadacolina #unhadecoradas #unhasdegel💅\n#unhasrecife",
-   "quando": "2026-12-26T00:31:54+0000",
-   "curtidas": 1,
-   "comentarios": 0,
-   "tipo": "VIDEO",
    "novo": true
   }
  ],
