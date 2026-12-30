@@ -1747,7 +1747,15 @@
       "imagens": [
         "lucra/midia/2026-12-30_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18172227556542371",
+      "publicado_em": "2026-12-30T11:31:24+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4063527773033308838",
+      "facebook": {
+        "status": "publicado",
+        "id": "1138556232548153",
+        "publicado_em": "2026-12-30T11:31:29+00:00"
+      }
     },
     {
       "id": "2026-12-30_ritual-novo-mes",
