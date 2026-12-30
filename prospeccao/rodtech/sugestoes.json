@@ -12,6 +12,17 @@
  "posts": [
   {
    "tag": "jaboataodosguararapes",
+   "link": "https://www.instagram.com/p/DhlI4e8DnLx/",
+   "legenda": "🚨💧 TAPACURÁ ROMPE DE NOVO E 124 BAIRROS FICAM SEM ÁGUA NO GRANDE RECIFE!\n\nMal a água tinha começado a voltar e já faltou outra vez, meu povo! Na madrugada desta quarta-feira (30), um novo vazamento foi identificado na ad",
+   "quando": "2026-12-30T17:00:18+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "nota": 4,
+   "novo": true
+  },
+  {
+   "tag": "jaboataodosguararapes",
    "link": "https://www.instagram.com/p/DhlCAVLEXRi/",
    "legenda": "Cada batimento acompanhado, cada laudo entregue e cada vida cuidada fizeram de 2026 um ano inesquecível por aqui. 💚\n\nOlhar para trás hoje traz uma certeza imensa: saúde de verdade se constrói com presença, escuta e confi",
    "quando": "2026-12-30T16:00:16+0000",
@@ -19,7 +30,7 @@
    "comentarios": 0,
    "tipo": "IMAGE",
    "nota": 4,
-   "novo": true
+   "novo": false
   },
   {
    "tag": "jaboataodosguararapes",
@@ -30,18 +41,18 @@
    "comentarios": 0,
    "tipo": "IMAGE",
    "nota": 4,
-   "novo": true
+   "novo": false
   },
   {
    "tag": "lojarecife",
    "link": "https://www.instagram.com/reel/DhkiR2GPDMl/",
    "legenda": "Tule em algodão. É delicado, fresquinho, leve, perfeito para ocasiões que também pedem algo leve mas sem perder a elegância. ✨🤌🏽😮‍💨🤩\n\n$149,90 | M veste 38/40, G veste 42/44 e GG veste 46/48.\n\n 💳 Facilitamos sua compra: p",
    "quando": "2026-12-30T11:23:15+0000",
-   "curtidas": 22,
+   "curtidas": 24,
    "comentarios": 0,
    "tipo": "VIDEO",
    "nota": 4,
-   "novo": true
+   "novo": false
   },
   {
    "tag": "lojarecife",
@@ -52,18 +63,18 @@
    "comentarios": 2,
    "tipo": "VIDEO",
    "nota": 4,
-   "novo": true
+   "novo": false
   },
   {
    "tag": "lojarecife",
    "link": "https://www.instagram.com/reel/Dhi30c3vexA/",
    "legenda": "O vestido perfeito existe e ele pode ser seu! Corre aqui pra ver mais detalhes!! 🤎✨ \n\nVestido todo em tricoline com detalhes em lantejoula que trás muito brilho, digno de ocasiões especiais e sociais. 🤌🏽😮‍💨\n\n$299,90 (ves",
    "quando": "2026-12-29T19:53:55+0000",
-   "curtidas": 164,
+   "curtidas": 165,
    "comentarios": 11,
    "tipo": "VIDEO",
    "nota": 4,
-   "novo": true
+   "novo": false
   },
   {
    "tag": "jaboataodosguararapes",
@@ -74,12 +85,19 @@
    "comentarios": 0,
    "tipo": "IMAGE",
    "nota": 3,
-   "novo": true
+   "novo": false
   }
  ],
  "descartados_auto": [],
- "atualizado_em": "2026-12-30T13:36-03:00",
- "desempenho_tags": {},
+ "atualizado_em": "2026-12-30T14:08-03:00",
+ "desempenho_tags": {
+  "jaboataodosguararapes": {
+   "seguidos": 1,
+   "voltaram": 0,
+   "taxa": 0.25,
+   "fixa": false
+  }
+ },
  "ultima_execucao": {
   "hashtags": [
    "autopecasrecife",
@@ -92,14 +110,14 @@
   ],
   "fixas": [],
   "posts_por_tag": {
-   "jaboataodosguararapes": 8,
-   "lojarecife": 6
+   "jaboataodosguararapes": 4,
+   "lojarecife": 3
   },
   "autores": 0,
   "candidatos": 0,
   "consultados": 0,
   "novos": 0,
-  "posts": 14,
+  "posts": 7,
   "avisos": []
  }
 }
