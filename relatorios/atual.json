@@ -4,7 +4,7 @@
   "inicio": "2026-12-23",
   "fim": "2026-12-30"
  },
- "gerado_em": "2026-12-30T00:00-03:00",
+ "gerado_em": "2026-12-30T15:03-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 118,
-    "posts_total": 49,
+    "posts_total": 50,
     "semana": {
-     "reach": 94,
-     "views": 642,
-     "accounts_engaged": 4,
-     "total_interactions": 16,
-     "likes": 13,
+     "reach": 84,
+     "views": 507,
+     "accounts_engaged": 2,
+     "total_interactions": 11,
+     "likes": 9,
      "comments": 0,
-     "shares": 3,
+     "shares": 2,
      "saves": 0,
-     "profile_views": 8,
+     "profile_views": 5,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -44,22 +44,6 @@
       "total_interactions": 5
      },
      {
-      "id": "18394934092239064",
-      "tipo": "FEED",
-      "data": "2026-12-23T13:01-03:00",
-      "titulo": "A equipe Rodtech deseja boas festas a clientes e parceiros. Obrigado pela confiança em 202",
-      "link": "https://www.instagram.com/p/DhTAlYzFiPB/",
-      "curtidas": 2,
-      "comentarios": 0,
-      "reach": 45,
-      "views": 89,
-      "likes": 2,
-      "comments": 0,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 5
-     },
-     {
       "id": "18146780041617554",
       "tipo": "FEED",
       "data": "2026-12-26T11:01-03:00",
@@ -68,7 +52,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 18,
-      "views": 38,
+      "views": 39,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -115,8 +99,8 @@
       "link": "https://www.instagram.com/p/Dhf4mZSH-h5/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 14,
-      "views": 52,
+      "reach": 15,
+      "views": 53,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -131,13 +115,29 @@
       "link": "https://www.instagram.com/p/DhidZK_ESLA/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 12,
-      "views": 38,
+      "reach": 13,
+      "views": 39,
       "likes": 1,
       "comments": 0,
       "saved": 0,
       "shares": 0,
       "total_interactions": 1
+     },
+     {
+      "id": "18087067214726198",
+      "tipo": "FEED",
+      "data": "2026-12-30T13:01-03:00",
+      "titulo": "O ano está acabando. Os arquivos da empresa estão salvos em outro lugar além do computador",
+      "link": "https://www.instagram.com/p/DhlCJamjWVk/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 4,
+      "views": 6,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2
      }
     ],
     "seguidores_antes": 118,
@@ -165,14 +165,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-23_boas-festas",
-      "tipo": null,
-      "link": "https://www.facebook.com/1194722176838251/posts/1202129002764235",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-24_tomadas-feriado",
       "tipo": null,
@@ -220,6 +212,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-30_backup-antes-de-sair",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1209929955317473",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -238,17 +238,17 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 8,
-    "posts_total": 19,
+    "posts_total": 20,
     "semana": {
-     "reach": 62,
-     "views": 195,
-     "accounts_engaged": 3,
-     "total_interactions": 10,
-     "likes": 8,
+     "reach": 59,
+     "views": 188,
+     "accounts_engaged": 4,
+     "total_interactions": 11,
+     "likes": 9,
      "comments": 0,
      "shares": 2,
      "saves": 0,
-     "profile_views": 5,
+     "profile_views": 4,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -278,23 +278,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 5,
-      "views": 6,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 1
-     },
-     {
-      "id": "18620600425067204",
-      "tipo": "FEED",
-      "data": "2026-12-23T12:01-03:00",
-      "titulo": "Uma dúvida comum: \"o dinheiro passa pelo GymFlow?\" Não passa. 🙅",
-      "link": "https://www.instagram.com/p/DhS5ts3gO_V/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 5,
-      "views": 9,
+      "views": 7,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -311,6 +295,22 @@
       "comentarios": 0,
       "reach": 4,
       "views": 13,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1
+     },
+     {
+      "id": "18044396723850359",
+      "tipo": "FEED",
+      "data": "2026-12-28T12:01-03:00",
+      "titulo": "Janeiro enche. Fevereiro mostra quem ficou. 📉",
+      "link": "https://www.instagram.com/p/DhfxvIwDick/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 3,
+      "views": 8,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -342,7 +342,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 2,
-      "views": 2,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -350,20 +350,20 @@
       "total_interactions": 0
      },
      {
-      "id": "18044396723850359",
+      "id": "18133378714911708",
       "tipo": "FEED",
-      "data": "2026-12-28T12:01-03:00",
-      "titulo": "Janeiro enche. Fevereiro mostra quem ficou. 📉",
-      "link": "https://www.instagram.com/p/DhfxvIwDick/",
+      "data": "2026-12-30T12:01-03:00",
+      "titulo": "Tem meta de ano novo que depende de força de vontade. Essa só depende de testar. 😄",
+      "link": "https://www.instagram.com/p/Dhk7R7zjeD6/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 2,
-      "views": 6,
+      "reach": 1,
+      "views": 4,
       "likes": 1,
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 1
+      "total_interactions": 2
      }
     ],
     "seguidores_antes": 8,
@@ -391,14 +391,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-23_pagamento-direto",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122110654521570485/posts/122113191405570485",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-24_horario-feriado",
       "tipo": "feed",
@@ -446,6 +438,14 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-30_meta-2027",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122110654521570485/posts/122115496089570485",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -464,17 +464,17 @@
    "instagram": {
     "usuario": "lucrastudio",
     "seguidores": 53,
-    "posts_total": 31,
+    "posts_total": 32,
     "semana": {
-     "reach": 49,
-     "views": 115,
+     "reach": 44,
+     "views": 105,
      "accounts_engaged": 1,
-     "total_interactions": 3,
-     "likes": 2,
+     "total_interactions": 4,
+     "likes": 3,
      "comments": 0,
      "shares": 1,
      "saves": 0,
-     "profile_views": 5,
+     "profile_views": 2,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -520,7 +520,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 2,
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -552,7 +552,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 2,
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -565,22 +565,6 @@
       "data": "2026-12-24T10:02-03:00",
       "titulo": "Bom trabalho hoje. E depois, bom descanso. 🎄",
       "link": "https://www.instagram.com/reel/DhVQ2AwKflA/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 2,
-      "views": 5,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
-     },
-     {
-      "id": "18402624166160100",
-      "tipo": "FEED",
-      "data": "2026-12-23T11:31-03:00",
-      "titulo": "Um atendimento de R$ 150 no crédito não deixa R$ 150 no seu bolso. 💳",
-      "link": "https://www.instagram.com/p/DhS2SL-JnsZ/",
       "curtidas": 0,
       "comentarios": 0,
       "reach": 2,
@@ -616,7 +600,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 1,
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -632,7 +616,7 @@
       "curtidas": 1,
       "comentarios": 0,
       "reach": 1,
-      "views": 1,
+      "views": 2,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -670,6 +654,22 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
+     },
+     {
+      "id": "17896761300458336",
+      "tipo": "FEED",
+      "data": "2026-12-30T11:31-03:00",
+      "titulo": "Ano novo, mês novo, contas separadas. ✨",
+      "link": "https://www.instagram.com/p/Dhk33zjwxe7/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 0,
+      "views": 4,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2
      }
     ],
     "seguidores_antes": 52,
@@ -697,14 +697,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-23_taxa-maquininha",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122098879095587696/posts/122105936619587696",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-23_reels-pix-cartao",
       "tipo": "reels",
@@ -792,6 +784,14 @@
       "reacoes": null,
       "comentarios": null,
       "compartilhamentos": null
+     },
+     {
+      "id": "2026-12-30_ritual-novo-mes",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122098879095587696/posts/122109741555587696",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -799,8 +799,8 @@
    "robo": {
     "feed": 6,
     "reels": 6,
-    "story": 26,
-    "facebook": 38,
+    "story": 25,
+    "facebook": 37,
     "erros": 0
    }
   }
