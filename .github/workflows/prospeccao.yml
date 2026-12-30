@@ -1,4 +1,4 @@
-name: Prospecção de perfis de beleza
+name: Prospecção de perfis
 
 on:
   schedule:
@@ -28,7 +28,7 @@ jobs:
       - name: Buscar perfis
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          IG_USER_ID: "17841450899685570"
+          GF_IG_ACCESS_TOKEN: ${{ secrets.GF_IG_ACCESS_TOKEN }}
         run: python3 robo/prospeccao.py
       - name: Iniciadores de conversa
         if: github.event.inputs.iniciadores == 'conferir' || github.event.inputs.iniciadores == 'aplicar'

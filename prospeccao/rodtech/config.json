@@ -1,0 +1,107 @@
+{
+ "hashtags_por_dia": 7,
+ "posts_por_tag": 8,
+ "posts_por_dia": 60,
+ "embeds_por_execucao": 0,
+ "consultas_de_perfil_por_dia": 20,
+ "sugestoes_por_dia": 10,
+ "ignorar": [
+  "rodtech.ti",
+  "appgymflow",
+  "lucrastudio"
+ ],
+ "conta_ig": "17841456073441533",
+ "token_env": "IG_ACCESS_TOKEN",
+ "meta_dia": 10,
+ "limite_dia": 20,
+ "hashtags": [
+  "inauguracaorecife",
+  "lojarecife",
+  "lojaemrecife",
+  "empreendedorrecife",
+  "negociosrecife",
+  "comerciorecife",
+  "clinicarecife",
+  "consultoriorecife",
+  "dentistarecife",
+  "odontologiarecife",
+  "contabilidaderecife",
+  "advocaciarecife",
+  "escritoriorecife",
+  "escolarecife",
+  "restauranterecife",
+  "farmaciarecife",
+  "petshoprecife",
+  "oticarecife",
+  "imobiliariarecife",
+  "autopecasrecife",
+  "lojaolinda",
+  "inauguracaoolinda",
+  "jaboataodosguararapes",
+  "empreendedorpernambuco"
+ ],
+ "nota_minima": 3,
+ "sinais": [
+  [
+   3,
+   "inaugura|nova (loja|unidade|sede)|novo (endereco|espaco)|estamos abertos|abrimos as portas"
+  ],
+  [
+   2,
+   "nossos clientes|atendimento|horarios? de funcionamento|agende|orcamento|venha (nos )?(conhecer|visitar)|noss[oa] (loja|clinica|escritorio|consultorio|equipe)"
+  ],
+  [
+   1,
+   "whats ?app|\\(81\\)|\\brua\\b|\\bav\\.|avenida|\\bbairro\\b|\\bloja \\d"
+  ],
+  [
+   1,
+   "recife|olinda|jaboatao|boa viagem|paulista|camaragibe"
+  ],
+  [
+   -3,
+   "look do dia|meu aniversario|minhas ferias|sorteio|vagas? de emprego|envie (seu )?curriculo|hoje eu "
+  ],
+  [
+   -8,
+   "suporte (de |em )?(ti|informatica|tecnico)|cftv|cameras? de seguranca|cerca eletrica|controle de acesso|assistencia tecnica|desenvolvimento de (sites|software|sistemas)"
+  ]
+ ],
+ "excluir_texto": "",
+ "buscas": {
+  "nichos": [
+   "clínica odontológica",
+   "clínica médica",
+   "escritório de contabilidade",
+   "escritório de advocacia",
+   "ótica",
+   "farmácia",
+   "pet shop",
+   "escola infantil",
+   "restaurante",
+   "loja de autopeças",
+   "imobiliária",
+   "laboratório de análises"
+  ],
+  "cidades": [
+   "Boa Viagem Recife",
+   "Santo Amaro Recife",
+   "Casa Forte Recife",
+   "Imbiribeira Recife",
+   "Várzea Recife",
+   "Afogados Recife",
+   "Olinda",
+   "Jaboatão dos Guararapes",
+   "Paulista PE",
+   "Camaragibe",
+   "Cabo de Santo Agostinho",
+   "Igarassu"
+  ]
+ },
+ "convites": [
+  "Oi, {nome}! Tudo bem? Passando para me apresentar: sou da Rodtech, aqui do Recife. Cuidamos de rede, computadores, câmeras, controle de acesso e sistemas para empresas. Sem compromisso: quando algo travar aí, pode contar com a gente. (81) 99733-4571",
+  "Oi, {nome}! Obrigado por seguir de volta 🙌 Aqui é a Rodtech, do Recife. Quando a internet, o computador ou o sistema parar e vocês não tiverem técnico à mão, é só chamar: (81) 99733-4571. Por aqui postamos dicas práticas de TI para o dia a dia da empresa.",
+  "Oi, {nome}! Muito bom conhecer o negócio de vocês 👏 Sou da Rodtech (Recife): suporte de TI, redes, câmeras e sistemas sob medida. Guarda nosso contato para quando precisar: (81) 99733-4571"
+ ],
+ "convite_generico": "Oi! Tudo bem? Sou da Rodtech, aqui do Recife. Cuidamos de rede e Wi-Fi, computadores, câmeras, controle de acesso e sistemas sob medida para empresas. Se algo travar e vocês não tiverem técnico à mão, pode chamar: (81) 99733-4571"
+}

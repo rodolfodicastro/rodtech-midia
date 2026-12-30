@@ -37,7 +37,7 @@ def carregar(nome, padrao):
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else padrao
 
 
-def desempenho_tags():
+def desempenho_tags(negocio):
     """Pede ao painel (rodtech.com.br) o retorno de cada hashtag. Fora do GitHub Actions, segue sem aprender."""
     import urllib.request
     import avisar
@@ -45,7 +45,7 @@ def desempenho_tags():
     if not jwt:
         return {}
     try:
-        req = urllib.request.Request("https://www.rodtech.com.br/api/prospeccao?desempenho=1", headers={"Authorization": "Bearer " + jwt})
+        req = urllib.request.Request("https://www.rodtech.com.br/api/prospeccao?desempenho=1&negocio=" + negocio, headers={"Authorization": "Bearer " + jwt})
         with urllib.request.urlopen(req, timeout=20) as r:
             return json.loads(r.read()).get("tags", {})
     except Exception as e:  # noqa: BLE001
@@ -53,12 +53,24 @@ def desempenho_tags():
         return {}
 
 
-def main():
-    if not publicar.TOKEN:
-        print("Falta IG_ACCESS_TOKEN.")
-        return 1
+def nota(texto, sinais):
+    """Quanto a legenda parece ser de um negócio (e não de uma pessoa física). Cada grupo conta uma vez."""
+    t = normal(texto)
+    return sum(peso for peso, padrao in sinais if re.search(padrao, t))
+
+
+def buscar(negocio):
+    # o Lucra continua na raiz de prospeccao/; os outros têm a própria pasta
+    global PASTA
+    PASTA = os.path.join(RAIZ, "prospeccao") if negocio == "lucra" else os.path.join(RAIZ, "prospeccao", negocio)
     cfg = carregar("config.json", {})
+    # cada conta usa o próprio token (e a própria cota de 30 hashtags por semana)
+    publicar.TOKEN = os.environ.get(cfg.get("token_env", "IG_ACCESS_TOKEN"), "").strip()
+    if not publicar.TOKEN:
+        print(f"{negocio}: falta o token {cfg.get('token_env')}.")
+        return 1
     ig = cfg["conta_ig"]
+    sinais = cfg.get("sinais") or []
     sug = carregar("sugestoes.json", {"perfis": {}, "hashtags": {}})
     perfis, ht_ids = sug["perfis"], sug.setdefault("hashtags", {})
     vistos = set(perfis) | set(sug.get("descartados_auto", []))
@@ -74,7 +86,7 @@ def main():
     turno = min(2, datetime.now(BRT).hour // 8)
     # garimpo que aprende: o painel conta, por hashtag, quantas pessoas você seguiu e quantas seguiram de volta.
     # As 3 hashtags com melhor retorno (com pelo menos 3 seguidos) entram em toda busca; o resto continua no rodízio.
-    desempenho = desempenho_tags()
+    desempenho = desempenho_tags(negocio)
     def taxa(t):
         d = desempenho.get(t) or {}
         return (d.get("voltaram", 0) + 1) / (d.get("seguidos", 0) + 3)
@@ -97,10 +109,14 @@ def main():
             for borda in ("recent_media", "top_media"):
                 r = api("GET", f"{hid}/{borda}", {"user_id": ig, "fields": "caption,permalink,timestamp,like_count,comments_count,media_type", "limit": 50})
                 for m in r.get("data", []):
+                    pontos_post = nota(m.get("caption"), sinais) if sinais else None
+                    if pontos_post is not None and pontos_post < cfg.get("nota_minima", 3):
+                        continue  # legenda com cara de pessoa física: nem entra na fila
                     if m.get("permalink"):
                         posts_dia.append({"tag": tag, "link": m["permalink"], "legenda": (m.get("caption") or "")[:220],
                                           "quando": m.get("timestamp"), "curtidas": m.get("like_count"),
-                                          "comentarios": m.get("comments_count"), "tipo": m.get("media_type")})
+                                          "comentarios": m.get("comments_count"), "tipo": m.get("media_type"),
+                                          **({"nota": pontos_post} if pontos_post is not None else {})})
                     for u in re.findall(r"@([A-Za-z0-9._]{3,30})", m.get("caption") or ""):
                         u = u.rstrip(".").lower()
                         candidatos.setdefault(u, {"origem": f"#{tag}", "post": m.get("permalink")})
@@ -112,14 +128,14 @@ def main():
             candidatos.setdefault(u, {"origem": "lista manual", "post": None})
 
     # 2. consulta os perfis novos
-    bio_ok = re.compile(cfg["bio_beleza"])
+    bio_ok = re.compile(cfg["bio_beleza"]) if cfg.get("bio_beleza") else None
     # público fora do Lucra por enquanto (ex.: barbearias): fica de fora das sugestões e do garimpo
     fora = re.compile(cfg["excluir_texto"], re.I) if cfg.get("excluir_texto") else None
-    local = re.compile(cfg["bio_local"])
+    local = re.compile(cfg.get("bio_local") or r"(?!)")
     novos, consultas = [], 0
     descartados = set(sug.get("descartados_auto", []))
     for u, info in candidatos.items():
-        if u in vistos or u in ignorar or consultas >= cfg.get("consultas_de_perfil_por_dia", 60):
+        if not bio_ok or u in vistos or u in ignorar or consultas >= cfg.get("consultas_de_perfil_por_dia", 60):
             continue
         consultas += 1
         try:
@@ -150,7 +166,7 @@ def main():
     limite = (hoje - timedelta(days=3)).isoformat()
     # no máximo N posts por hashtag, para uma tag grande não esconder as outras profissões
     frescos, vistos_link, por_tag = [], set(), {}
-    for m in sorted(posts_dia, key=lambda x: x.get("quando") or "", reverse=True):
+    for m in sorted(posts_dia, key=lambda x: (x.get("nota") or 0, x.get("quando") or ""), reverse=True):
         if m["link"] in vistos_link or (m.get("quando") or "")[:10] < limite or (fora and fora.search(m["tag"] + " " + (m.get("legenda") or ""))):
             continue
         if por_tag.get(m["tag"], 0) >= cfg.get("posts_por_tag", 8):
@@ -192,8 +208,19 @@ def main():
     with open(os.path.join(PASTA, "sugestoes.json"), "w", encoding="utf-8") as f:
         json.dump(sug, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(json.dumps(sug["ultima_execucao"], ensure_ascii=False))
+    print(negocio, json.dumps(sug["ultima_execucao"], ensure_ascii=False))
     return 0
+
+
+def main():
+    falhas = 0
+    for negocio in sys.argv[1:] or ["lucra", "gymflow", "rodtech"]:
+        try:
+            falhas += buscar(negocio)
+        except Exception as e:  # noqa: BLE001 (um negócio com problema não impede os outros)
+            print(f"{negocio}: {str(e)[:300]}")
+            falhas += 1
+    return 1 if falhas else 0
 
 
 if __name__ == "__main__":

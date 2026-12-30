@@ -1,0 +1,133 @@
+{
+ "hashtags_por_dia": 7,
+ "posts_por_tag": 8,
+ "posts_por_dia": 60,
+ "embeds_por_execucao": 0,
+ "consultas_de_perfil_por_dia": 20,
+ "sugestoes_por_dia": 10,
+ "ignorar": [
+  "rodtech.ti",
+  "appgymflow",
+  "lucrastudio"
+ ],
+ "conta_ig": "17841453290848004",
+ "token_env": "GF_IG_ACCESS_TOKEN",
+ "meta_dia": 10,
+ "limite_dia": 20,
+ "hashtags": [
+  "studiodepilates",
+  "pilatesstudio",
+  "boxdecrossfit",
+  "crossfitbox",
+  "ctfuncional",
+  "centrodetreinamento",
+  "treinamentofuncional",
+  "studiofuncional",
+  "studiofitness",
+  "aulaexperimental",
+  "matriculasabertas",
+  "inauguracaoacademia",
+  "academianova",
+  "gestaodeacademia",
+  "donodeacademia",
+  "academiadebairro",
+  "ctdeluta",
+  "academiadejiujitsu",
+  "muaythaict",
+  "crosstrainingbrasil",
+  "studiodedanca",
+  "escoladenatacao",
+  "funcionalbrasil",
+  "academiadelutas"
+ ],
+ "nota_minima": 3,
+ "sinais": [
+  [
+   3,
+   "matriculas? abertas|faca (ja )?(a )?sua matricula|matricule|mensalidade|nossos planos|aula (experimental|gratis|gratuita)"
+  ],
+  [
+   2,
+   "turmas?\\b|grade de horarios|nossos horarios|agende|vagas (limitadas|abertas)"
+  ],
+  [
+   2,
+   "noss[oa]s? (box|ct|studio|estudio|academia|unidade|espaco|centro|alunos|equipe)|venha (conhecer|treinar|fazer parte)|inaugura"
+  ],
+  [
+   1,
+   "whats ?app|\\bdirect\\b|link na bio|\\(\\d{2}\\) ?9?\\d{4}|\\brua\\b|\\bav\\.|avenida|\\bbairro\\b"
+  ],
+  [
+   -3,
+   "meu treino|treinei|ta pago|meu shape|projeto verao|minha evolucao|gym ?girl|gymrat|minha dieta|meu primeiro|hoje eu "
+  ],
+  [
+   -3,
+   "suplemento|whey|creatina|moda fitness|roupas? fitness|frete|cupom"
+  ],
+  [
+   -4,
+   "software|sistema de gestao|app de gestao"
+  ]
+ ],
+ "excluir_texto": "",
+ "buscas": {
+  "nichos": [
+   "academia",
+   "studio de pilates",
+   "box de crossfit",
+   "centro de treinamento funcional",
+   "studio funcional",
+   "academia de jiu-jitsu",
+   "CT de muay thai",
+   "escola de natacao",
+   "studio de danca",
+   "studio de personal"
+  ],
+  "cidades": [
+   "Recife",
+   "Olinda",
+   "Caruaru",
+   "João Pessoa",
+   "Natal",
+   "Maceió",
+   "Fortaleza",
+   "Salvador",
+   "Aracaju",
+   "Teresina",
+   "São Luís",
+   "Petrolina",
+   "Campina Grande",
+   "Feira de Santana",
+   "Goiânia",
+   "Brasília",
+   "Belo Horizonte",
+   "Uberlândia",
+   "Juiz de Fora",
+   "Campinas",
+   "Sorocaba",
+   "Ribeirão Preto",
+   "São José dos Campos",
+   "Santos",
+   "Niterói",
+   "Vitória",
+   "Curitiba",
+   "Londrina",
+   "Joinville",
+   "Florianópolis",
+   "Porto Alegre",
+   "Caxias do Sul",
+   "Cuiabá",
+   "Campo Grande",
+   "Belém",
+   "Manaus"
+  ]
+ },
+ "convites": [
+  "Oi, {nome}! Tudo bem? Vi o trabalho de vocês e curti muito 💚 Sou do GymFlow, um sistema para academia, studio e box: alunos, planos, cobrança pelo WhatsApp e caixa num app só. São 14 dias grátis no plano Gestão, sem cartão: https://gymflow.com.br",
+  "Oi, {nome}! Obrigado por seguir de volta 💚 Pergunta de quem também vive isso: hoje vocês controlam mensalidade em planilha ou em sistema? O GymFlow mostra quem está em atraso e já deixa a cobrança pronta no WhatsApp. Dá para testar 14 dias grátis: https://gymflow.com.br",
+  "Oi, {nome}! Que espaço bacana 💪 Criamos o GymFlow para quem toca academia e não quer perder tempo caçando comprovante de Pix. Se um dia quiser conhecer, são 14 dias grátis no plano Gestão, sem cartão: https://gymflow.com.br"
+ ],
+ "convite_generico": "Oi! Tudo bem? 💚 Sou do GymFlow, um sistema de gestão para academias, studios e boxes: alunos, planos, mensalidades, cobrança pelo WhatsApp e caixa num app só. São 14 dias grátis no plano Gestão, sem cartão (a catraca não entra no teste). Conheça: https://gymflow.com.br"
+}
