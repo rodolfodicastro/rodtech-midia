@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-22",
-  "fim": "2026-12-29"
+  "inicio": "2026-12-23",
+  "fim": "2026-12-30"
  },
- "gerado_em": "2026-12-29T15:18-03:00",
+ "gerado_em": "2026-12-30T00:00-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -14,15 +14,15 @@
     "seguidores": 118,
     "posts_total": 49,
     "semana": {
-     "reach": 83,
-     "views": 591,
+     "reach": 94,
+     "views": 642,
      "accounts_engaged": 4,
-     "total_interactions": 15,
-     "likes": 12,
+     "total_interactions": 16,
+     "likes": 13,
      "comments": 0,
      "shares": 3,
      "saves": 0,
-     "profile_views": 7,
+     "profile_views": 8,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -99,8 +99,8 @@
       "link": "https://www.instagram.com/p/DhdGEG1j4Sd/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 15,
-      "views": 30,
+      "reach": 16,
+      "views": 31,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -129,15 +129,15 @@
       "data": "2026-12-29T13:01-03:00",
       "titulo": "Internet caindo toda hora? O problema pode estar dentro da empresa 👉",
       "link": "https://www.instagram.com/p/DhidZK_ESLA/",
-      "curtidas": 0,
+      "curtidas": 1,
       "comentarios": 0,
-      "reach": 6,
-      "views": 10,
-      "likes": 0,
+      "reach": 12,
+      "views": 38,
+      "likes": 1,
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 1
      }
     ],
     "seguidores_antes": 118,
@@ -238,10 +238,10 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 8,
-    "posts_total": 18,
+    "posts_total": 19,
     "semana": {
      "reach": 62,
-     "views": 193,
+     "views": 195,
      "accounts_engaged": 3,
      "total_interactions": 10,
      "likes": 8,
@@ -268,22 +268,6 @@
       "saved": 0,
       "shares": 1,
       "total_interactions": 3
-     },
-     {
-      "id": "18141736789660768",
-      "tipo": "REELS",
-      "data": "2026-12-22T18:31-03:00",
-      "titulo": "Quantos desses 3 sinais você marcou? Conta nos comentários. 👇",
-      "link": "https://www.instagram.com/reel/DhRBjoBxtCr/",
-      "curtidas": 1,
-      "comentarios": 0,
-      "reach": 6,
-      "views": 11,
-      "likes": 1,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 2
      },
      {
       "id": "17903264097407123",
@@ -350,6 +334,22 @@
       "total_interactions": 1
      },
      {
+      "id": "18021663198002356",
+      "tipo": "REELS",
+      "data": "2026-12-29T18:31-03:00",
+      "titulo": "Sem cartão de crédito e sem pré-cadastro. Cria a conta e testa. 🔓",
+      "link": "https://www.instagram.com/reel/DhjDHZrN6bf/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 2,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
       "id": "18044396723850359",
       "tipo": "FEED",
       "data": "2026-12-28T12:01-03:00",
@@ -391,14 +391,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-22_reels-3-sinais",
-      "tipo": "reels",
-      "link": null,
-      "reacoes": null,
-      "comentarios": null,
-      "compartilhamentos": null
-     },
      {
       "id": "2026-12-23_pagamento-direto",
       "tipo": "feed",
@@ -446,6 +438,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-29_reels-sem-cartao",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
      }
     ],
     "seguidores_antes": 0
@@ -464,10 +464,10 @@
    "instagram": {
     "usuario": "lucrastudio",
     "seguidores": 53,
-    "posts_total": 30,
+    "posts_total": 31,
     "semana": {
      "reach": 49,
-     "views": 113,
+     "views": 115,
      "accounts_engaged": 1,
      "total_interactions": 3,
      "likes": 2,
@@ -592,15 +592,15 @@
       "total_interactions": 0
      },
      {
-      "id": "18134777449887327",
+      "id": "18236724397334671",
       "tipo": "REELS",
-      "data": "2026-12-22T19:03-03:00",
-      "titulo": "Quantos desses sinais você marcou? Conta nos comentários. 👇",
-      "link": "https://www.instagram.com/reel/DhRFJLqhNq3/",
+      "data": "2026-12-29T19:04-03:00",
+      "titulo": "Faturamento é o que entra. Lucro é o que fica. O Lucra mostra os dois. 💜",
+      "link": "https://www.instagram.com/reel/DhjG2mSIhIv/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 2,
-      "views": 2,
+      "reach": 1,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -698,14 +698,6 @@
     },
     "posts": [
      {
-      "id": "2026-12-22_reels-3-sinais",
-      "tipo": "reels",
-      "link": null,
-      "reacoes": null,
-      "comentarios": null,
-      "compartilhamentos": null
-     },
-     {
       "id": "2026-12-23_taxa-maquininha",
       "tipo": "feed",
       "link": "https://www.facebook.com/122098879095587696/posts/122105936619587696",
@@ -792,6 +784,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2026-12-29_reels-faturou",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
      }
     ],
     "seguidores_antes": 0
@@ -799,21 +799,21 @@
    "robo": {
     "feed": 6,
     "reels": 6,
-    "story": 28,
-    "facebook": 40,
+    "story": 26,
+    "facebook": 38,
     "erros": 0
    }
   }
  ],
  "avisos": [
-  "GymFlow FB post 122112932331570485: Facebook 400 em 122112932331570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "GymFlow FB post 122114116587570485: Facebook 400 em 122114116587570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122105139633587696: Facebook 400 em 122105139633587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+  "GymFlow FB post 122115238233570485: Facebook 400 em 122115238233570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122106279375587696: Facebook 400 em 122106279375587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122106864207587696: Facebook 400 em 122106864207587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122108361015587696: Facebook 400 em 122108361015587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122108767857587696: Facebook 400 em 122108767857587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122109163623587696: Facebook 400 em 122109163623587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
+  "Lucra Studio FB post 122109163623587696: Facebook 400 em 122109163623587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+  "Lucra Studio FB post 122109528873587696: Facebook 400 em 122109528873587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
  ],
  "comparado_com": {
   "inicio": "2026-12-21",
