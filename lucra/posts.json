@@ -1730,7 +1730,15 @@
       "imagens": [
         "lucra/midia/2026-12-29_story-noite.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18108111824561530",
+      "publicado_em": "2026-12-30T00:01:22+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4063180470643803791",
+      "facebook": {
+        "status": "publicado",
+        "id": "1016940297766563",
+        "publicado_em": "2026-12-30T00:01:27+00:00"
+      }
     },
     {
       "id": "2026-12-30_story",
