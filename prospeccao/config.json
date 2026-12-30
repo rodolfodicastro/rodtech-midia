@@ -50,5 +50,32 @@
  "posts_por_tag": 8,
  "embeds_por_execucao": 0,
  "excluir_texto": "barb|barbeir|barber|navalhad|degrad[eê]|corte masculino",
- "convite_generico": "Oi! Tudo bem? 💜 Sou do Lucra Studio, um app feito para profissionais da beleza organizarem o studio: agenda com link para as clientes marcarem sozinhas, lembrete de horário no WhatsApp, clientes que sumiram e o lucro real do mês, já descontando custos e taxas da maquininha. Agora você pode testar tudo por 30 dias grátis, sem cartão de crédito. Se gostar, assina; se não, nada é cobrado. Dá uma olhada: https://www.lucrastudio.com.br/?origem=dm"
+ "convite_generico": "Oi! Tudo bem? 💜 Sou do Lucra Studio, um app feito para profissionais da beleza organizarem o studio: agenda com link para as clientes marcarem sozinhas, lembrete de horário no WhatsApp, clientes que sumiram e o lucro real do mês, já descontando custos e taxas da maquininha. Agora você pode testar tudo por 30 dias grátis, sem cartão de crédito. Se gostar, assina; se não, nada é cobrado. Dá uma olhada: https://www.lucrastudio.com.br/?origem=dm",
+ "meta_dia": 15,
+ "limite_dia": 25,
+ "buscas": {
+  "nichos": [
+   "lash designer",
+   "nail designer",
+   "design de sobrancelhas",
+   "esteticista",
+   "cabeleireira",
+   "maquiadora",
+   "micropigmentação",
+   "podologia",
+   "studio de beleza",
+   "depilação"
+  ],
+  "cidades": [
+   "Recife",
+   "Boa Viagem Recife",
+   "Olinda",
+   "Jaboatão dos Guararapes",
+   "Paulista PE",
+   "Caruaru",
+   "João Pessoa",
+   "Maceió",
+   "Natal"
+  ]
+ }
 }
