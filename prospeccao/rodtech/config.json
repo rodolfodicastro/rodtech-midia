@@ -65,6 +65,18 @@
   [
    -8,
    "suporte (de |em )?(ti|informatica|tecnico)|cftv|cameras? de seguranca|cerca eletrica|controle de acesso|assistencia tecnica|desenvolvimento de (sites|software|sistemas)"
+  ],
+  [
+   -4,
+   "apartamento|\\bquartos\\b|vista para|r\\$ ?\\d{3}\\.\\d{3}|\\bshopping\\b"
+  ],
+  [
+   -4,
+   "instalacao|manutencao|fazemos o servico|\\bfaco\\b|eletricista"
+  ],
+  [
+   -4,
+   "bijou|looks?\\b|\\btecido\\b|peca(s)? (lindas?|exclusivas?)|compre ja|frete"
   ]
  ],
  "excluir_texto": "",
