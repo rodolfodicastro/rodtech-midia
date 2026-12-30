@@ -699,7 +699,15 @@
       "imagens": [
         "midia/2026-12-30_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17886106941543660",
+      "publicado_em": "2026-12-30T12:31:50+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4063558122479774181",
+      "facebook": {
+        "status": "publicado",
+        "id": "3725853784247792",
+        "publicado_em": "2026-12-30T12:31:57+00:00"
+      }
     },
     {
       "id": "2026-12-30_backup-antes-de-sair",
