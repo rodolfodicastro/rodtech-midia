@@ -1821,7 +1821,15 @@
       "imagens": [
         "lucra/midia/2026-12-30_story-noite.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18122475974042289",
+      "publicado_em": "2026-12-31T00:01:23+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4063905252071882358",
+      "facebook": {
+        "status": "publicado",
+        "id": "1926599985166172",
+        "publicado_em": "2026-12-31T00:01:30+00:00"
+      }
     },
     {
       "id": "2026-12-31_story",
