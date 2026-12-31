@@ -7,9 +7,71 @@
   "jaboataodosguararapes": "17842372288067585",
   "empreendedorpernambuco": "17911939699274851",
   "inauguracaorecife": "17860590754036394",
-  "lojarecife": "17841522181106858"
+  "lojarecife": "17841522181106858",
+  "lojaemrecife": "17843712862039801",
+  "empreendedorrecife": "17843716045055745",
+  "negociosrecife": "17842675978022836",
+  "comerciorecife": "17841523264073147",
+  "clinicarecife": "17843844568031607",
+  "consultoriorecife": "17856539614036116",
+  "dentistarecife": "17842649959000045"
  },
  "posts": [
+  {
+   "tag": "dentistarecife",
+   "link": "https://www.instagram.com/reel/DhlyFvrBwON/",
+   "legenda": "Um novo ano se aproxima, trazendo novas histórias, encontros e sonhos para realizar. ✨\n\nEncerramos este ciclo com o coração cheio de gratidão por cada paciente que passou por aqui, por cada confiança depositada em nosso ",
+   "quando": "2026-12-30T23:00:05+0000",
+   "curtidas": 17,
+   "comentarios": 5,
+   "tipo": "VIDEO",
+   "nota": 4,
+   "novo": true
+  },
+  {
+   "tag": "dentistarecife",
+   "link": "https://www.instagram.com/p/DhlbfcoDHeo/",
+   "legenda": "Vem novidade por aí! 🦷✨\n\nEm breve, a S2 Odontologia também contará com atendimento em ortodontia, para cuidar do alinhamento do seu sorriso com planejamento, conforto e acompanhamento de perto.\n\nEstamos preparando tudo c",
+   "quando": "2026-12-30T19:42:54+0000",
+   "curtidas": null,
+   "comentarios": 2,
+   "tipo": "IMAGE",
+   "nota": 3,
+   "novo": true
+  },
+  {
+   "tag": "dentistarecife",
+   "link": "https://www.instagram.com/reel/DhktDSayVWM/",
+   "legenda": "\"Antes eu não podia nem rir. Hoje estou aqui rindo.\" 🦷\n\nO Valmir chegou com medo de dentista, como muita gente.\nForam cerca de 9 meses de tratamento, cada etapa explicada com calma, até a entrega da prótese protocolo.\nHo",
+   "quando": "2026-12-30T12:57:47+0000",
+   "curtidas": 5,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "nota": 3,
+   "novo": true
+  },
+  {
+   "tag": "dentistarecife",
+   "link": "https://www.instagram.com/p/DhkqIURM_37/",
+   "legenda": "Gratidão a essa família tão especial pela confiança depositada no meu atendimento! ❤️🦷\n\nÉ uma alegria fazer parte do cuidado com a saúde bucal .\n\nQue Deus continue abençoando essa família querida, derramando saúde, amor ",
+   "quando": "2026-12-30T12:33:44+0000",
+   "curtidas": 41,
+   "comentarios": 6,
+   "tipo": "IMAGE",
+   "nota": 3,
+   "novo": true
+  },
+  {
+   "tag": "dentistarecife",
+   "link": "https://www.instagram.com/reel/DhkY0E4BjUv/",
+   "legenda": "Na cadeira do dentista, você também tem voz. 🤍\n\n✔️ Pedir uma pausa\n✔️ Entender cada etapa antes de começar \n✔️ Ver imagens do seu sorriso \n✔️ Dizer que tem medo \n✔️ Ter tempo para decidir \n\nAtendimento humanizado é isso:",
+   "quando": "2026-12-30T10:00:12+0000",
+   "curtidas": 31,
+   "comentarios": 3,
+   "tipo": "VIDEO",
+   "nota": 3,
+   "novo": true
+  },
   {
    "tag": "jaboataodosguararapes",
    "link": "https://www.instagram.com/p/DhlI4e8DnLx/",
@@ -89,7 +151,7 @@
   }
  ],
  "descartados_auto": [],
- "atualizado_em": "2026-12-30T14:08-03:00",
+ "atualizado_em": "2026-12-30T22:49-03:00",
  "desempenho_tags": {
   "jaboataodosguararapes": {
    "seguidos": 1,
@@ -100,24 +162,23 @@
  },
  "ultima_execucao": {
   "hashtags": [
-   "autopecasrecife",
-   "lojaolinda",
-   "inauguracaoolinda",
-   "jaboataodosguararapes",
-   "empreendedorpernambuco",
-   "inauguracaorecife",
-   "lojarecife"
+   "lojaemrecife",
+   "empreendedorrecife",
+   "negociosrecife",
+   "comerciorecife",
+   "clinicarecife",
+   "consultoriorecife",
+   "dentistarecife"
   ],
   "fixas": [],
   "posts_por_tag": {
-   "jaboataodosguararapes": 4,
-   "lojarecife": 3
+   "dentistarecife": 5
   },
   "autores": 0,
   "candidatos": 0,
   "consultados": 0,
   "novos": 0,
-  "posts": 7,
+  "posts": 12,
   "avisos": []
  }
 }
