@@ -721,7 +721,15 @@
       "imagens": [
         "gymflow/midia/2026-12-31_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18044982929893698",
+      "publicado_em": "2026-12-31T12:01:32+00:00",
+      "link": "https://www.instagram.com/stories/appgymflow/4064267674323076502",
+      "facebook": {
+        "status": "publicado",
+        "id": "1195363726798642",
+        "publicado_em": "2026-12-31T12:01:38+00:00"
+      }
     },
     {
       "id": "2026-12-31_reveillon",
