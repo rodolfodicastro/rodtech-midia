@@ -17,7 +17,10 @@
   "dentistarecife": "17842649959000045",
   "petshoprecife": "17841513889092621",
   "oticarecife": "17848744381009943",
-  "imobiliariarecife": "17841561979075039"
+  "imobiliariarecife": "17841561979075039",
+  "escolarecife": "17841550984090894",
+  "restauranterecife": "17843319448051558",
+  "farmaciarecife": "17842525861053145"
  },
  "posts": [
   {
@@ -275,7 +278,7 @@
   }
  ],
  "descartados_auto": [],
- "atualizado_em": "2026-12-31T23:00-03:00",
+ "atualizado_em": "2027-01-01T14:34-03:00",
  "desempenho_tags": {
   "jaboataodosguararapes": {
    "seguidos": 1,
@@ -286,21 +289,18 @@
  },
  "ultima_execucao": {
   "hashtags": [
-   "empreendedorpernambuco",
-   "inauguracaorecife",
-   "lojarecife",
-   "lojaemrecife",
-   "empreendedorrecife",
-   "negociosrecife",
-   "comerciorecife"
+   "escolarecife",
+   "restauranterecife",
+   "farmaciarecife",
+   "petshoprecife",
+   "oticarecife",
+   "imobiliariarecife",
+   "autopecasrecife"
   ],
   "fixas": [],
-  "posts_por_tag": {
-   "lojarecife": 1,
-   "negociosrecife": 1
-  },
+  "posts_por_tag": {},
   "autores": 0,
-  "candidatos": 0,
+  "candidatos": 1,
   "consultados": 0,
   "novos": 0,
   "posts": 23,
