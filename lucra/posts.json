@@ -1911,7 +1911,15 @@
       "imagens": [
         "lucra/midia/2027-01-01_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18097931360230036",
+      "publicado_em": "2027-01-01T11:31:23+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4064977296889472321",
+      "facebook": {
+        "status": "publicado",
+        "id": "1719448759720380",
+        "publicado_em": "2027-01-01T11:31:29+00:00"
+      }
     },
     {
       "id": "2027-01-01_ano-novo",
