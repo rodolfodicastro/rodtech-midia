@@ -21,6 +21,28 @@
  },
  "posts": [
   {
+   "tag": "lojarecife",
+   "link": "https://www.instagram.com/reel/DhoVCvSvYmF/",
+   "legenda": "Leveza, brilho na medida certa e um bordado que fala por si. ✨ \n\nSaia em chiffon seda - $139,90 (P ao GG);\nBlusa acetinada - $74,90 (P ao GG).\n\n💳 Parcele em até 4x sem juros. \n🚴‍♀️ Entregamos em toda região metropolitana",
+   "quando": "2026-12-31T22:45:10+0000",
+   "curtidas": 6,
+   "comentarios": 0,
+   "tipo": "VIDEO",
+   "nota": 4,
+   "novo": true
+  },
+  {
+   "tag": "negociosrecife",
+   "link": "https://www.instagram.com/p/DhnEedgHdq-/",
+   "legenda": "Por mais que a tecnologia avance, nada substitui uma equipe dedicada que conhece os desafios reais da sua operação, senta à mesa com você e acompanha cada indicador de perto.\n\nNa Mendesca, unimos processos ágeis de BPO F",
+   "quando": "2026-12-31T11:00:31+0000",
+   "curtidas": 6,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "nota": 4,
+   "novo": true
+  },
+  {
    "tag": "jaboataodosguararapes",
    "link": "https://www.instagram.com/reel/DhntvWqx2cr/",
    "legenda": "Em agosto era um sonho. Em 6 de novembro, a gente abriu as portas.\n\nObrigada a cada paciente que confiou na gente e a cada pessoa que nos indicou. Em 2027, seguimos juntos. 💙\n\n📲 Agende pelo WhatsApp: (81) 99404-0126\n\n#No",
@@ -253,7 +275,7 @@
   }
  ],
  "descartados_auto": [],
- "atualizado_em": "2026-12-31T14:21-03:00",
+ "atualizado_em": "2026-12-31T23:00-03:00",
  "desempenho_tags": {
   "jaboataodosguararapes": {
    "seguidos": 1,
@@ -264,24 +286,24 @@
  },
  "ultima_execucao": {
   "hashtags": [
-   "petshoprecife",
-   "oticarecife",
-   "imobiliariarecife",
-   "autopecasrecife",
-   "lojaolinda",
-   "inauguracaoolinda",
-   "jaboataodosguararapes"
+   "empreendedorpernambuco",
+   "inauguracaorecife",
+   "lojarecife",
+   "lojaemrecife",
+   "empreendedorrecife",
+   "negociosrecife",
+   "comerciorecife"
   ],
   "fixas": [],
   "posts_por_tag": {
-   "jaboataodosguararapes": 7,
-   "oticarecife": 2
+   "lojarecife": 1,
+   "negociosrecife": 1
   },
   "autores": 0,
   "candidatos": 0,
   "consultados": 0,
   "novos": 0,
-  "posts": 21,
+  "posts": 23,
   "avisos": []
  }
 }
