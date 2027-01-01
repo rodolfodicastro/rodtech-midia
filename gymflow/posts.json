@@ -756,7 +756,15 @@
       "imagens": [
         "gymflow/midia/2027-01-01_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18459736747132027",
+      "publicado_em": "2027-01-01T12:01:21+00:00",
+      "link": "https://www.instagram.com/stories/appgymflow/4064992380218710546",
+      "facebook": {
+        "status": "publicado",
+        "id": "1845166076588248",
+        "publicado_em": "2027-01-01T12:01:26+00:00"
+      }
     },
     {
       "id": "2027-01-01_ano-novo",
