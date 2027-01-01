@@ -1,47 +1,59 @@
 {
- "gerado_em": "2027-01-01T00:16-03:00",
+ "gerado_em": "2027-01-01T15:33-03:00",
  "contas": {
   "rodtech": {
-   "posts_com_numeros": 19,
+   "posts_com_numeros": 20,
    "horario": {
     "turno": "tarde",
-    "turno_ganho": 5,
-    "dia": "quarta",
-    "dia_ganho": 43,
+    "turno_ganho": 3,
+    "dia": "quinta",
+    "dia_ganho": 42,
     "pior_turno": "manhã",
     "media_alcance": 21
    },
-   "campeoes": [],
+   "campeoes": [
+    {
+     "id": "2026-12-11_sistema-sob-medida",
+     "titulo": "Planilha pra tudo, informação digitada duas vezes, processo que para quando alguém falta? ",
+     "link": "https://www.instagram.com/p/Dg0IMzlDGQQ/",
+     "data": "2026-12-11T13:11-03:00",
+     "reach": 10,
+     "saved": 0,
+     "shares": 1,
+     "imagem": "midia/2026-12-11_sistema-sob-medida_1.jpg",
+     "nota": 0.4
+    }
+   ],
    "fila_ate": "2027-03-31",
-   "fila_dias": 89
+   "fila_dias": 88
   },
   "gymflow": {
-   "posts_com_numeros": 19,
+   "posts_com_numeros": 20,
    "horario": {
     "turno": "manhã",
-    "turno_ganho": 33,
+    "turno_ganho": 39,
     "dia": "sexta",
-    "dia_ganho": 146,
+    "dia_ganho": 156,
     "pior_turno": "noite",
-    "media_alcance": 12
+    "media_alcance": 11
    },
    "campeoes": [],
    "fila_ate": "2027-03-31",
-   "fila_dias": 89
+   "fila_dias": 88
   },
   "lucra": {
-   "posts_com_numeros": 31,
+   "posts_com_numeros": 32,
    "horario": {
     "turno": "manhã",
-    "turno_ganho": 54,
+    "turno_ganho": 49,
     "dia": "quarta",
-    "dia_ganho": 240,
+    "dia_ganho": 163,
     "pior_turno": "tarde",
-    "media_alcance": 10
+    "media_alcance": 9
    },
    "campeoes": [],
    "fila_ate": "2027-03-31",
-   "fila_dias": 89
+   "fila_dias": 88
   }
  },
  "avisos": {

@@ -4,7 +4,7 @@
   "inicio": "2026-12-25",
   "fim": "2027-01-01"
  },
- "gerado_em": "2027-01-01T00:15-03:00",
+ "gerado_em": "2027-01-01T15:32-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,10 +12,10 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 118,
-    "posts_total": 51,
+    "posts_total": 52,
     "semana": {
-     "reach": 84,
-     "views": 524,
+     "reach": 67,
+     "views": 476,
      "accounts_engaged": 2,
      "total_interactions": 10,
      "likes": 8,
@@ -28,20 +28,20 @@
     },
     "posts": [
      {
-      "id": "18176139400482399",
+      "id": "17921361060484026",
       "tipo": "FEED",
-      "data": "2026-12-25T10:01-03:00",
-      "titulo": "Feliz Natal! 🎄",
-      "link": "https://www.instagram.com/p/DhX1k1tJWob/",
+      "data": "2027-01-01T10:01-03:00",
+      "titulo": "Feliz Ano Novo! 🥂",
+      "link": "https://www.instagram.com/p/Dhp3IAejhwf/",
       "curtidas": 2,
       "comentarios": 0,
-      "reach": 51,
-      "views": 84,
+      "reach": 22,
+      "views": 46,
       "likes": 2,
       "comments": 0,
       "saved": 0,
       "shares": 1,
-      "total_interactions": 5
+      "total_interactions": 4
      },
      {
       "id": "18146780041617554",
@@ -115,8 +115,8 @@
       "link": "https://www.instagram.com/p/Dhnm8B_lB1m/",
       "curtidas": 0,
       "comentarios": 0,
-      "reach": 12,
-      "views": 36,
+      "reach": 13,
+      "views": 38,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -166,14 +166,6 @@
     },
     "posts": [
      {
-      "id": "2026-12-25_natal",
-      "tipo": null,
-      "link": "https://www.facebook.com/1194722176838251/posts/1204203359223466",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
-     {
       "id": "2026-12-26_celular-empresa",
       "tipo": null,
       "link": "https://www.facebook.com/1194722176838251/posts/1205337719110030",
@@ -220,6 +212,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2027-01-01_ano-novo",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1212213875089081",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -238,13 +238,13 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 9,
-    "posts_total": 21,
+    "posts_total": 22,
     "semana": {
-     "reach": 44,
-     "views": 139,
+     "reach": 26,
+     "views": 102,
      "accounts_engaged": 3,
-     "total_interactions": 10,
-     "likes": 9,
+     "total_interactions": 8,
+     "likes": 7,
      "comments": 0,
      "shares": 1,
      "saves": 0,
@@ -254,15 +254,15 @@
     },
     "posts": [
      {
-      "id": "17971255913983388",
+      "id": "18146788663626441",
       "tipo": "FEED",
-      "data": "2026-12-25T10:01-03:00",
-      "titulo": "Feliz Natal a todos os donos, professores e equipes de academias, studios e boxes. 🎄💚",
-      "link": "https://www.instagram.com/p/DhX1mRcGIZM/",
+      "data": "2027-01-01T10:01-03:00",
+      "titulo": "Feliz 2027! 🎉 Que seja o ano da academia cheia, dos alunos treinando e das mensalidades em",
+      "link": "https://www.instagram.com/p/Dhp3JXWAN2d/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 37,
-      "views": 56,
+      "reach": 17,
+      "views": 24,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -392,14 +392,6 @@
     },
     "posts": [
      {
-      "id": "2026-12-25_natal",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122110654521570485/posts/122113807893570485",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
-     {
       "id": "2026-12-26_reels-janeiro",
       "tipo": "reels",
       "link": null,
@@ -446,6 +438,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2027-01-01_ano-novo",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122110654521570485/posts/122116085163570485",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -464,10 +464,10 @@
    "instagram": {
     "usuario": "lucrastudio",
     "seguidores": 53,
-    "posts_total": 33,
+    "posts_total": 34,
     "semana": {
-     "reach": 43,
-     "views": 102,
+     "reach": 25,
+     "views": 76,
      "accounts_engaged": 1,
      "total_interactions": 4,
      "likes": 3,
@@ -480,15 +480,15 @@
     },
     "posts": [
      {
-      "id": "18095425556248741",
+      "id": "18134838346853739",
       "tipo": "FEED",
-      "data": "2026-12-25T10:02-03:00",
-      "titulo": "Feliz Natal a todas as profissionais da beleza e do bem-estar. 🎄💜",
-      "link": "https://www.instagram.com/p/DhX1npdlwTc/",
+      "data": "2027-01-01T10:02-03:00",
+      "titulo": "Feliz 2027! ✨ Que seja o ano da agenda cheia, das clientes voltando e do lucro claro. 💜",
+      "link": "https://www.instagram.com/p/Dhp3Kd3FJrO/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 39,
-      "views": 53,
+      "reach": 17,
+      "views": 25,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -552,7 +552,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 1,
-      "views": 2,
+      "views": 5,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -682,14 +682,6 @@
     },
     "posts": [
      {
-      "id": "2026-12-25_natal",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122098879095587696/posts/122107753707587696",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
-     {
       "id": "2026-12-26_c30-duvidas",
       "tipo": "feed",
       "link": "https://www.facebook.com/122098879095587696/posts/122108259345587696",
@@ -765,6 +757,14 @@
       "id": "2026-12-31_balanco-ano",
       "tipo": "feed",
       "link": "https://www.facebook.com/122098879095587696/posts/122110063215587696",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+     },
+     {
+      "id": "2027-01-01_ano-novo",
+      "tipo": "feed",
+      "link": "https://www.facebook.com/122098879095587696/posts/122110368789587696",
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
