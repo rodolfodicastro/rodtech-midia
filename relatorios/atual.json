@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-24",
-  "fim": "2026-12-31"
+  "inicio": "2026-12-25",
+  "fim": "2027-01-01"
  },
- "gerado_em": "2026-12-31T15:12-03:00",
+ "gerado_em": "2027-01-01T00:15-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -14,8 +14,8 @@
     "seguidores": 118,
     "posts_total": 51,
     "semana": {
-     "reach": 83,
-     "views": 495,
+     "reach": 84,
+     "views": 524,
      "accounts_engaged": 2,
      "total_interactions": 10,
      "likes": 8,
@@ -99,13 +99,29 @@
       "link": "https://www.instagram.com/p/DhidZK_ESLA/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 13,
-      "views": 42,
+      "reach": 14,
+      "views": 48,
       "likes": 1,
       "comments": 0,
       "saved": 0,
       "shares": 0,
       "total_interactions": 1
+     },
+     {
+      "id": "18240579445321623",
+      "tipo": "FEED",
+      "data": "2026-12-31T13:01-03:00",
+      "titulo": "Que 2027 venha com muitos projetos, parcerias e tecnologia funcionando a seu favor. Feliz ",
+      "link": "https://www.instagram.com/p/Dhnm8B_lB1m/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 12,
+      "views": 36,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
      },
      {
       "id": "18087067214726198",
@@ -122,22 +138,6 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 2
-     },
-     {
-      "id": "18240579445321623",
-      "tipo": "FEED",
-      "data": "2026-12-31T13:01-03:00",
-      "titulo": "Que 2027 venha com muitos projetos, parcerias e tecnologia funcionando a seu favor. Feliz ",
-      "link": "https://www.instagram.com/p/Dhnm8B_lB1m/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 8,
-      "views": 28,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
      }
     ],
     "seguidores_antes": 118,
@@ -467,7 +467,7 @@
     "posts_total": 33,
     "semana": {
      "reach": 43,
-     "views": 101,
+     "views": 102,
      "accounts_engaged": 1,
      "total_interactions": 4,
      "likes": 3,
@@ -552,7 +552,7 @@
       "curtidas": 0,
       "comentarios": 0,
       "reach": 1,
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "saved": 0,
