@@ -1,10 +1,10 @@
 {
  "tipo": "atual",
  "semana": {
-  "inicio": "2026-12-25",
-  "fim": "2027-01-01"
+  "inicio": "2026-12-26",
+  "fim": "2027-01-02"
  },
- "gerado_em": "2027-01-01T23:55-03:00",
+ "gerado_em": "2027-01-02T14:06-03:00",
  "contas": [
   {
    "chave": "rodtech",
@@ -12,17 +12,17 @@
    "instagram": {
     "usuario": "rodtech.ti",
     "seguidores": 118,
-    "posts_total": 52,
+    "posts_total": 53,
     "semana": {
-     "reach": 78,
-     "views": 506,
+     "reach": 77,
+     "views": 462,
      "accounts_engaged": 2,
      "total_interactions": 10,
      "likes": 8,
      "comments": 0,
      "shares": 2,
      "saves": 0,
-     "profile_views": 5,
+     "profile_views": 4,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -35,29 +35,13 @@
       "link": "https://www.instagram.com/p/Dhp3IAejhwf/",
       "curtidas": 2,
       "comentarios": 0,
-      "reach": 38,
-      "views": 68,
+      "reach": 44,
+      "views": 77,
       "likes": 2,
       "comments": 0,
       "saved": 0,
       "shares": 1,
       "total_interactions": 4
-     },
-     {
-      "id": "18146780041617554",
-      "tipo": "FEED",
-      "data": "2026-12-26T11:01-03:00",
-      "titulo": "Nas festas, celular some com mais facilidade. 📱",
-      "link": "https://www.instagram.com/p/DhahO0yCf0f/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 18,
-      "views": 39,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
      },
      {
       "id": "18225898522350680",
@@ -138,6 +122,22 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 2
+     },
+     {
+      "id": "18154157080574064",
+      "tipo": "FEED",
+      "data": "2027-01-02T11:01-03:00",
+      "titulo": "Começo de ano é época de boleto falso e mensagem de cobrança falsa. ⚠️",
+      "link": "https://www.instagram.com/p/Dhsiyd0G_tU/",
+      "curtidas": 1,
+      "comentarios": 0,
+      "reach": 7,
+      "views": 20,
+      "likes": 1,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2
      }
     ],
     "seguidores_antes": 118,
@@ -165,14 +165,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-26_celular-empresa",
-      "tipo": null,
-      "link": "https://www.facebook.com/1194722176838251/posts/1205337719110030",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-27_retrospectiva-ti",
       "tipo": null,
@@ -220,6 +212,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2027-01-02_phishing-urgencia",
+      "tipo": null,
+      "link": "https://www.facebook.com/1194722176838251/posts/1213348174975651",
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
      }
     ],
     "seguidores_antes": 0
@@ -238,17 +238,17 @@
    "instagram": {
     "usuario": "appgymflow",
     "seguidores": 9,
-    "posts_total": 22,
+    "posts_total": 23,
     "semana": {
-     "reach": 41,
-     "views": 121,
+     "reach": 47,
+     "views": 129,
      "accounts_engaged": 3,
      "total_interactions": 8,
      "likes": 7,
      "comments": 0,
      "shares": 1,
      "saves": 0,
-     "profile_views": 6,
+     "profile_views": 4,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -261,8 +261,8 @@
       "link": "https://www.instagram.com/p/Dhp3JXWAN2d/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 32,
-      "views": 37,
+      "reach": 39,
+      "views": 51,
       "likes": 1,
       "comments": 0,
       "saved": 0,
@@ -270,20 +270,20 @@
       "total_interactions": 3
      },
      {
-      "id": "17903264097407123",
+      "id": "18055650518819613",
       "tipo": "REELS",
-      "data": "2026-12-26T10:01-03:00",
-      "titulo": "A onda de matrículas de janeiro está chegando. Bora deixar a casa arrumada? 🏋️",
-      "link": "https://www.instagram.com/reel/DhaaXzqoe9j/",
+      "data": "2027-01-02T10:01-03:00",
+      "titulo": "2027 começa com a academia organizada. Dá para trazer sua lista de alunos da planilha. 📥",
+      "link": "https://www.instagram.com/reel/Dhsb7iSSc1y/",
       "curtidas": 1,
       "comentarios": 0,
-      "reach": 5,
-      "views": 7,
+      "reach": 4,
+      "views": 6,
       "likes": 1,
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 1
+      "total_interactions": 2
      },
      {
       "id": "17986252953134507",
@@ -392,14 +392,6 @@
     },
     "posts": [
      {
-      "id": "2026-12-26_reels-janeiro",
-      "tipo": "reels",
-      "link": null,
-      "reacoes": null,
-      "comentarios": null,
-      "compartilhamentos": null
-     },
-     {
       "id": "2026-12-27_janeiro-em-5-dias",
       "tipo": "feed",
       "link": "https://www.facebook.com/122110654521570485/posts/122114500791570485",
@@ -446,6 +438,14 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2027-01-02_reels-ano-novo",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
      }
     ],
     "seguidores_antes": 0
@@ -464,17 +464,17 @@
    "instagram": {
     "usuario": "lucrastudio",
     "seguidores": 53,
-    "posts_total": 34,
+    "posts_total": 35,
     "semana": {
-     "reach": 38,
-     "views": 94,
+     "reach": 42,
+     "views": 95,
      "accounts_engaged": 2,
      "total_interactions": 5,
      "likes": 4,
      "comments": 0,
      "shares": 1,
      "saves": 0,
-     "profile_views": 3,
+     "profile_views": 1,
      "profile_links_taps": 0,
      "follows_and_unfollows": null
     },
@@ -487,8 +487,8 @@
       "link": "https://www.instagram.com/p/Dhp3Kd3FJrO/",
       "curtidas": 2,
       "comentarios": 0,
-      "reach": 32,
-      "views": 40,
+      "reach": 40,
+      "views": 51,
       "likes": 2,
       "comments": 0,
       "saved": 0,
@@ -537,6 +537,22 @@
       "comentarios": 0,
       "reach": 2,
       "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0
+     },
+     {
+      "id": "18061723418815399",
+      "tipo": "REELS",
+      "data": "2027-01-02T10:02-03:00",
+      "titulo": "A meta de ano novo mais fácil de cumprir: parar de chutar o lucro. ✨",
+      "link": "https://www.instagram.com/reel/DhscAyMSiKo/",
+      "curtidas": 0,
+      "comentarios": 0,
+      "reach": 1,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -638,22 +654,6 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0
-     },
-     {
-      "id": "18119947982154918",
-      "tipo": "FEED",
-      "data": "2026-12-26T13:01-03:00",
-      "titulo": "Separamos as perguntas que mais chegam no nosso direct sobre o teste grátis. 💬",
-      "link": "https://www.instagram.com/p/DhavBmnvOnM/",
-      "curtidas": 0,
-      "comentarios": 0,
-      "reach": 1,
-      "views": 3,
-      "likes": 0,
-      "comments": 0,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 0
      }
     ],
     "seguidores_antes": 52,
@@ -681,14 +681,6 @@
      "page_media_view": 0
     },
     "posts": [
-     {
-      "id": "2026-12-26_c30-duvidas",
-      "tipo": "feed",
-      "link": "https://www.facebook.com/122098879095587696/posts/122108259345587696",
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-     },
      {
       "id": "2026-12-26_reels-cliente-sumida",
       "tipo": "reels",
@@ -768,26 +760,35 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+     },
+     {
+      "id": "2027-01-02_reels-meta",
+      "tipo": "reels",
+      "link": null,
+      "reacoes": null,
+      "comentarios": null,
+      "compartilhamentos": null
      }
     ],
     "seguidores_antes": 0
    },
    "robo": {
-    "feed": 7,
-    "reels": 4,
-    "story": 26,
-    "facebook": 37,
+    "feed": 6,
+    "reels": 5,
+    "story": 27,
+    "facebook": 38,
     "erros": 0
    }
   }
  ],
  "avisos": [
-  "GymFlow FB post 122114116587570485: Facebook 400 em 122114116587570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "GymFlow FB post 122115238233570485: Facebook 400 em 122115238233570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+  "GymFlow FB post 122116425717570485: Facebook 400 em 122116425717570485: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122108361015587696: Facebook 400 em 122108361015587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122108767857587696: Facebook 400 em 122108767857587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
   "Lucra Studio FB post 122109163623587696: Facebook 400 em 122109163623587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
-  "Lucra Studio FB post 122109528873587696: Facebook 400 em 122109528873587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
+  "Lucra Studio FB post 122109528873587696: Facebook 400 em 122109528873587696: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+  "Lucra Studio FB post 122110661805587696: Facebook 400 em 122110661805587696: (#12) singular statuses API is deprecated for versions v2.4 and higher"
  ],
  "comparado_com": {
   "inicio": "2026-12-21",

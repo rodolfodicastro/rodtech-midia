@@ -1,15 +1,15 @@
 {
- "gerado_em": "2027-01-01T23:57-03:00",
+ "gerado_em": "2027-01-02T14:07-03:00",
  "contas": {
   "rodtech": {
-   "posts_com_numeros": 20,
+   "posts_com_numeros": 21,
    "horario": {
     "turno": "tarde",
-    "turno_ganho": 3,
-    "dia": "quinta",
-    "dia_ganho": 42,
+    "turno_ganho": 2,
+    "dia": "sexta",
+    "dia_ganho": 37,
     "pior_turno": "manhã",
-    "media_alcance": 21
+    "media_alcance": 20
    },
    "campeoes": [
     {
@@ -22,18 +22,29 @@
      "shares": 1,
      "imagem": "midia/2026-12-11_sistema-sob-medida_1.jpg",
      "nota": 0.4
+    },
+    {
+     "id": "2026-12-12_backup-testado",
+     "titulo": "Muita empresa descobre que o backup não funcionava no dia em que precisa dele. 💾",
+     "link": "https://www.instagram.com/p/Dg2eGYhGrrQ/",
+     "data": "2026-12-12T11:01-03:00",
+     "reach": 6,
+     "saved": 0,
+     "shares": 0,
+     "imagem": "midia/2026-12-12_backup-testado.jpg",
+     "nota": 0.1667
     }
    ],
    "fila_ate": "2027-03-31",
-   "fila_dias": 88
+   "fila_dias": 87
   },
   "gymflow": {
-   "posts_com_numeros": 20,
+   "posts_com_numeros": 21,
    "horario": {
     "turno": "manhã",
-    "turno_ganho": 39,
+    "turno_ganho": 17,
     "dia": "sexta",
-    "dia_ganho": 156,
+    "dia_ganho": 164,
     "pior_turno": "noite",
     "media_alcance": 11
    },
@@ -48,18 +59,29 @@
      "shares": 36,
      "imagem": "gymflow/midia/2026-12-11_prazer-gymflow_1.jpg",
      "nota": 7.9286
+    },
+    {
+     "id": "2026-12-12_cobranca-whatsapp",
+     "titulo": "Cobrar aluno é a parte que quase todo dono de academia empurra para depois. 😬",
+     "link": "https://www.instagram.com/p/Dg2k-DVjEnq/",
+     "data": "2026-12-12T12:01-03:00",
+     "reach": 8,
+     "saved": 0,
+     "shares": 0,
+     "imagem": "gymflow/midia/2026-12-12_cobranca-whatsapp.jpg",
+     "nota": 0.5
     }
    ],
    "fila_ate": "2027-03-31",
-   "fila_dias": 88
+   "fila_dias": 87
   },
   "lucra": {
-   "posts_com_numeros": 32,
+   "posts_com_numeros": 33,
    "horario": {
     "turno": "manhã",
-    "turno_ganho": 49,
+    "turno_ganho": 44,
     "dia": "quarta",
-    "dia_ganho": 165,
+    "dia_ganho": 172,
     "pior_turno": "tarde",
     "media_alcance": 9
    },
@@ -74,10 +96,21 @@
      "shares": 0,
      "imagem": "lucra/midia/2026-12-11_prazer-lucra_1.jpg",
      "nota": 0.3333
+    },
+    {
+     "id": "2026-12-12_sabado-cheio",
+     "titulo": "Sábado é dia de agenda lotada. 💅",
+     "link": "https://www.instagram.com/p/Dg2hiPamg3A/",
+     "data": "2026-12-12T11:31-03:00",
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "imagem": "lucra/midia/2026-12-12_sabado-cheio.jpg",
+     "nota": 0.0
     }
    ],
    "fila_ate": "2027-03-31",
-   "fila_dias": 88
+   "fila_dias": 87
   }
  },
  "avisos": {
