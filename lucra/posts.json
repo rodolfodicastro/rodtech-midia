@@ -1963,7 +1963,15 @@
       "imagens": [
         "lucra/midia/2027-01-01_story-noite.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18049754822837212",
+      "publicado_em": "2027-01-02T00:01:22+00:00",
+      "link": "https://www.instagram.com/stories/lucrastudio/4065354786121655508",
+      "facebook": {
+        "status": "publicado",
+        "id": "1181434024290982",
+        "publicado_em": "2027-01-02T00:01:27+00:00"
+      }
     },
     {
       "id": "2027-01-02_story",
