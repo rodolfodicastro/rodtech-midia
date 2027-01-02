@@ -20,9 +20,34 @@
   "imobiliariarecife": "17841561979075039",
   "escolarecife": "17841550984090894",
   "restauranterecife": "17843319448051558",
-  "farmaciarecife": "17842525861053145"
+  "farmaciarecife": "17842525861053145",
+  "contabilidaderecife": "17841548230123657",
+  "advocaciarecife": "17843759740047534",
+  "escritoriorecife": "17843259385026992"
  },
  "posts": [
+  {
+   "tag": "petshoprecife",
+   "link": "https://www.instagram.com/p/DhbYG-iAhF5/",
+   "legenda": "🎆 Ano novo, check-up novo! 🐾💙\n\nQue tal começar o ano cuidando de quem está sempre ao seu lado?\n\nAssim como nós, os pets também precisam de acompanhamento periódico para manter a saúde em dia! O check-up veterinário é fun",
+   "quando": "2027-01-02T11:34:33+0000",
+   "curtidas": 12,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "nota": 4,
+   "novo": true
+  },
+  {
+   "tag": "petshoprecife",
+   "link": "https://www.instagram.com/p/Dhrkh9iOsbl/",
+   "legenda": "🐾 Sua clínica merece um receituário à altura!\nProduzimos blocos de receituário e controle de receita personalizados com a logo da sua clínica, tamanho A5 (14x20 cm), bloco com 100 folhas e acabamento profissional.\n💰 2 bl",
+   "quando": "2027-01-02T04:57:24+0000",
+   "curtidas": 1,
+   "comentarios": 0,
+   "tipo": "IMAGE",
+   "nota": 4,
+   "novo": true
+  },
   {
    "tag": "jaboataodosguararapes",
    "link": "https://www.instagram.com/reel/DhrFHjMvIp3/",
@@ -332,17 +357,6 @@
    "novo": false
   },
   {
-   "tag": "lojarecife",
-   "link": "https://www.instagram.com/reel/Dhi30c3vexA/",
-   "legenda": "O vestido perfeito existe e ele pode ser seu! Corre aqui pra ver mais detalhes!! 🤎✨ \n\nVestido todo em tricoline com detalhes em lantejoula que trás muito brilho, digno de ocasiões especiais e sociais. 🤌🏽😮‍💨\n\n$299,90 (ves",
-   "quando": "2026-12-29T19:53:55+0000",
-   "curtidas": 165,
-   "comentarios": 11,
-   "tipo": "VIDEO",
-   "nota": 4,
-   "novo": false
-  },
-  {
    "tag": "jaboataodosguararapes",
    "link": "https://www.instagram.com/p/Dhk652wDndX/",
    "legenda": "🩻 UPA SOTAVE GANHA RAIO-X DIGITAL NOVO\n\nQuem precisar de exame de imagem na UPA Sotave, em Jaboatão, agora conta com um aparelho de raio-X digital novo na unidade.\n\nNa prática, a tecnologia entrega imagens mais nítidas e",
@@ -355,7 +369,7 @@
   }
  ],
  "descartados_auto": [],
- "atualizado_em": "2027-01-01T23:03-03:00",
+ "atualizado_em": "2027-01-02T13:24-03:00",
  "desempenho_tags": {
   "jaboataodosguararapes": {
    "seguidos": 1,
@@ -366,23 +380,23 @@
  },
  "ultima_execucao": {
   "hashtags": [
-   "lojaolinda",
-   "inauguracaoolinda",
-   "jaboataodosguararapes",
-   "empreendedorpernambuco",
-   "inauguracaorecife",
-   "lojarecife",
-   "lojaemrecife"
+   "contabilidaderecife",
+   "advocaciarecife",
+   "escritoriorecife",
+   "escolarecife",
+   "restauranterecife",
+   "farmaciarecife",
+   "petshoprecife"
   ],
   "fixas": [],
   "posts_por_tag": {
-   "jaboataodosguararapes": 7
+   "petshoprecife": 2
   },
   "autores": 0,
-  "candidatos": 0,
+  "candidatos": 1,
   "consultados": 0,
   "novos": 0,
-  "posts": 30,
+  "posts": 31,
   "avisos": []
  }
 }
