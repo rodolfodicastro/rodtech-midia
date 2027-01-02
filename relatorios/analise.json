@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T15:33-03:00",
+ "gerado_em": "2027-01-01T23:57-03:00",
  "contas": {
   "rodtech": {
    "posts_com_numeros": 20,
@@ -37,7 +37,19 @@
     "pior_turno": "noite",
     "media_alcance": 11
    },
-   "campeoes": [],
+   "campeoes": [
+    {
+     "id": "2026-12-11_prazer-gymflow",
+     "titulo": "Chegou o GymFlow por aqui! 💚",
+     "link": "https://www.instagram.com/p/Dg0pZgqD34k/",
+     "data": "2026-12-11T18:01-03:00",
+     "reach": 14,
+     "saved": 0,
+     "shares": 36,
+     "imagem": "gymflow/midia/2026-12-11_prazer-gymflow_1.jpg",
+     "nota": 7.9286
+    }
+   ],
    "fila_ate": "2027-03-31",
    "fila_dias": 88
   },
@@ -47,11 +59,23 @@
     "turno": "manhã",
     "turno_ganho": 49,
     "dia": "quarta",
-    "dia_ganho": 163,
+    "dia_ganho": 165,
     "pior_turno": "tarde",
     "media_alcance": 9
    },
-   "campeoes": [],
+   "campeoes": [
+    {
+     "id": "2026-12-11_prazer-lucra",
+     "titulo": "Chegou o Lucra Studio por aqui! 💜",
+     "link": "https://www.instagram.com/p/Dg0l-BKDiG1/",
+     "data": "2026-12-11T17:31-03:00",
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "imagem": "lucra/midia/2026-12-11_prazer-lucra_1.jpg",
+     "nota": 0.3333
+    }
+   ],
    "fila_ate": "2027-03-31",
    "fila_dias": 88
   }
