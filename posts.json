@@ -784,7 +784,15 @@
       "imagens": [
         "midia/2027-01-02_story.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17989620977898278",
+      "publicado_em": "2027-01-02T12:31:44+00:00",
+      "link": "https://www.instagram.com/stories/rodtech.ti/4065732428592824078",
+      "facebook": {
+        "status": "publicado",
+        "id": "2166136794264089",
+        "publicado_em": "2027-01-02T12:31:51+00:00"
+      }
     },
     {
       "id": "2027-01-02_phishing-urgencia",
